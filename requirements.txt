@@ -1,0 +1,13 @@
+# Aplikacja Streamlit (app.py) i src/predict_cli.py
+# Przetestowano lokalnie: Python 3.14, torch 2.14.1, torchvision 0.29.1, streamlit 1.66.0,
+# pillow 12.3.0, numpy 2.5.4, pandas 3.0.6 (macOS, Apple Silicon, MPS i CPU).
+torch>=2.4
+torchvision>=0.19
+numpy
+pillow>=10.0
+pandas
+matplotlib
+streamlit>=1.66
+
+# Pozostałe skrypty projektu (src/evaluate_*.py, src/train_strong.py)
+scikit-learn

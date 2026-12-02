@@ -1,0 +1,15 @@
+{
+  "split": "TestB",
+  "n_images": 2119,
+  "correct": 1486,
+  "errors": 633,
+  "accuracy": 0.7012741859367626,
+  "balanced_accuracy_present_classes": 0.3832154071880099,
+  "macro_f1_present_classes": 0.4428557645923782,
+  "out_of_five_class_predictions": 610,
+  "classes_in_ground_truth": [
+    "Limfocyt",
+    "Neutrofil"
+  ],
+  "checkpoint": "/Users/wiatr/Documents/studia_magisterka/uczenie_maszynowe_w_medycynie/projekt_BloodMNST/models/best_convnext_tiny_224.pth"
+}

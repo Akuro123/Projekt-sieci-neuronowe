@@ -1,0 +1,27 @@
+BloodMNIST CNN v2 - 64x64
+==================================================
+
+Test Loss: 0.0980
+Accuracy: 96.43%
+Balanced Accuracy: 95.93%
+Precision Macro: 96.35%
+Recall Macro: 95.93%
+F1 Macro: 96.08%
+
+Poprawne klasyfikacje: 3299
+Bledne klasyfikacje: 122
+
+                        precision    recall  f1-score   support
+
+               Bazofil     0.9785    0.9344    0.9560       244
+             Eozynofil     0.9952    0.9968    0.9960       624
+           Erytroblast     0.9831    0.9325    0.9571       311
+Niedojrzaly granulocyt     0.9447    0.9154    0.9298       579
+              Limfocyt     0.9913    0.9383    0.9641       243
+               Monocyt     0.8738    0.9754    0.9218       284
+             Neutrofil     0.9604    0.9820    0.9710       666
+           Plytka krwi     0.9812    1.0000    0.9905       470
+
+              accuracy                         0.9643      3421
+             macro avg     0.9635    0.9593    0.9608      3421
+          weighted avg     0.9653    0.9643    0.9644      3421

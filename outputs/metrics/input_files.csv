@@ -1,0 +1,9 @@
+element,ścieżka,sha256[:12]
+checkpoint bazowy,/kaggle/input/datasets/jakub155/bloodmnist-convnext-base/best_convnext_tiny_224.pth,0518b5a0702e
+checkpoint fine-tuned,/kaggle/input/datasets/jakub155/best-convnext-finetuned-pth/best_convnext_finetuned.pth,70782e80c3c0
+BloodMNIST npz,/kaggle/input/datasets/jakub155/bloodmnist-128/bloodmnist_128.npz,-
+kod projektu,None,-
+app.py,None,-
+Raabin Train,/kaggle/input/datasets/raabindata/raabin-wbc/Train/Train,-
+Raabin TestA,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA,-
+Raabin TestB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B,-

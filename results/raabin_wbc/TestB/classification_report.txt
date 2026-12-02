@@ -1,0 +1,14 @@
+                        precision    recall  f1-score   support
+
+               Bazofil       0.00      0.00      0.00         0
+             Eozynofil       0.00      0.00      0.00         0
+           Erytroblast       0.00      0.00      0.00         0
+Niedojrzaly granulocyt       0.00      0.00      0.00         0
+              Limfocyt       1.00      0.01      0.03       148
+               Monocyt       0.00      0.00      0.00         0
+             Neutrofil       1.00      0.75      0.86      1971
+           Plytka krwi       0.00      0.00      0.00         0
+
+              accuracy                           0.70      2119
+             macro avg       0.25      0.10      0.11      2119
+          weighted avg       1.00      0.70      0.80      2119

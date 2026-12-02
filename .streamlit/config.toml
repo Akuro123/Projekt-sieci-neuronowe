@@ -1,0 +1,6 @@
+[server]
+# Limit rozmiaru JEDNEGO pliku w MB (zgodny z MAX_FILE_MB w src/inference.py).
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false

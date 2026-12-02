@@ -1,0 +1,163 @@
+model,zbiór,klasa,recall,n
+baseline,blood_train_sub,Bazofil,0.9935064935064936,154
+baseline,blood_train_sub,Eozynofil,1.0,349
+baseline,blood_train_sub,Erytroblast,1.0,186
+baseline,blood_train_sub,Niedojrzaly granulocyt,0.9813664596273292,322
+baseline,blood_train_sub,Limfocyt,1.0,149
+baseline,blood_train_sub,Monocyt,1.0,167
+baseline,blood_train_sub,Neutrofil,0.9974025974025974,385
+baseline,blood_train_sub,Plytka krwi,1.0,288
+baseline,blood_val_A,Bazofil,1.0,61
+baseline,blood_val_A,Eozynofil,1.0,156
+baseline,blood_val_A,Erytroblast,1.0,77
+baseline,blood_val_A,Niedojrzaly granulocyt,0.9724137931034482,145
+baseline,blood_val_A,Limfocyt,1.0,61
+baseline,blood_val_A,Monocyt,1.0,72
+baseline,blood_val_A,Neutrofil,0.9880239520958084,167
+baseline,blood_val_A,Plytka krwi,1.0,117
+baseline,blood_val_B,Bazofil,0.9836065573770492,61
+baseline,blood_val_B,Eozynofil,1.0,156
+baseline,blood_val_B,Erytroblast,1.0,78
+baseline,blood_val_B,Niedojrzaly granulocyt,0.9793103448275862,145
+baseline,blood_val_B,Limfocyt,1.0,61
+baseline,blood_val_B,Monocyt,0.9859154929577465,71
+baseline,blood_val_B,Neutrofil,0.9939759036144579,166
+baseline,blood_val_B,Plytka krwi,1.0,118
+baseline,blood_test,Bazofil,0.9959016393442623,244
+baseline,blood_test,Eozynofil,1.0,624
+baseline,blood_test,Erytroblast,0.9967845659163987,311
+baseline,blood_test,Niedojrzaly granulocyt,0.9827288428324698,579
+baseline,blood_test,Limfocyt,0.9958847736625515,243
+baseline,blood_test,Monocyt,0.9859154929577465,284
+baseline,blood_test,Neutrofil,0.9864864864864865,666
+baseline,blood_test,Plytka krwi,1.0,470
+baseline,raabin_val_A,Bazofil,0.14814814814814814,27
+baseline,raabin_val_A,Eozynofil,0.3113207547169811,106
+baseline,raabin_val_A,Limfocyt,0.0027100271002710027,369
+baseline,raabin_val_A,Monocyt,0.03529411764705882,85
+baseline,raabin_val_A,Neutrofil,0.7083333333333334,864
+baseline,raabin_val_B,Bazofil,0.0625,32
+baseline,raabin_val_B,Eozynofil,0.2696629213483146,89
+baseline,raabin_val_B,Limfocyt,0.0,338
+baseline,raabin_val_B,Monocyt,0.011363636363636364,88
+baseline,raabin_val_B,Neutrofil,0.6855845629965948,881
+baseline,raabin_testA_clean,Bazofil,0.14772727272727273,88
+baseline,raabin_testA_clean,Eozynofil,0.08641975308641975,162
+baseline,raabin_testA_clean,Limfocyt,0.0,962
+baseline,raabin_testA_clean,Monocyt,0.035398230088495575,226
+baseline,raabin_testA_clean,Neutrofil,0.7372055239642566,2462
+baseline,raabin_testB,Limfocyt,0.013513513513513514,148
+baseline,raabin_testB,Neutrofil,0.7529173008625063,1971
+baseline,raabin_testA_full,Bazofil,0.14606741573033707,89
+baseline,raabin_testA_full,Eozynofil,0.09006211180124224,322
+baseline,raabin_testA_full,Limfocyt,0.0,1034
+baseline,raabin_testA_full,Monocyt,0.03418803418803419,234
+baseline,raabin_testA_full,Neutrofil,0.7296992481203007,2660
+finetuned,blood_train_sub,Bazofil,0.9935064935064936,154
+finetuned,blood_train_sub,Eozynofil,1.0,349
+finetuned,blood_train_sub,Erytroblast,1.0,186
+finetuned,blood_train_sub,Niedojrzaly granulocyt,0.9813664596273292,322
+finetuned,blood_train_sub,Limfocyt,1.0,149
+finetuned,blood_train_sub,Monocyt,1.0,167
+finetuned,blood_train_sub,Neutrofil,0.9974025974025974,385
+finetuned,blood_train_sub,Plytka krwi,1.0,288
+finetuned,blood_val_A,Bazofil,1.0,61
+finetuned,blood_val_A,Eozynofil,1.0,156
+finetuned,blood_val_A,Erytroblast,1.0,77
+finetuned,blood_val_A,Niedojrzaly granulocyt,0.9586206896551724,145
+finetuned,blood_val_A,Limfocyt,1.0,61
+finetuned,blood_val_A,Monocyt,1.0,72
+finetuned,blood_val_A,Neutrofil,0.9820359281437125,167
+finetuned,blood_val_A,Plytka krwi,1.0,117
+finetuned,blood_val_B,Bazofil,0.9836065573770492,61
+finetuned,blood_val_B,Eozynofil,1.0,156
+finetuned,blood_val_B,Erytroblast,1.0,78
+finetuned,blood_val_B,Niedojrzaly granulocyt,0.9862068965517241,145
+finetuned,blood_val_B,Limfocyt,1.0,61
+finetuned,blood_val_B,Monocyt,1.0,71
+finetuned,blood_val_B,Neutrofil,0.9879518072289156,166
+finetuned,blood_val_B,Plytka krwi,1.0,118
+finetuned,blood_test,Bazofil,0.9959016393442623,244
+finetuned,blood_test,Eozynofil,1.0,624
+finetuned,blood_test,Erytroblast,0.9935691318327974,311
+finetuned,blood_test,Niedojrzaly granulocyt,0.9810017271157168,579
+finetuned,blood_test,Limfocyt,0.9958847736625515,243
+finetuned,blood_test,Monocyt,0.9964788732394366,284
+finetuned,blood_test,Neutrofil,0.9834834834834835,666
+finetuned,blood_test,Plytka krwi,1.0,470
+finetuned,raabin_val_A,Bazofil,1.0,27
+finetuned,raabin_val_A,Eozynofil,1.0,106
+finetuned,raabin_val_A,Limfocyt,0.981029810298103,369
+finetuned,raabin_val_A,Monocyt,1.0,85
+finetuned,raabin_val_A,Neutrofil,0.9942129629629629,864
+finetuned,raabin_val_B,Bazofil,1.0,32
+finetuned,raabin_val_B,Eozynofil,0.9887640449438202,89
+finetuned,raabin_val_B,Limfocyt,0.9733727810650887,338
+finetuned,raabin_val_B,Monocyt,0.9886363636363636,88
+finetuned,raabin_val_B,Neutrofil,0.996594778660613,881
+finetuned,raabin_testA_clean,Bazofil,1.0,88
+finetuned,raabin_testA_clean,Eozynofil,0.9938271604938271,162
+finetuned,raabin_testA_clean,Limfocyt,0.9719334719334719,962
+finetuned,raabin_testA_clean,Monocyt,0.9823008849557522,226
+finetuned,raabin_testA_clean,Neutrofil,0.9833468724614135,2462
+finetuned,raabin_testB,Limfocyt,0.6216216216216216,148
+finetuned,raabin_testB,Neutrofil,0.8959918822932521,1971
+finetuned,raabin_testA_full,Bazofil,1.0,89
+finetuned,raabin_testA_full,Eozynofil,0.9968944099378882,322
+finetuned,raabin_testA_full,Limfocyt,0.9709864603481625,1034
+finetuned,raabin_testA_full,Monocyt,0.9829059829059829,234
+finetuned,raabin_testA_full,Neutrofil,0.969172932330827,2660
+new_C_partial_freeze,blood_train_sub,Bazofil,0.9935064935064936,154
+new_C_partial_freeze,blood_train_sub,Eozynofil,1.0,349
+new_C_partial_freeze,blood_train_sub,Erytroblast,1.0,186
+new_C_partial_freeze,blood_train_sub,Niedojrzaly granulocyt,0.9782608695652174,322
+new_C_partial_freeze,blood_train_sub,Limfocyt,1.0,149
+new_C_partial_freeze,blood_train_sub,Monocyt,1.0,167
+new_C_partial_freeze,blood_train_sub,Neutrofil,0.9974025974025974,385
+new_C_partial_freeze,blood_train_sub,Plytka krwi,1.0,288
+new_C_partial_freeze,blood_val_A,Bazofil,1.0,61
+new_C_partial_freeze,blood_val_A,Eozynofil,1.0,156
+new_C_partial_freeze,blood_val_A,Erytroblast,1.0,77
+new_C_partial_freeze,blood_val_A,Niedojrzaly granulocyt,0.9724137931034482,145
+new_C_partial_freeze,blood_val_A,Limfocyt,1.0,61
+new_C_partial_freeze,blood_val_A,Monocyt,1.0,72
+new_C_partial_freeze,blood_val_A,Neutrofil,0.9880239520958084,167
+new_C_partial_freeze,blood_val_A,Plytka krwi,1.0,117
+new_C_partial_freeze,blood_val_B,Bazofil,0.9836065573770492,61
+new_C_partial_freeze,blood_val_B,Eozynofil,1.0,156
+new_C_partial_freeze,blood_val_B,Erytroblast,1.0,78
+new_C_partial_freeze,blood_val_B,Niedojrzaly granulocyt,0.9793103448275862,145
+new_C_partial_freeze,blood_val_B,Limfocyt,1.0,61
+new_C_partial_freeze,blood_val_B,Monocyt,1.0,71
+new_C_partial_freeze,blood_val_B,Neutrofil,0.9939759036144579,166
+new_C_partial_freeze,blood_val_B,Plytka krwi,1.0,118
+new_C_partial_freeze,blood_test,Bazofil,0.9959016393442623,244
+new_C_partial_freeze,blood_test,Eozynofil,1.0,624
+new_C_partial_freeze,blood_test,Erytroblast,0.9903536977491961,311
+new_C_partial_freeze,blood_test,Niedojrzaly granulocyt,0.9879101899827288,579
+new_C_partial_freeze,blood_test,Limfocyt,0.9958847736625515,243
+new_C_partial_freeze,blood_test,Monocyt,0.9929577464788732,284
+new_C_partial_freeze,blood_test,Neutrofil,0.984984984984985,666
+new_C_partial_freeze,blood_test,Plytka krwi,0.997872340425532,470
+new_C_partial_freeze,raabin_val_A,Bazofil,0.9629629629629629,27
+new_C_partial_freeze,raabin_val_A,Eozynofil,0.9811320754716981,106
+new_C_partial_freeze,raabin_val_A,Limfocyt,0.981029810298103,369
+new_C_partial_freeze,raabin_val_A,Monocyt,0.9294117647058824,85
+new_C_partial_freeze,raabin_val_A,Neutrofil,0.9953703703703703,864
+new_C_partial_freeze,raabin_val_B,Bazofil,0.96875,32
+new_C_partial_freeze,raabin_val_B,Eozynofil,0.9775280898876404,89
+new_C_partial_freeze,raabin_val_B,Limfocyt,0.9733727810650887,338
+new_C_partial_freeze,raabin_val_B,Monocyt,0.9431818181818182,88
+new_C_partial_freeze,raabin_val_B,Neutrofil,0.9943246311010215,881
+new_C_partial_freeze,raabin_testA_clean,Bazofil,1.0,88
+new_C_partial_freeze,raabin_testA_clean,Eozynofil,0.9938271604938271,162
+new_C_partial_freeze,raabin_testA_clean,Limfocyt,0.9833679833679834,962
+new_C_partial_freeze,raabin_testA_clean,Monocyt,0.9247787610619469,226
+new_C_partial_freeze,raabin_testA_clean,Neutrofil,0.9878147847278635,2462
+new_C_partial_freeze,raabin_testB,Limfocyt,0.668918918918919,148
+new_C_partial_freeze,raabin_testB,Neutrofil,0.8924403855910705,1971
+new_C_partial_freeze,raabin_testA_full,Bazofil,1.0,89
+new_C_partial_freeze,raabin_testA_full,Eozynofil,0.9906832298136646,322
+new_C_partial_freeze,raabin_testA_full,Limfocyt,0.9825918762088974,1034
+new_C_partial_freeze,raabin_testA_full,Monocyt,0.9230769230769231,234
+new_C_partial_freeze,raabin_testA_full,Neutrofil,0.9774436090225563,2660

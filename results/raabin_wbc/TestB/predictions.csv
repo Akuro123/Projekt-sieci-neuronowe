@@ -1,0 +1,2120 @@
+path,true_id,true_class,pred_id,pred_class,confidence,correct
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1004.jpg,4,Limfocyt,7,Plytka krwi,0.292579,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1013.jpg,4,Limfocyt,2,Erytroblast,0.563794,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1025.jpg,4,Limfocyt,7,Plytka krwi,0.803128,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/107.jpg,4,Limfocyt,2,Erytroblast,0.802951,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1147.jpg,4,Limfocyt,2,Erytroblast,0.874132,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1149.jpg,4,Limfocyt,7,Plytka krwi,0.744005,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1172.jpg,4,Limfocyt,2,Erytroblast,0.64038,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1173.jpg,4,Limfocyt,2,Erytroblast,0.9587,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/119.jpg,4,Limfocyt,2,Erytroblast,0.928961,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1191.jpg,4,Limfocyt,2,Erytroblast,0.534109,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1204.jpg,4,Limfocyt,2,Erytroblast,0.954431,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1234.jpg,4,Limfocyt,2,Erytroblast,0.878321,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1239.jpg,4,Limfocyt,2,Erytroblast,0.953032,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1293.jpg,4,Limfocyt,2,Erytroblast,0.929633,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1298.jpg,4,Limfocyt,2,Erytroblast,0.829923,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/133.jpg,4,Limfocyt,2,Erytroblast,0.942601,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1369.jpg,4,Limfocyt,2,Erytroblast,0.955913,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1433.jpg,4,Limfocyt,2,Erytroblast,0.756185,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1436.jpg,4,Limfocyt,7,Plytka krwi,0.708367,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1442.jpg,4,Limfocyt,2,Erytroblast,0.896871,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1447.jpg,4,Limfocyt,2,Erytroblast,0.95205,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1456.jpg,4,Limfocyt,2,Erytroblast,0.721835,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/150.jpg,4,Limfocyt,2,Erytroblast,0.937771,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1539.jpg,4,Limfocyt,7,Plytka krwi,0.654822,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1567.jpg,4,Limfocyt,2,Erytroblast,0.93483,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1584.jpg,4,Limfocyt,2,Erytroblast,0.95356,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1585.jpg,4,Limfocyt,2,Erytroblast,0.958202,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1624.jpg,4,Limfocyt,2,Erytroblast,0.613144,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1628.jpg,4,Limfocyt,2,Erytroblast,0.419439,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1641.jpg,4,Limfocyt,2,Erytroblast,0.912588,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1661.jpg,4,Limfocyt,2,Erytroblast,0.930944,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1785.jpg,4,Limfocyt,7,Plytka krwi,0.805589,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1792.jpg,4,Limfocyt,2,Erytroblast,0.386734,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1794.jpg,4,Limfocyt,7,Plytka krwi,0.712698,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1799.jpg,4,Limfocyt,2,Erytroblast,0.589724,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1834.jpg,4,Limfocyt,7,Plytka krwi,0.859184,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1917.jpg,4,Limfocyt,2,Erytroblast,0.742779,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/1945.jpg,4,Limfocyt,7,Plytka krwi,0.895474,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2010.jpg,4,Limfocyt,7,Plytka krwi,0.365372,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2013.jpg,4,Limfocyt,7,Plytka krwi,0.865613,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2051.jpg,4,Limfocyt,7,Plytka krwi,0.852158,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2083.jpg,4,Limfocyt,7,Plytka krwi,0.600498,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2106.jpg,4,Limfocyt,7,Plytka krwi,0.416919,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2293.jpg,4,Limfocyt,2,Erytroblast,0.836269,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2382.jpg,4,Limfocyt,2,Erytroblast,0.93672,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2385.jpg,4,Limfocyt,2,Erytroblast,0.479068,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2416.jpg,4,Limfocyt,2,Erytroblast,0.585329,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2434.jpg,4,Limfocyt,2,Erytroblast,0.958727,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2440.jpg,4,Limfocyt,2,Erytroblast,0.951955,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2462.jpg,4,Limfocyt,2,Erytroblast,0.959275,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2506.jpg,4,Limfocyt,2,Erytroblast,0.746606,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2511.jpg,4,Limfocyt,7,Plytka krwi,0.784212,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2512.jpg,4,Limfocyt,2,Erytroblast,0.942112,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2541.jpg,4,Limfocyt,2,Erytroblast,0.838507,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2542.jpg,4,Limfocyt,2,Erytroblast,0.960962,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2555.jpg,4,Limfocyt,7,Plytka krwi,0.434795,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2558.jpg,4,Limfocyt,3,Niedojrzaly granulocyt,0.536033,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2559.jpg,4,Limfocyt,2,Erytroblast,0.967182,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2569.jpg,4,Limfocyt,2,Erytroblast,0.95782,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2576.jpg,4,Limfocyt,2,Erytroblast,0.779878,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/258.jpg,4,Limfocyt,2,Erytroblast,0.662972,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/259.jpg,4,Limfocyt,2,Erytroblast,0.945572,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2641.jpg,4,Limfocyt,3,Niedojrzaly granulocyt,0.358178,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2648.jpg,4,Limfocyt,2,Erytroblast,0.686468,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2666.jpg,4,Limfocyt,4,Limfocyt,0.869454,1
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2675.jpg,4,Limfocyt,3,Niedojrzaly granulocyt,0.366514,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2771.jpg,4,Limfocyt,7,Plytka krwi,0.583858,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/28.jpg,4,Limfocyt,2,Erytroblast,0.829301,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2960.jpg,4,Limfocyt,3,Niedojrzaly granulocyt,0.534079,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2988.jpg,4,Limfocyt,7,Plytka krwi,0.695109,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/2999.jpg,4,Limfocyt,2,Erytroblast,0.932889,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3001.jpg,4,Limfocyt,2,Erytroblast,0.369876,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3005.jpg,4,Limfocyt,0,Bazofil,0.418253,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3019.jpg,4,Limfocyt,2,Erytroblast,0.650639,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3085.jpg,4,Limfocyt,4,Limfocyt,0.353209,1
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3097.jpg,4,Limfocyt,2,Erytroblast,0.950997,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3103.jpg,4,Limfocyt,2,Erytroblast,0.960497,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3135.jpg,4,Limfocyt,7,Plytka krwi,0.453098,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3150.jpg,4,Limfocyt,2,Erytroblast,0.95466,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3156.jpg,4,Limfocyt,7,Plytka krwi,0.623503,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3161.jpg,4,Limfocyt,7,Plytka krwi,0.878901,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3165.jpg,4,Limfocyt,2,Erytroblast,0.747083,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3166.jpg,4,Limfocyt,7,Plytka krwi,0.483938,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3171.jpg,4,Limfocyt,2,Erytroblast,0.933666,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3179.jpg,4,Limfocyt,2,Erytroblast,0.960515,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3183.jpg,4,Limfocyt,2,Erytroblast,0.596133,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3190.jpg,4,Limfocyt,2,Erytroblast,0.957733,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3193.jpg,4,Limfocyt,7,Plytka krwi,0.636496,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3194.jpg,4,Limfocyt,7,Plytka krwi,0.663175,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3197.jpg,4,Limfocyt,2,Erytroblast,0.950366,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3204.jpg,4,Limfocyt,2,Erytroblast,0.457379,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3205.jpg,4,Limfocyt,2,Erytroblast,0.915916,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3235.jpg,4,Limfocyt,2,Erytroblast,0.6828,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3242.jpg,4,Limfocyt,2,Erytroblast,0.662545,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3252.jpg,4,Limfocyt,2,Erytroblast,0.534468,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3272.jpg,4,Limfocyt,2,Erytroblast,0.955531,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3286.jpg,4,Limfocyt,2,Erytroblast,0.939361,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3291.jpg,4,Limfocyt,2,Erytroblast,0.849698,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3301.jpg,4,Limfocyt,2,Erytroblast,0.954802,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3335.jpg,4,Limfocyt,2,Erytroblast,0.826875,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3339.jpg,4,Limfocyt,2,Erytroblast,0.949671,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3349.jpg,4,Limfocyt,2,Erytroblast,0.964571,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3352.jpg,4,Limfocyt,0,Bazofil,0.482284,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3354.jpg,4,Limfocyt,2,Erytroblast,0.95728,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3364.jpg,4,Limfocyt,2,Erytroblast,0.899386,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3369.jpg,4,Limfocyt,2,Erytroblast,0.434612,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3385.jpg,4,Limfocyt,2,Erytroblast,0.6521,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3386.jpg,4,Limfocyt,2,Erytroblast,0.955262,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3410.jpg,4,Limfocyt,2,Erytroblast,0.958952,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3415.jpg,4,Limfocyt,2,Erytroblast,0.915885,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3464.jpg,4,Limfocyt,2,Erytroblast,0.960663,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3468.jpg,4,Limfocyt,2,Erytroblast,0.965806,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3472.jpg,4,Limfocyt,2,Erytroblast,0.945744,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3496.jpg,4,Limfocyt,2,Erytroblast,0.947107,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3558.jpg,4,Limfocyt,7,Plytka krwi,0.533831,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3569.jpg,4,Limfocyt,2,Erytroblast,0.883182,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3581.jpg,4,Limfocyt,2,Erytroblast,0.849072,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3631.jpg,4,Limfocyt,2,Erytroblast,0.83296,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3656.jpg,4,Limfocyt,7,Plytka krwi,0.775553,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3677.jpg,4,Limfocyt,7,Plytka krwi,0.813052,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3702.jpg,4,Limfocyt,7,Plytka krwi,0.674527,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3747.jpg,4,Limfocyt,7,Plytka krwi,0.900262,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3771.jpg,4,Limfocyt,7,Plytka krwi,0.925402,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3789.jpg,4,Limfocyt,7,Plytka krwi,0.453642,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3805.jpg,4,Limfocyt,2,Erytroblast,0.938602,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/3807.jpg,4,Limfocyt,2,Erytroblast,0.504872,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/404.jpg,4,Limfocyt,2,Erytroblast,0.95194,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/425.jpg,4,Limfocyt,2,Erytroblast,0.95576,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/493.jpg,4,Limfocyt,2,Erytroblast,0.686966,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/494.jpg,4,Limfocyt,2,Erytroblast,0.952989,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/496.jpg,4,Limfocyt,2,Erytroblast,0.94765,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/501.jpg,4,Limfocyt,7,Plytka krwi,0.428851,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/536.jpg,4,Limfocyt,2,Erytroblast,0.949926,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/547.jpg,4,Limfocyt,7,Plytka krwi,0.740843,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/556.jpg,4,Limfocyt,2,Erytroblast,0.95403,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/562.jpg,4,Limfocyt,2,Erytroblast,0.958296,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/563.jpg,4,Limfocyt,2,Erytroblast,0.954017,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/638.jpg,4,Limfocyt,2,Erytroblast,0.813968,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/69.jpg,4,Limfocyt,2,Erytroblast,0.469889,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/804.jpg,4,Limfocyt,7,Plytka krwi,0.921664,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/821.jpg,4,Limfocyt,7,Plytka krwi,0.90996,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/87.jpg,4,Limfocyt,2,Erytroblast,0.946977,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/879.jpg,4,Limfocyt,2,Erytroblast,0.917239,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/884.jpg,4,Limfocyt,2,Erytroblast,0.934804,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/888.jpg,4,Limfocyt,7,Plytka krwi,0.710426,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/897.jpg,4,Limfocyt,7,Plytka krwi,0.651124,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/924.jpg,4,Limfocyt,2,Erytroblast,0.806189,0
+data/raabin_wbc/TestB/Test-B/Lymphocyte/961.jpg,4,Limfocyt,7,Plytka krwi,0.576264,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1.jpg,6,Neutrofil,7,Plytka krwi,0.453523,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1000.jpg,6,Neutrofil,7,Plytka krwi,0.925499,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1001.jpg,6,Neutrofil,6,Neutrofil,0.96279,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1002.jpg,6,Neutrofil,7,Plytka krwi,0.451285,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1003.jpg,6,Neutrofil,7,Plytka krwi,0.63766,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1005.jpg,6,Neutrofil,6,Neutrofil,0.728106,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1006.jpg,6,Neutrofil,6,Neutrofil,0.563456,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1007.jpg,6,Neutrofil,6,Neutrofil,0.730218,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1008.jpg,6,Neutrofil,6,Neutrofil,0.94729,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1009.jpg,6,Neutrofil,6,Neutrofil,0.949747,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/101.jpg,6,Neutrofil,2,Erytroblast,0.388156,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1011.jpg,6,Neutrofil,7,Plytka krwi,0.550687,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1014.jpg,6,Neutrofil,6,Neutrofil,0.946486,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1017.jpg,6,Neutrofil,6,Neutrofil,0.399051,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1019.jpg,6,Neutrofil,6,Neutrofil,0.678221,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/102.jpg,6,Neutrofil,6,Neutrofil,0.937789,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1021.jpg,6,Neutrofil,6,Neutrofil,0.946305,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1022.jpg,6,Neutrofil,2,Erytroblast,0.777335,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1023.jpg,6,Neutrofil,2,Erytroblast,0.382073,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1028.jpg,6,Neutrofil,6,Neutrofil,0.925669,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/103.jpg,6,Neutrofil,6,Neutrofil,0.929993,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1031.jpg,6,Neutrofil,2,Erytroblast,0.325404,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1034.jpg,6,Neutrofil,6,Neutrofil,0.952577,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1035.jpg,6,Neutrofil,6,Neutrofil,0.961265,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1036.jpg,6,Neutrofil,6,Neutrofil,0.739455,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1037.jpg,6,Neutrofil,6,Neutrofil,0.954785,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/104.jpg,6,Neutrofil,6,Neutrofil,0.90151,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1042.jpg,6,Neutrofil,6,Neutrofil,0.953618,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1044.jpg,6,Neutrofil,6,Neutrofil,0.954145,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1049.jpg,6,Neutrofil,6,Neutrofil,0.935184,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/105.jpg,6,Neutrofil,6,Neutrofil,0.896338,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1050.jpg,6,Neutrofil,6,Neutrofil,0.946405,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1051.jpg,6,Neutrofil,6,Neutrofil,0.951802,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1054.jpg,6,Neutrofil,6,Neutrofil,0.686772,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1057.jpg,6,Neutrofil,6,Neutrofil,0.663844,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1064.jpg,6,Neutrofil,2,Erytroblast,0.497664,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1065.jpg,6,Neutrofil,6,Neutrofil,0.508292,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1067.jpg,6,Neutrofil,6,Neutrofil,0.946081,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1068.jpg,6,Neutrofil,6,Neutrofil,0.660022,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1070.jpg,6,Neutrofil,6,Neutrofil,0.904607,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1073.jpg,6,Neutrofil,6,Neutrofil,0.861801,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1075.jpg,6,Neutrofil,2,Erytroblast,0.458156,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1076.jpg,6,Neutrofil,6,Neutrofil,0.624766,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1078.jpg,6,Neutrofil,2,Erytroblast,0.427987,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/108.jpg,6,Neutrofil,7,Plytka krwi,0.697716,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1080.jpg,6,Neutrofil,6,Neutrofil,0.873795,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1081.jpg,6,Neutrofil,6,Neutrofil,0.486396,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1082.jpg,6,Neutrofil,2,Erytroblast,0.583252,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1083.jpg,6,Neutrofil,6,Neutrofil,0.834285,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1084.jpg,6,Neutrofil,6,Neutrofil,0.470005,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1085.jpg,6,Neutrofil,7,Plytka krwi,0.531311,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1086.jpg,6,Neutrofil,7,Plytka krwi,0.590062,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1087.jpg,6,Neutrofil,7,Plytka krwi,0.445607,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1088.jpg,6,Neutrofil,6,Neutrofil,0.925963,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1090.jpg,6,Neutrofil,6,Neutrofil,0.750169,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1091.jpg,6,Neutrofil,6,Neutrofil,0.572964,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1093.jpg,6,Neutrofil,6,Neutrofil,0.88842,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1095.jpg,6,Neutrofil,6,Neutrofil,0.942605,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1099.jpg,6,Neutrofil,6,Neutrofil,0.483639,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/11.jpg,6,Neutrofil,6,Neutrofil,0.769691,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/110.jpg,6,Neutrofil,2,Erytroblast,0.895879,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1101.jpg,6,Neutrofil,7,Plytka krwi,0.613573,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1104.jpg,6,Neutrofil,7,Plytka krwi,0.609101,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1108.jpg,6,Neutrofil,6,Neutrofil,0.872063,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1109.jpg,6,Neutrofil,6,Neutrofil,0.728028,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1113.jpg,6,Neutrofil,6,Neutrofil,0.408964,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1114.jpg,6,Neutrofil,6,Neutrofil,0.945386,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1116.jpg,6,Neutrofil,6,Neutrofil,0.951689,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1122.jpg,6,Neutrofil,6,Neutrofil,0.901227,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1124.jpg,6,Neutrofil,6,Neutrofil,0.963061,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1127.jpg,6,Neutrofil,6,Neutrofil,0.944534,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1129.jpg,6,Neutrofil,6,Neutrofil,0.699495,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/113.jpg,6,Neutrofil,6,Neutrofil,0.791736,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1131.jpg,6,Neutrofil,3,Niedojrzaly granulocyt,0.26503,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1132.jpg,6,Neutrofil,6,Neutrofil,0.939568,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1135.jpg,6,Neutrofil,6,Neutrofil,0.942332,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1136.jpg,6,Neutrofil,6,Neutrofil,0.948282,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/114.jpg,6,Neutrofil,6,Neutrofil,0.761072,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1141.jpg,6,Neutrofil,2,Erytroblast,0.904313,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1142.jpg,6,Neutrofil,6,Neutrofil,0.949214,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1143.jpg,6,Neutrofil,6,Neutrofil,0.929546,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1144.jpg,6,Neutrofil,6,Neutrofil,0.738089,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1146.jpg,6,Neutrofil,6,Neutrofil,0.956151,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1148.jpg,6,Neutrofil,2,Erytroblast,0.38912,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/115.jpg,6,Neutrofil,2,Erytroblast,0.407155,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1151.jpg,6,Neutrofil,6,Neutrofil,0.884075,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1154.jpg,6,Neutrofil,6,Neutrofil,0.620508,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1157.jpg,6,Neutrofil,6,Neutrofil,0.337177,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1158.jpg,6,Neutrofil,6,Neutrofil,0.930301,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1159.jpg,6,Neutrofil,6,Neutrofil,0.753036,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/116.jpg,6,Neutrofil,6,Neutrofil,0.856263,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1160.jpg,6,Neutrofil,7,Plytka krwi,0.601785,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1162.jpg,6,Neutrofil,6,Neutrofil,0.934869,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1163.jpg,6,Neutrofil,6,Neutrofil,0.944389,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1164.jpg,6,Neutrofil,6,Neutrofil,0.686429,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1170.jpg,6,Neutrofil,6,Neutrofil,0.948262,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1171.jpg,6,Neutrofil,6,Neutrofil,0.948802,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1174.jpg,6,Neutrofil,6,Neutrofil,0.948106,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1175.jpg,6,Neutrofil,6,Neutrofil,0.949335,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1177.jpg,6,Neutrofil,6,Neutrofil,0.518123,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/118.jpg,6,Neutrofil,6,Neutrofil,0.476634,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1180.jpg,6,Neutrofil,2,Erytroblast,0.70951,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1181.jpg,6,Neutrofil,6,Neutrofil,0.87472,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1182.jpg,6,Neutrofil,6,Neutrofil,0.846364,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1183.jpg,6,Neutrofil,6,Neutrofil,0.791446,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1184.jpg,6,Neutrofil,6,Neutrofil,0.793839,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1187.jpg,6,Neutrofil,6,Neutrofil,0.506307,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1188.jpg,6,Neutrofil,6,Neutrofil,0.913143,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1189.jpg,6,Neutrofil,6,Neutrofil,0.814806,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1190.jpg,6,Neutrofil,6,Neutrofil,0.945359,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1192.jpg,6,Neutrofil,6,Neutrofil,0.914001,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1193.jpg,6,Neutrofil,6,Neutrofil,0.878651,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1195.jpg,6,Neutrofil,7,Plytka krwi,0.655226,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1197.jpg,6,Neutrofil,6,Neutrofil,0.858837,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1199.jpg,6,Neutrofil,6,Neutrofil,0.93008,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/120.jpg,6,Neutrofil,7,Plytka krwi,0.361637,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1200.jpg,6,Neutrofil,6,Neutrofil,0.935789,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1203.jpg,6,Neutrofil,6,Neutrofil,0.94783,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1205.jpg,6,Neutrofil,6,Neutrofil,0.95768,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1206.jpg,6,Neutrofil,2,Erytroblast,0.517605,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1207.jpg,6,Neutrofil,6,Neutrofil,0.757544,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1209.jpg,6,Neutrofil,6,Neutrofil,0.91618,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1210.jpg,6,Neutrofil,6,Neutrofil,0.950768,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1211.jpg,6,Neutrofil,6,Neutrofil,0.931449,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1214.jpg,6,Neutrofil,6,Neutrofil,0.955094,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1216.jpg,6,Neutrofil,6,Neutrofil,0.943485,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1217.jpg,6,Neutrofil,6,Neutrofil,0.953734,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1218.jpg,6,Neutrofil,6,Neutrofil,0.953135,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1219.jpg,6,Neutrofil,6,Neutrofil,0.931269,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1220.jpg,6,Neutrofil,6,Neutrofil,0.940127,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1222.jpg,6,Neutrofil,6,Neutrofil,0.928142,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1225.jpg,6,Neutrofil,6,Neutrofil,0.859746,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1227.jpg,6,Neutrofil,6,Neutrofil,0.952894,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1228.jpg,6,Neutrofil,6,Neutrofil,0.947531,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1229.jpg,6,Neutrofil,6,Neutrofil,0.949208,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/123.jpg,6,Neutrofil,2,Erytroblast,0.906343,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1230.jpg,6,Neutrofil,6,Neutrofil,0.96047,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1231.jpg,6,Neutrofil,6,Neutrofil,0.945552,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1232.jpg,6,Neutrofil,6,Neutrofil,0.955498,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1233.jpg,6,Neutrofil,6,Neutrofil,0.934292,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1235.jpg,6,Neutrofil,6,Neutrofil,0.95198,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1237.jpg,6,Neutrofil,6,Neutrofil,0.915282,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1238.jpg,6,Neutrofil,6,Neutrofil,0.923895,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/124.jpg,6,Neutrofil,2,Erytroblast,0.880172,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1241.jpg,6,Neutrofil,6,Neutrofil,0.940252,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1244.jpg,6,Neutrofil,6,Neutrofil,0.927946,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1245.jpg,6,Neutrofil,6,Neutrofil,0.909984,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1247.jpg,6,Neutrofil,6,Neutrofil,0.860455,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1255.jpg,6,Neutrofil,6,Neutrofil,0.937014,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1256.jpg,6,Neutrofil,6,Neutrofil,0.784839,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1259.jpg,6,Neutrofil,6,Neutrofil,0.945759,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1260.jpg,6,Neutrofil,6,Neutrofil,0.553157,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1261.jpg,6,Neutrofil,6,Neutrofil,0.941691,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1262.jpg,6,Neutrofil,6,Neutrofil,0.951332,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1264.jpg,6,Neutrofil,6,Neutrofil,0.946385,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1265.jpg,6,Neutrofil,6,Neutrofil,0.954736,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1267.jpg,6,Neutrofil,6,Neutrofil,0.953403,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1268.jpg,6,Neutrofil,6,Neutrofil,0.942669,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1269.jpg,6,Neutrofil,6,Neutrofil,0.956124,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1271.jpg,6,Neutrofil,6,Neutrofil,0.93668,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1273.jpg,6,Neutrofil,6,Neutrofil,0.954107,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1275.jpg,6,Neutrofil,6,Neutrofil,0.904172,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1276.jpg,6,Neutrofil,6,Neutrofil,0.926165,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1277.jpg,6,Neutrofil,6,Neutrofil,0.951533,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1278.jpg,6,Neutrofil,6,Neutrofil,0.94074,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1280.jpg,6,Neutrofil,6,Neutrofil,0.939368,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1282.jpg,6,Neutrofil,6,Neutrofil,0.939889,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1283.jpg,6,Neutrofil,6,Neutrofil,0.945847,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1285.jpg,6,Neutrofil,6,Neutrofil,0.92966,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1286.jpg,6,Neutrofil,6,Neutrofil,0.95242,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1288.jpg,6,Neutrofil,6,Neutrofil,0.945887,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1289.jpg,6,Neutrofil,6,Neutrofil,0.931819,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1291.jpg,6,Neutrofil,6,Neutrofil,0.934981,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1292.jpg,6,Neutrofil,6,Neutrofil,0.949872,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1295.jpg,6,Neutrofil,6,Neutrofil,0.931745,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1296.jpg,6,Neutrofil,6,Neutrofil,0.720285,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1297.jpg,6,Neutrofil,6,Neutrofil,0.543873,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1299.jpg,6,Neutrofil,2,Erytroblast,0.676974,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/130.jpg,6,Neutrofil,2,Erytroblast,0.776014,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1300.jpg,6,Neutrofil,6,Neutrofil,0.942286,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1301.jpg,6,Neutrofil,7,Plytka krwi,0.41071,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1302.jpg,6,Neutrofil,6,Neutrofil,0.940255,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1307.jpg,6,Neutrofil,6,Neutrofil,0.618423,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1308.jpg,6,Neutrofil,6,Neutrofil,0.957477,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/131.jpg,6,Neutrofil,2,Erytroblast,0.631677,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1310.jpg,6,Neutrofil,6,Neutrofil,0.962381,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1311.jpg,6,Neutrofil,6,Neutrofil,0.956531,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1312.jpg,6,Neutrofil,6,Neutrofil,0.941954,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1313.jpg,6,Neutrofil,6,Neutrofil,0.94238,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1317.jpg,6,Neutrofil,6,Neutrofil,0.958395,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1318.jpg,6,Neutrofil,6,Neutrofil,0.965259,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1320.jpg,6,Neutrofil,6,Neutrofil,0.958993,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1321.jpg,6,Neutrofil,2,Erytroblast,0.489,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1322.jpg,6,Neutrofil,2,Erytroblast,0.810894,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1323.jpg,6,Neutrofil,6,Neutrofil,0.622075,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1324.jpg,6,Neutrofil,6,Neutrofil,0.934601,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1325.jpg,6,Neutrofil,7,Plytka krwi,0.785467,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1327.jpg,6,Neutrofil,2,Erytroblast,0.552108,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1328.jpg,6,Neutrofil,6,Neutrofil,0.959503,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1330.jpg,6,Neutrofil,6,Neutrofil,0.933286,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1332.jpg,6,Neutrofil,6,Neutrofil,0.917015,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1334.jpg,6,Neutrofil,6,Neutrofil,0.907817,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1335.jpg,6,Neutrofil,7,Plytka krwi,0.680816,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1336.jpg,6,Neutrofil,6,Neutrofil,0.589925,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1337.jpg,6,Neutrofil,6,Neutrofil,0.836659,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1338.jpg,6,Neutrofil,7,Plytka krwi,0.522229,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/134.jpg,6,Neutrofil,2,Erytroblast,0.707753,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1340.jpg,6,Neutrofil,7,Plytka krwi,0.563549,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1341.jpg,6,Neutrofil,6,Neutrofil,0.883519,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1343.jpg,6,Neutrofil,6,Neutrofil,0.453218,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1345.jpg,6,Neutrofil,6,Neutrofil,0.9195,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1346.jpg,6,Neutrofil,7,Plytka krwi,0.795593,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1348.jpg,6,Neutrofil,7,Plytka krwi,0.470949,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1349.jpg,6,Neutrofil,7,Plytka krwi,0.799923,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/135.jpg,6,Neutrofil,2,Erytroblast,0.41654,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1350.jpg,6,Neutrofil,7,Plytka krwi,0.660937,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1351.jpg,6,Neutrofil,7,Plytka krwi,0.483584,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1352.jpg,6,Neutrofil,7,Plytka krwi,0.735325,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1353.jpg,6,Neutrofil,6,Neutrofil,0.470467,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1354.jpg,6,Neutrofil,7,Plytka krwi,0.725261,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1356.jpg,6,Neutrofil,7,Plytka krwi,0.607286,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1357.jpg,6,Neutrofil,6,Neutrofil,0.932979,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1358.jpg,6,Neutrofil,6,Neutrofil,0.937809,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1359.jpg,6,Neutrofil,6,Neutrofil,0.886495,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/136.jpg,6,Neutrofil,2,Erytroblast,0.442017,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1360.jpg,6,Neutrofil,6,Neutrofil,0.940537,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1361.jpg,6,Neutrofil,6,Neutrofil,0.874516,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1362.jpg,6,Neutrofil,6,Neutrofil,0.338395,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1363.jpg,6,Neutrofil,2,Erytroblast,0.83085,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1364.jpg,6,Neutrofil,6,Neutrofil,0.879841,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1365.jpg,6,Neutrofil,6,Neutrofil,0.853651,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1366.jpg,6,Neutrofil,6,Neutrofil,0.52394,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1367.jpg,6,Neutrofil,6,Neutrofil,0.916623,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1368.jpg,6,Neutrofil,6,Neutrofil,0.961128,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1371.jpg,6,Neutrofil,6,Neutrofil,0.939029,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1376.jpg,6,Neutrofil,6,Neutrofil,0.719134,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1380.jpg,6,Neutrofil,6,Neutrofil,0.693515,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1383.jpg,6,Neutrofil,6,Neutrofil,0.701949,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1386.jpg,6,Neutrofil,6,Neutrofil,0.928519,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1389.jpg,6,Neutrofil,6,Neutrofil,0.957894,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1391.jpg,6,Neutrofil,6,Neutrofil,0.961524,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1392.jpg,6,Neutrofil,6,Neutrofil,0.953087,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1393.jpg,6,Neutrofil,6,Neutrofil,0.963283,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1394.jpg,6,Neutrofil,6,Neutrofil,0.934497,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1395.jpg,6,Neutrofil,6,Neutrofil,0.961063,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1396.jpg,6,Neutrofil,6,Neutrofil,0.968303,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1398.jpg,6,Neutrofil,6,Neutrofil,0.958784,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1399.jpg,6,Neutrofil,6,Neutrofil,0.953852,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1401.jpg,6,Neutrofil,6,Neutrofil,0.949973,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1406.jpg,6,Neutrofil,6,Neutrofil,0.960627,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1407.jpg,6,Neutrofil,6,Neutrofil,0.873289,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1408.jpg,6,Neutrofil,6,Neutrofil,0.944066,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1418.jpg,6,Neutrofil,6,Neutrofil,0.946481,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/142.jpg,6,Neutrofil,2,Erytroblast,0.908712,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1420.jpg,6,Neutrofil,6,Neutrofil,0.538365,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1422.jpg,6,Neutrofil,6,Neutrofil,0.892366,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1425.jpg,6,Neutrofil,6,Neutrofil,0.899566,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1426.jpg,6,Neutrofil,6,Neutrofil,0.866861,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1427.jpg,6,Neutrofil,6,Neutrofil,0.923168,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1428.jpg,6,Neutrofil,6,Neutrofil,0.677721,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/143.jpg,6,Neutrofil,7,Plytka krwi,0.602277,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1430.jpg,6,Neutrofil,6,Neutrofil,0.93877,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1431.jpg,6,Neutrofil,6,Neutrofil,0.95179,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1434.jpg,6,Neutrofil,2,Erytroblast,0.425081,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1437.jpg,6,Neutrofil,6,Neutrofil,0.507532,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1440.jpg,6,Neutrofil,6,Neutrofil,0.872641,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1441.jpg,6,Neutrofil,6,Neutrofil,0.726475,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1443.jpg,6,Neutrofil,6,Neutrofil,0.507931,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1445.jpg,6,Neutrofil,6,Neutrofil,0.705217,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1448.jpg,6,Neutrofil,6,Neutrofil,0.933208,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1449.jpg,6,Neutrofil,6,Neutrofil,0.936448,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/145.jpg,6,Neutrofil,6,Neutrofil,0.705478,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1450.jpg,6,Neutrofil,6,Neutrofil,0.951212,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1452.jpg,6,Neutrofil,2,Erytroblast,0.550621,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1455.jpg,6,Neutrofil,6,Neutrofil,0.956909,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1457.jpg,6,Neutrofil,6,Neutrofil,0.817246,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1458.jpg,6,Neutrofil,6,Neutrofil,0.906027,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1460.jpg,6,Neutrofil,6,Neutrofil,0.932611,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1461.jpg,6,Neutrofil,2,Erytroblast,0.533216,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1463.jpg,6,Neutrofil,6,Neutrofil,0.67002,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1464.jpg,6,Neutrofil,6,Neutrofil,0.883727,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1465.jpg,6,Neutrofil,6,Neutrofil,0.839881,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1466.jpg,6,Neutrofil,6,Neutrofil,0.957599,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1469.jpg,6,Neutrofil,2,Erytroblast,0.865565,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1470.jpg,6,Neutrofil,6,Neutrofil,0.870316,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1471.jpg,6,Neutrofil,6,Neutrofil,0.714095,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1474.jpg,6,Neutrofil,6,Neutrofil,0.940368,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1476.jpg,6,Neutrofil,2,Erytroblast,0.426074,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1479.jpg,6,Neutrofil,6,Neutrofil,0.930795,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1481.jpg,6,Neutrofil,6,Neutrofil,0.468242,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1482.jpg,6,Neutrofil,2,Erytroblast,0.314952,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1483.jpg,6,Neutrofil,6,Neutrofil,0.96136,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1485.jpg,6,Neutrofil,6,Neutrofil,0.95532,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1486.jpg,6,Neutrofil,6,Neutrofil,0.83004,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1487.jpg,6,Neutrofil,6,Neutrofil,0.910996,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1488.jpg,6,Neutrofil,2,Erytroblast,0.805856,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1489.jpg,6,Neutrofil,6,Neutrofil,0.896792,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/149.jpg,6,Neutrofil,6,Neutrofil,0.927002,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1490.jpg,6,Neutrofil,6,Neutrofil,0.895625,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1491.jpg,6,Neutrofil,6,Neutrofil,0.936376,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1493.jpg,6,Neutrofil,6,Neutrofil,0.944628,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1494.jpg,6,Neutrofil,6,Neutrofil,0.701531,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1498.jpg,6,Neutrofil,6,Neutrofil,0.929541,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/15.jpg,6,Neutrofil,6,Neutrofil,0.672578,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1501.jpg,6,Neutrofil,6,Neutrofil,0.95181,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1502.jpg,6,Neutrofil,6,Neutrofil,0.924634,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1504.jpg,6,Neutrofil,2,Erytroblast,0.732265,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1505.jpg,6,Neutrofil,7,Plytka krwi,0.425444,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1507.jpg,6,Neutrofil,6,Neutrofil,0.94435,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1510.jpg,6,Neutrofil,6,Neutrofil,0.945193,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1511.jpg,6,Neutrofil,6,Neutrofil,0.965054,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1512.jpg,6,Neutrofil,6,Neutrofil,0.93205,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1513.jpg,6,Neutrofil,6,Neutrofil,0.964427,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1515.jpg,6,Neutrofil,6,Neutrofil,0.913104,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1517.jpg,6,Neutrofil,6,Neutrofil,0.372918,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1518.jpg,6,Neutrofil,6,Neutrofil,0.855914,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/152.jpg,6,Neutrofil,6,Neutrofil,0.94036,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1520.jpg,6,Neutrofil,6,Neutrofil,0.932918,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1521.jpg,6,Neutrofil,6,Neutrofil,0.880918,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1522.jpg,6,Neutrofil,6,Neutrofil,0.955523,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1525.jpg,6,Neutrofil,6,Neutrofil,0.960719,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1526.jpg,6,Neutrofil,6,Neutrofil,0.963025,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1527.jpg,6,Neutrofil,6,Neutrofil,0.951616,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1528.jpg,6,Neutrofil,6,Neutrofil,0.922056,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1531.jpg,6,Neutrofil,6,Neutrofil,0.941686,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1532.jpg,6,Neutrofil,6,Neutrofil,0.529111,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1533.jpg,6,Neutrofil,6,Neutrofil,0.945954,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1534.jpg,6,Neutrofil,6,Neutrofil,0.953376,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1536.jpg,6,Neutrofil,6,Neutrofil,0.904404,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/154.jpg,6,Neutrofil,6,Neutrofil,0.484304,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1540.jpg,6,Neutrofil,6,Neutrofil,0.955189,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1542.jpg,6,Neutrofil,6,Neutrofil,0.804388,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1544.jpg,6,Neutrofil,6,Neutrofil,0.956258,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1549.jpg,6,Neutrofil,6,Neutrofil,0.952364,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1550.jpg,6,Neutrofil,6,Neutrofil,0.956841,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1552.jpg,6,Neutrofil,6,Neutrofil,0.950145,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1553.jpg,6,Neutrofil,6,Neutrofil,0.754201,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1556.jpg,6,Neutrofil,6,Neutrofil,0.735776,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1557.jpg,6,Neutrofil,6,Neutrofil,0.951485,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1559.jpg,6,Neutrofil,6,Neutrofil,0.788219,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1560.jpg,6,Neutrofil,6,Neutrofil,0.961846,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1562.jpg,6,Neutrofil,6,Neutrofil,0.92455,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1563.jpg,6,Neutrofil,6,Neutrofil,0.821592,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1565.jpg,6,Neutrofil,6,Neutrofil,0.958488,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1568.jpg,6,Neutrofil,6,Neutrofil,0.955138,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1569.jpg,6,Neutrofil,6,Neutrofil,0.83875,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/157.jpg,6,Neutrofil,7,Plytka krwi,0.709044,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1571.jpg,6,Neutrofil,2,Erytroblast,0.844375,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1572.jpg,6,Neutrofil,6,Neutrofil,0.950163,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1573.jpg,6,Neutrofil,6,Neutrofil,0.928333,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1575.jpg,6,Neutrofil,6,Neutrofil,0.962924,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1578.jpg,6,Neutrofil,6,Neutrofil,0.956225,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1579.jpg,6,Neutrofil,6,Neutrofil,0.961725,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1580.jpg,6,Neutrofil,6,Neutrofil,0.944084,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1582.jpg,6,Neutrofil,6,Neutrofil,0.957958,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1586.jpg,6,Neutrofil,6,Neutrofil,0.951105,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1589.jpg,6,Neutrofil,6,Neutrofil,0.700494,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1590.jpg,6,Neutrofil,6,Neutrofil,0.961659,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1591.jpg,6,Neutrofil,2,Erytroblast,0.76155,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1592.jpg,6,Neutrofil,2,Erytroblast,0.91588,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1593.jpg,6,Neutrofil,6,Neutrofil,0.849632,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1596.jpg,6,Neutrofil,6,Neutrofil,0.88133,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1598.jpg,6,Neutrofil,6,Neutrofil,0.960536,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1599.jpg,6,Neutrofil,6,Neutrofil,0.633286,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/16.jpg,6,Neutrofil,7,Plytka krwi,0.585492,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/160.jpg,6,Neutrofil,6,Neutrofil,0.474348,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1601.jpg,6,Neutrofil,2,Erytroblast,0.960365,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1602.jpg,6,Neutrofil,6,Neutrofil,0.923884,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1603.jpg,6,Neutrofil,6,Neutrofil,0.838941,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1605.jpg,6,Neutrofil,6,Neutrofil,0.868026,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1606.jpg,6,Neutrofil,6,Neutrofil,0.940034,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1607.jpg,6,Neutrofil,2,Erytroblast,0.638885,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1608.jpg,6,Neutrofil,6,Neutrofil,0.951803,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1611.jpg,6,Neutrofil,6,Neutrofil,0.929897,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1612.jpg,6,Neutrofil,6,Neutrofil,0.957074,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1613.jpg,6,Neutrofil,6,Neutrofil,0.401492,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1616.jpg,6,Neutrofil,2,Erytroblast,0.543986,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1617.jpg,6,Neutrofil,2,Erytroblast,0.709096,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1618.jpg,6,Neutrofil,2,Erytroblast,0.797531,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1619.jpg,6,Neutrofil,2,Erytroblast,0.912715,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/162.jpg,6,Neutrofil,7,Plytka krwi,0.726652,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1622.jpg,6,Neutrofil,6,Neutrofil,0.95689,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1623.jpg,6,Neutrofil,6,Neutrofil,0.959355,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1625.jpg,6,Neutrofil,6,Neutrofil,0.918864,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1626.jpg,6,Neutrofil,6,Neutrofil,0.951126,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1631.jpg,6,Neutrofil,6,Neutrofil,0.954842,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1633.jpg,6,Neutrofil,6,Neutrofil,0.946249,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1636.jpg,6,Neutrofil,6,Neutrofil,0.839846,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1638.jpg,6,Neutrofil,2,Erytroblast,0.436138,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/164.jpg,6,Neutrofil,5,Monocyt,0.617017,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1640.jpg,6,Neutrofil,2,Erytroblast,0.854516,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1642.jpg,6,Neutrofil,2,Erytroblast,0.748091,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1646.jpg,6,Neutrofil,6,Neutrofil,0.90282,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1647.jpg,6,Neutrofil,6,Neutrofil,0.299755,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1648.jpg,6,Neutrofil,6,Neutrofil,0.783986,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1650.jpg,6,Neutrofil,6,Neutrofil,0.928925,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1652.jpg,6,Neutrofil,6,Neutrofil,0.908636,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1653.jpg,6,Neutrofil,6,Neutrofil,0.960624,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1656.jpg,6,Neutrofil,6,Neutrofil,0.951183,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1657.jpg,6,Neutrofil,6,Neutrofil,0.957453,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1660.jpg,6,Neutrofil,6,Neutrofil,0.822395,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1662.jpg,6,Neutrofil,6,Neutrofil,0.912736,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1663.jpg,6,Neutrofil,6,Neutrofil,0.88589,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1665.jpg,6,Neutrofil,6,Neutrofil,0.812275,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1666.jpg,6,Neutrofil,2,Erytroblast,0.738412,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1671.jpg,6,Neutrofil,6,Neutrofil,0.963217,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1672.jpg,6,Neutrofil,6,Neutrofil,0.960433,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1676.jpg,6,Neutrofil,6,Neutrofil,0.954439,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1678.jpg,6,Neutrofil,6,Neutrofil,0.879338,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1679.jpg,6,Neutrofil,6,Neutrofil,0.944452,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1682.jpg,6,Neutrofil,6,Neutrofil,0.95471,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1685.jpg,6,Neutrofil,6,Neutrofil,0.949479,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/169.jpg,6,Neutrofil,6,Neutrofil,0.636728,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1691.jpg,6,Neutrofil,6,Neutrofil,0.961949,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1692.jpg,6,Neutrofil,2,Erytroblast,0.537127,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1694.jpg,6,Neutrofil,6,Neutrofil,0.759021,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1695.jpg,6,Neutrofil,6,Neutrofil,0.804992,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1697.jpg,6,Neutrofil,6,Neutrofil,0.958468,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1699.jpg,6,Neutrofil,1,Eozynofil,0.382713,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/17.jpg,6,Neutrofil,2,Erytroblast,0.690852,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1703.jpg,6,Neutrofil,6,Neutrofil,0.669207,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1704.jpg,6,Neutrofil,6,Neutrofil,0.952786,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1705.jpg,6,Neutrofil,6,Neutrofil,0.459783,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1706.jpg,6,Neutrofil,6,Neutrofil,0.953831,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1708.jpg,6,Neutrofil,6,Neutrofil,0.95709,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1710.jpg,6,Neutrofil,6,Neutrofil,0.908514,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1711.jpg,6,Neutrofil,6,Neutrofil,0.950299,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1716.jpg,6,Neutrofil,6,Neutrofil,0.936158,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1718.jpg,6,Neutrofil,6,Neutrofil,0.753562,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1719.jpg,6,Neutrofil,6,Neutrofil,0.939088,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1720.jpg,6,Neutrofil,6,Neutrofil,0.920799,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1723.jpg,6,Neutrofil,6,Neutrofil,0.919251,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1725.jpg,6,Neutrofil,2,Erytroblast,0.559143,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1726.jpg,6,Neutrofil,6,Neutrofil,0.958227,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1727.jpg,6,Neutrofil,6,Neutrofil,0.94367,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1728.jpg,6,Neutrofil,6,Neutrofil,0.944673,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1729.jpg,6,Neutrofil,6,Neutrofil,0.568096,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1730.jpg,6,Neutrofil,6,Neutrofil,0.89254,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1731.jpg,6,Neutrofil,6,Neutrofil,0.953203,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1732.jpg,6,Neutrofil,6,Neutrofil,0.704909,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1733.jpg,6,Neutrofil,6,Neutrofil,0.938088,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1737.jpg,6,Neutrofil,6,Neutrofil,0.959762,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1738.jpg,6,Neutrofil,6,Neutrofil,0.958936,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1740.jpg,6,Neutrofil,6,Neutrofil,0.814798,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1745.jpg,6,Neutrofil,6,Neutrofil,0.846742,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1748.jpg,6,Neutrofil,6,Neutrofil,0.917891,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1749.jpg,6,Neutrofil,6,Neutrofil,0.958521,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1750.jpg,6,Neutrofil,6,Neutrofil,0.757634,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1751.jpg,6,Neutrofil,6,Neutrofil,0.940783,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1753.jpg,6,Neutrofil,6,Neutrofil,0.943232,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1754.jpg,6,Neutrofil,6,Neutrofil,0.957259,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1758.jpg,6,Neutrofil,2,Erytroblast,0.638246,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1761.jpg,6,Neutrofil,6,Neutrofil,0.960141,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1762.jpg,6,Neutrofil,6,Neutrofil,0.56572,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1763.jpg,6,Neutrofil,6,Neutrofil,0.9208,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1764.jpg,6,Neutrofil,6,Neutrofil,0.387199,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1766.jpg,6,Neutrofil,6,Neutrofil,0.960003,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1767.jpg,6,Neutrofil,6,Neutrofil,0.964192,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1768.jpg,6,Neutrofil,6,Neutrofil,0.776693,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1774.jpg,6,Neutrofil,6,Neutrofil,0.952177,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1775.jpg,6,Neutrofil,6,Neutrofil,0.965236,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1778.jpg,6,Neutrofil,7,Plytka krwi,0.752411,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1779.jpg,6,Neutrofil,6,Neutrofil,0.864972,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1782.jpg,6,Neutrofil,6,Neutrofil,0.66971,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1783.jpg,6,Neutrofil,6,Neutrofil,0.826388,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1787.jpg,6,Neutrofil,6,Neutrofil,0.640488,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1789.jpg,6,Neutrofil,2,Erytroblast,0.635064,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1790.jpg,6,Neutrofil,6,Neutrofil,0.944536,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1793.jpg,6,Neutrofil,6,Neutrofil,0.954758,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1798.jpg,6,Neutrofil,2,Erytroblast,0.892264,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/180.jpg,6,Neutrofil,7,Plytka krwi,0.78748,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1800.jpg,6,Neutrofil,6,Neutrofil,0.924646,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1801.jpg,6,Neutrofil,6,Neutrofil,0.960858,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1802.jpg,6,Neutrofil,6,Neutrofil,0.957629,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1805.jpg,6,Neutrofil,6,Neutrofil,0.970988,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1807.jpg,6,Neutrofil,6,Neutrofil,0.946515,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1809.jpg,6,Neutrofil,6,Neutrofil,0.950821,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1810.jpg,6,Neutrofil,6,Neutrofil,0.949942,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1811.jpg,6,Neutrofil,6,Neutrofil,0.939139,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1812.jpg,6,Neutrofil,6,Neutrofil,0.837524,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1816.jpg,6,Neutrofil,6,Neutrofil,0.952552,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1820.jpg,6,Neutrofil,6,Neutrofil,0.957335,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1821.jpg,6,Neutrofil,6,Neutrofil,0.959858,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1823.jpg,6,Neutrofil,6,Neutrofil,0.90914,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1825.jpg,6,Neutrofil,6,Neutrofil,0.908575,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1826.jpg,6,Neutrofil,6,Neutrofil,0.959122,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1827.jpg,6,Neutrofil,6,Neutrofil,0.956364,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1828.jpg,6,Neutrofil,6,Neutrofil,0.960856,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/183.jpg,6,Neutrofil,6,Neutrofil,0.948821,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1830.jpg,6,Neutrofil,6,Neutrofil,0.934946,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1831.jpg,6,Neutrofil,6,Neutrofil,0.954477,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1835.jpg,6,Neutrofil,6,Neutrofil,0.96107,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1837.jpg,6,Neutrofil,6,Neutrofil,0.95897,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1841.jpg,6,Neutrofil,6,Neutrofil,0.943081,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1842.jpg,6,Neutrofil,6,Neutrofil,0.884931,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1844.jpg,6,Neutrofil,6,Neutrofil,0.957318,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1846.jpg,6,Neutrofil,6,Neutrofil,0.950381,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1848.jpg,6,Neutrofil,6,Neutrofil,0.96366,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1849.jpg,6,Neutrofil,6,Neutrofil,0.964735,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1853.jpg,6,Neutrofil,6,Neutrofil,0.937414,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1855.jpg,6,Neutrofil,6,Neutrofil,0.961171,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1858.jpg,6,Neutrofil,6,Neutrofil,0.955087,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1860.jpg,6,Neutrofil,7,Plytka krwi,0.721055,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1864.jpg,6,Neutrofil,6,Neutrofil,0.948672,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1865.jpg,6,Neutrofil,6,Neutrofil,0.900008,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1866.jpg,6,Neutrofil,6,Neutrofil,0.957757,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1868.jpg,6,Neutrofil,6,Neutrofil,0.954992,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/187.jpg,6,Neutrofil,6,Neutrofil,0.944734,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1870.jpg,6,Neutrofil,6,Neutrofil,0.965647,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1872.jpg,6,Neutrofil,6,Neutrofil,0.962058,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1874.jpg,6,Neutrofil,6,Neutrofil,0.959031,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1875.jpg,6,Neutrofil,6,Neutrofil,0.954433,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/188.jpg,6,Neutrofil,6,Neutrofil,0.552081,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1882.jpg,6,Neutrofil,6,Neutrofil,0.951582,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1883.jpg,6,Neutrofil,6,Neutrofil,0.95632,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1884.jpg,6,Neutrofil,6,Neutrofil,0.951306,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1886.jpg,6,Neutrofil,6,Neutrofil,0.798127,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1888.jpg,6,Neutrofil,6,Neutrofil,0.950746,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1889.jpg,6,Neutrofil,6,Neutrofil,0.957527,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1890.jpg,6,Neutrofil,6,Neutrofil,0.916504,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1891.jpg,6,Neutrofil,6,Neutrofil,0.69059,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1892.jpg,6,Neutrofil,6,Neutrofil,0.941161,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1893.jpg,6,Neutrofil,6,Neutrofil,0.902048,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1894.jpg,6,Neutrofil,6,Neutrofil,0.942823,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1895.jpg,6,Neutrofil,6,Neutrofil,0.960854,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1896.jpg,6,Neutrofil,6,Neutrofil,0.965529,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1897.jpg,6,Neutrofil,6,Neutrofil,0.959526,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1898.jpg,6,Neutrofil,6,Neutrofil,0.963,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1899.jpg,6,Neutrofil,6,Neutrofil,0.960825,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/19.jpg,6,Neutrofil,7,Plytka krwi,0.617172,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/190.jpg,6,Neutrofil,6,Neutrofil,0.948207,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1902.jpg,6,Neutrofil,6,Neutrofil,0.963395,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1903.jpg,6,Neutrofil,6,Neutrofil,0.962789,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1904.jpg,6,Neutrofil,6,Neutrofil,0.887334,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1905.jpg,6,Neutrofil,6,Neutrofil,0.958902,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1906.jpg,6,Neutrofil,6,Neutrofil,0.956521,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1907.jpg,6,Neutrofil,6,Neutrofil,0.947176,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1909.jpg,6,Neutrofil,6,Neutrofil,0.957365,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/191.jpg,6,Neutrofil,6,Neutrofil,0.959554,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1911.jpg,6,Neutrofil,6,Neutrofil,0.963506,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1912.jpg,6,Neutrofil,6,Neutrofil,0.965132,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1914.jpg,6,Neutrofil,6,Neutrofil,0.957084,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1915.jpg,6,Neutrofil,6,Neutrofil,0.773304,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1916.jpg,6,Neutrofil,6,Neutrofil,0.958455,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1918.jpg,6,Neutrofil,6,Neutrofil,0.965804,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/192.jpg,6,Neutrofil,6,Neutrofil,0.937608,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1920.jpg,6,Neutrofil,6,Neutrofil,0.952103,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1921.jpg,6,Neutrofil,6,Neutrofil,0.957407,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1922.jpg,6,Neutrofil,6,Neutrofil,0.941275,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1923.jpg,6,Neutrofil,6,Neutrofil,0.788219,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1926.jpg,6,Neutrofil,6,Neutrofil,0.95162,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1929.jpg,6,Neutrofil,6,Neutrofil,0.94569,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1930.jpg,6,Neutrofil,6,Neutrofil,0.852587,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1931.jpg,6,Neutrofil,6,Neutrofil,0.951949,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1935.jpg,6,Neutrofil,6,Neutrofil,0.960823,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1936.jpg,6,Neutrofil,6,Neutrofil,0.960521,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1937.jpg,6,Neutrofil,6,Neutrofil,0.963733,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1938.jpg,6,Neutrofil,6,Neutrofil,0.937715,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1939.jpg,6,Neutrofil,6,Neutrofil,0.959229,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/194.jpg,6,Neutrofil,6,Neutrofil,0.957271,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1940.jpg,6,Neutrofil,6,Neutrofil,0.956554,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1942.jpg,6,Neutrofil,6,Neutrofil,0.962256,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/195.jpg,6,Neutrofil,6,Neutrofil,0.856041,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1950.jpg,6,Neutrofil,6,Neutrofil,0.964194,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1953.jpg,6,Neutrofil,6,Neutrofil,0.958065,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1954.jpg,6,Neutrofil,6,Neutrofil,0.35667,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1958.jpg,6,Neutrofil,6,Neutrofil,0.948182,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1959.jpg,6,Neutrofil,6,Neutrofil,0.958687,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1961.jpg,6,Neutrofil,6,Neutrofil,0.942836,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1962.jpg,6,Neutrofil,6,Neutrofil,0.955985,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1963.jpg,6,Neutrofil,6,Neutrofil,0.945835,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1965.jpg,6,Neutrofil,6,Neutrofil,0.954767,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1967.jpg,6,Neutrofil,7,Plytka krwi,0.541596,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/197.jpg,6,Neutrofil,6,Neutrofil,0.959984,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1971.jpg,6,Neutrofil,6,Neutrofil,0.906724,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1973.jpg,6,Neutrofil,6,Neutrofil,0.929381,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1975.jpg,6,Neutrofil,6,Neutrofil,0.969207,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1976.jpg,6,Neutrofil,6,Neutrofil,0.967685,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1978.jpg,6,Neutrofil,6,Neutrofil,0.948062,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1980.jpg,6,Neutrofil,6,Neutrofil,0.763508,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1981.jpg,6,Neutrofil,2,Erytroblast,0.737761,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1982.jpg,6,Neutrofil,6,Neutrofil,0.94206,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1983.jpg,6,Neutrofil,6,Neutrofil,0.811962,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1984.jpg,6,Neutrofil,6,Neutrofil,0.952362,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1985.jpg,6,Neutrofil,6,Neutrofil,0.890168,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1987.jpg,6,Neutrofil,6,Neutrofil,0.648357,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1988.jpg,6,Neutrofil,7,Plytka krwi,0.905634,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/1992.jpg,6,Neutrofil,6,Neutrofil,0.947039,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1994.jpg,6,Neutrofil,6,Neutrofil,0.964797,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1996.jpg,6,Neutrofil,6,Neutrofil,0.92466,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1997.jpg,6,Neutrofil,6,Neutrofil,0.46509,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/1999.jpg,6,Neutrofil,6,Neutrofil,0.716404,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2.jpg,6,Neutrofil,6,Neutrofil,0.699614,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/20.jpg,6,Neutrofil,7,Plytka krwi,0.765725,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2001.jpg,6,Neutrofil,6,Neutrofil,0.952029,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2002.jpg,6,Neutrofil,6,Neutrofil,0.918026,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2003.jpg,6,Neutrofil,6,Neutrofil,0.909549,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2004.jpg,6,Neutrofil,6,Neutrofil,0.956159,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2005.jpg,6,Neutrofil,6,Neutrofil,0.95585,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2008.jpg,6,Neutrofil,7,Plytka krwi,0.805158,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2009.jpg,6,Neutrofil,6,Neutrofil,0.952523,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/201.jpg,6,Neutrofil,7,Plytka krwi,0.314656,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2012.jpg,6,Neutrofil,6,Neutrofil,0.861583,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2014.jpg,6,Neutrofil,6,Neutrofil,0.94498,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2015.jpg,6,Neutrofil,6,Neutrofil,0.939944,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2017.jpg,6,Neutrofil,6,Neutrofil,0.946958,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2018.jpg,6,Neutrofil,6,Neutrofil,0.910449,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/202.jpg,6,Neutrofil,6,Neutrofil,0.893556,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2020.jpg,6,Neutrofil,7,Plytka krwi,0.910497,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2021.jpg,6,Neutrofil,6,Neutrofil,0.965568,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2022.jpg,6,Neutrofil,6,Neutrofil,0.96338,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2023.jpg,6,Neutrofil,6,Neutrofil,0.421062,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2025.jpg,6,Neutrofil,6,Neutrofil,0.950399,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2026.jpg,6,Neutrofil,6,Neutrofil,0.967435,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2027.jpg,6,Neutrofil,6,Neutrofil,0.959922,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2028.jpg,6,Neutrofil,6,Neutrofil,0.955931,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2029.jpg,6,Neutrofil,6,Neutrofil,0.959981,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2030.jpg,6,Neutrofil,7,Plytka krwi,0.878274,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2032.jpg,6,Neutrofil,6,Neutrofil,0.953701,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2034.jpg,6,Neutrofil,6,Neutrofil,0.481731,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2035.jpg,6,Neutrofil,7,Plytka krwi,0.70774,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2036.jpg,6,Neutrofil,6,Neutrofil,0.958707,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2037.jpg,6,Neutrofil,6,Neutrofil,0.947516,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2039.jpg,6,Neutrofil,6,Neutrofil,0.953669,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/204.jpg,6,Neutrofil,6,Neutrofil,0.947998,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2042.jpg,6,Neutrofil,6,Neutrofil,0.954223,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2043.jpg,6,Neutrofil,6,Neutrofil,0.907001,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2045.jpg,6,Neutrofil,6,Neutrofil,0.953393,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2046.jpg,6,Neutrofil,6,Neutrofil,0.955834,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2047.jpg,6,Neutrofil,6,Neutrofil,0.970165,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2049.jpg,6,Neutrofil,6,Neutrofil,0.947127,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/205.jpg,6,Neutrofil,6,Neutrofil,0.861449,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2050.jpg,6,Neutrofil,6,Neutrofil,0.905991,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2052.jpg,6,Neutrofil,6,Neutrofil,0.942598,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2053.jpg,6,Neutrofil,7,Plytka krwi,0.494475,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2054.jpg,6,Neutrofil,7,Plytka krwi,0.562987,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2057.jpg,6,Neutrofil,6,Neutrofil,0.932641,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2059.jpg,6,Neutrofil,6,Neutrofil,0.951458,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/206.jpg,6,Neutrofil,2,Erytroblast,0.388579,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2060.jpg,6,Neutrofil,6,Neutrofil,0.958265,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2062.jpg,6,Neutrofil,6,Neutrofil,0.960369,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2063.jpg,6,Neutrofil,6,Neutrofil,0.951003,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2064.jpg,6,Neutrofil,6,Neutrofil,0.952115,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2066.jpg,6,Neutrofil,6,Neutrofil,0.958327,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2067.jpg,6,Neutrofil,6,Neutrofil,0.952032,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2069.jpg,6,Neutrofil,6,Neutrofil,0.945763,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2070.jpg,6,Neutrofil,6,Neutrofil,0.958634,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2071.jpg,6,Neutrofil,6,Neutrofil,0.95783,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2074.jpg,6,Neutrofil,6,Neutrofil,0.964796,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2075.jpg,6,Neutrofil,7,Plytka krwi,0.826378,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2076.jpg,6,Neutrofil,6,Neutrofil,0.961437,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2077.jpg,6,Neutrofil,6,Neutrofil,0.960675,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2079.jpg,6,Neutrofil,6,Neutrofil,0.961235,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/208.jpg,6,Neutrofil,6,Neutrofil,0.81747,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2080.jpg,6,Neutrofil,6,Neutrofil,0.948873,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2081.jpg,6,Neutrofil,6,Neutrofil,0.778121,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2082.jpg,6,Neutrofil,6,Neutrofil,0.962663,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2086.jpg,6,Neutrofil,6,Neutrofil,0.956519,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2088.jpg,6,Neutrofil,6,Neutrofil,0.947997,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2089.jpg,6,Neutrofil,7,Plytka krwi,0.464966,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/209.jpg,6,Neutrofil,7,Plytka krwi,0.482546,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2093.jpg,6,Neutrofil,6,Neutrofil,0.955658,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2094.jpg,6,Neutrofil,6,Neutrofil,0.962916,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2095.jpg,6,Neutrofil,6,Neutrofil,0.934022,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2098.jpg,6,Neutrofil,6,Neutrofil,0.929397,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2104.jpg,6,Neutrofil,6,Neutrofil,0.955242,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2107.jpg,6,Neutrofil,6,Neutrofil,0.828569,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2108.jpg,6,Neutrofil,6,Neutrofil,0.945559,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2109.jpg,6,Neutrofil,6,Neutrofil,0.95891,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/211.jpg,6,Neutrofil,6,Neutrofil,0.907015,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2110.jpg,6,Neutrofil,6,Neutrofil,0.744829,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2111.jpg,6,Neutrofil,6,Neutrofil,0.933652,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2112.jpg,6,Neutrofil,6,Neutrofil,0.948056,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2113.jpg,6,Neutrofil,6,Neutrofil,0.786225,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2117.jpg,6,Neutrofil,6,Neutrofil,0.960804,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2119.jpg,6,Neutrofil,6,Neutrofil,0.926257,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2121.jpg,6,Neutrofil,6,Neutrofil,0.92845,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2122.jpg,6,Neutrofil,6,Neutrofil,0.93196,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2123.jpg,6,Neutrofil,6,Neutrofil,0.926285,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2124.jpg,6,Neutrofil,6,Neutrofil,0.959423,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2125.jpg,6,Neutrofil,6,Neutrofil,0.953954,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2126.jpg,6,Neutrofil,6,Neutrofil,0.9378,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2128.jpg,6,Neutrofil,6,Neutrofil,0.963396,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2129.jpg,6,Neutrofil,6,Neutrofil,0.955653,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2130.jpg,6,Neutrofil,6,Neutrofil,0.889554,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2131.jpg,6,Neutrofil,6,Neutrofil,0.952358,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2133.jpg,6,Neutrofil,6,Neutrofil,0.93099,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2134.jpg,6,Neutrofil,6,Neutrofil,0.955693,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2135.jpg,6,Neutrofil,6,Neutrofil,0.950321,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2138.jpg,6,Neutrofil,6,Neutrofil,0.951734,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2139.jpg,6,Neutrofil,6,Neutrofil,0.95812,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/214.jpg,6,Neutrofil,2,Erytroblast,0.891194,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2140.jpg,6,Neutrofil,6,Neutrofil,0.676563,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2141.jpg,6,Neutrofil,6,Neutrofil,0.949046,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2146.jpg,6,Neutrofil,6,Neutrofil,0.776663,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2147.jpg,6,Neutrofil,6,Neutrofil,0.959731,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/215.jpg,6,Neutrofil,6,Neutrofil,0.792272,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2153.jpg,6,Neutrofil,6,Neutrofil,0.794556,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2154.jpg,6,Neutrofil,6,Neutrofil,0.954937,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2155.jpg,6,Neutrofil,6,Neutrofil,0.956121,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2158.jpg,6,Neutrofil,6,Neutrofil,0.960966,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2159.jpg,6,Neutrofil,6,Neutrofil,0.947461,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2160.jpg,6,Neutrofil,6,Neutrofil,0.948029,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2163.jpg,6,Neutrofil,6,Neutrofil,0.961933,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2169.jpg,6,Neutrofil,2,Erytroblast,0.58696,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2172.jpg,6,Neutrofil,6,Neutrofil,0.95514,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2174.jpg,6,Neutrofil,6,Neutrofil,0.713671,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2175.jpg,6,Neutrofil,6,Neutrofil,0.952089,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2177.jpg,6,Neutrofil,6,Neutrofil,0.947044,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2178.jpg,6,Neutrofil,6,Neutrofil,0.93764,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2181.jpg,6,Neutrofil,6,Neutrofil,0.954238,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2182.jpg,6,Neutrofil,6,Neutrofil,0.860138,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2184.jpg,6,Neutrofil,6,Neutrofil,0.947016,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/219.jpg,6,Neutrofil,6,Neutrofil,0.931766,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2190.jpg,6,Neutrofil,6,Neutrofil,0.795548,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2192.jpg,6,Neutrofil,6,Neutrofil,0.955221,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2194.jpg,6,Neutrofil,6,Neutrofil,0.663901,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2196.jpg,6,Neutrofil,6,Neutrofil,0.93313,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2198.jpg,6,Neutrofil,6,Neutrofil,0.96311,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/220.jpg,6,Neutrofil,2,Erytroblast,0.420812,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2201.jpg,6,Neutrofil,2,Erytroblast,0.409215,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2202.jpg,6,Neutrofil,6,Neutrofil,0.958835,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2204.jpg,6,Neutrofil,6,Neutrofil,0.953838,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2207.jpg,6,Neutrofil,6,Neutrofil,0.943415,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2209.jpg,6,Neutrofil,6,Neutrofil,0.934179,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/221.jpg,6,Neutrofil,6,Neutrofil,0.867845,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2211.jpg,6,Neutrofil,6,Neutrofil,0.939677,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2212.jpg,6,Neutrofil,6,Neutrofil,0.95852,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2213.jpg,6,Neutrofil,6,Neutrofil,0.955753,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2215.jpg,6,Neutrofil,6,Neutrofil,0.958304,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2216.jpg,6,Neutrofil,6,Neutrofil,0.923078,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2224.jpg,6,Neutrofil,6,Neutrofil,0.967772,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2227.jpg,6,Neutrofil,6,Neutrofil,0.928753,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2233.jpg,6,Neutrofil,6,Neutrofil,0.724073,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2234.jpg,6,Neutrofil,6,Neutrofil,0.951651,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2235.jpg,6,Neutrofil,6,Neutrofil,0.921339,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2236.jpg,6,Neutrofil,6,Neutrofil,0.829515,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2238.jpg,6,Neutrofil,6,Neutrofil,0.932483,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/225.jpg,6,Neutrofil,2,Erytroblast,0.95895,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2252.jpg,6,Neutrofil,6,Neutrofil,0.960511,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2253.jpg,6,Neutrofil,6,Neutrofil,0.950431,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2255.jpg,6,Neutrofil,6,Neutrofil,0.867584,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2256.jpg,6,Neutrofil,6,Neutrofil,0.947618,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2258.jpg,6,Neutrofil,6,Neutrofil,0.959598,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2261.jpg,6,Neutrofil,6,Neutrofil,0.9469,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2263.jpg,6,Neutrofil,6,Neutrofil,0.958504,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2266.jpg,6,Neutrofil,6,Neutrofil,0.923124,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2267.jpg,6,Neutrofil,6,Neutrofil,0.692941,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/227.jpg,6,Neutrofil,2,Erytroblast,0.918026,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2270.jpg,6,Neutrofil,6,Neutrofil,0.953968,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2272.jpg,6,Neutrofil,6,Neutrofil,0.938072,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2273.jpg,6,Neutrofil,6,Neutrofil,0.963378,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2274.jpg,6,Neutrofil,6,Neutrofil,0.953633,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2275.jpg,6,Neutrofil,6,Neutrofil,0.94284,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2277.jpg,6,Neutrofil,6,Neutrofil,0.956697,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/228.jpg,6,Neutrofil,2,Erytroblast,0.652732,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2280.jpg,6,Neutrofil,6,Neutrofil,0.944526,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2281.jpg,6,Neutrofil,6,Neutrofil,0.589122,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2283.jpg,6,Neutrofil,6,Neutrofil,0.92998,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2284.jpg,6,Neutrofil,6,Neutrofil,0.95741,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2285.jpg,6,Neutrofil,6,Neutrofil,0.913871,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/229.jpg,6,Neutrofil,2,Erytroblast,0.328139,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2296.jpg,6,Neutrofil,6,Neutrofil,0.943216,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2297.jpg,6,Neutrofil,6,Neutrofil,0.958301,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2298.jpg,6,Neutrofil,6,Neutrofil,0.953873,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2303.jpg,6,Neutrofil,6,Neutrofil,0.958881,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2304.jpg,6,Neutrofil,6,Neutrofil,0.958613,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2305.jpg,6,Neutrofil,6,Neutrofil,0.88001,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2308.jpg,6,Neutrofil,6,Neutrofil,0.932424,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2309.jpg,6,Neutrofil,6,Neutrofil,0.950867,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/231.jpg,6,Neutrofil,2,Erytroblast,0.761055,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2311.jpg,6,Neutrofil,6,Neutrofil,0.95553,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2312.jpg,6,Neutrofil,6,Neutrofil,0.953622,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2313.jpg,6,Neutrofil,7,Plytka krwi,0.555689,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2314.jpg,6,Neutrofil,6,Neutrofil,0.942159,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2315.jpg,6,Neutrofil,6,Neutrofil,0.558018,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2316.jpg,6,Neutrofil,6,Neutrofil,0.948306,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2317.jpg,6,Neutrofil,6,Neutrofil,0.933782,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/232.jpg,6,Neutrofil,2,Erytroblast,0.945686,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2324.jpg,6,Neutrofil,6,Neutrofil,0.956097,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2326.jpg,6,Neutrofil,6,Neutrofil,0.958709,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2328.jpg,6,Neutrofil,6,Neutrofil,0.89281,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2329.jpg,6,Neutrofil,6,Neutrofil,0.963981,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/233.jpg,6,Neutrofil,2,Erytroblast,0.627256,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2330.jpg,6,Neutrofil,6,Neutrofil,0.955686,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2332.jpg,6,Neutrofil,6,Neutrofil,0.9483,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2334.jpg,6,Neutrofil,6,Neutrofil,0.510461,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2338.jpg,6,Neutrofil,6,Neutrofil,0.93676,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/234.jpg,6,Neutrofil,2,Erytroblast,0.877265,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2340.jpg,6,Neutrofil,2,Erytroblast,0.450844,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2341.jpg,6,Neutrofil,6,Neutrofil,0.53655,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2343.jpg,6,Neutrofil,6,Neutrofil,0.900221,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2344.jpg,6,Neutrofil,6,Neutrofil,0.937492,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2349.jpg,6,Neutrofil,6,Neutrofil,0.959305,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2350.jpg,6,Neutrofil,6,Neutrofil,0.958368,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2351.jpg,6,Neutrofil,6,Neutrofil,0.923232,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2352.jpg,6,Neutrofil,6,Neutrofil,0.956285,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2353.jpg,6,Neutrofil,6,Neutrofil,0.957482,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2354.jpg,6,Neutrofil,6,Neutrofil,0.83423,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2356.jpg,6,Neutrofil,6,Neutrofil,0.954145,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2358.jpg,6,Neutrofil,6,Neutrofil,0.951702,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2359.jpg,6,Neutrofil,6,Neutrofil,0.963315,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/236.jpg,6,Neutrofil,2,Erytroblast,0.672821,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2360.jpg,6,Neutrofil,6,Neutrofil,0.943195,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2361.jpg,6,Neutrofil,6,Neutrofil,0.877108,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2364.jpg,6,Neutrofil,6,Neutrofil,0.931223,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2370.jpg,6,Neutrofil,6,Neutrofil,0.896907,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2371.jpg,6,Neutrofil,6,Neutrofil,0.941725,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2373.jpg,6,Neutrofil,6,Neutrofil,0.71813,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/238.jpg,6,Neutrofil,6,Neutrofil,0.754325,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2380.jpg,6,Neutrofil,6,Neutrofil,0.954979,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2381.jpg,6,Neutrofil,6,Neutrofil,0.831376,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/239.jpg,6,Neutrofil,6,Neutrofil,0.926457,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2399.jpg,6,Neutrofil,6,Neutrofil,0.963519,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/240.jpg,6,Neutrofil,6,Neutrofil,0.839998,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2413.jpg,6,Neutrofil,6,Neutrofil,0.956808,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2429.jpg,6,Neutrofil,6,Neutrofil,0.966068,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/243.jpg,6,Neutrofil,6,Neutrofil,0.92092,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2433.jpg,6,Neutrofil,6,Neutrofil,0.950748,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2455.jpg,6,Neutrofil,6,Neutrofil,0.379483,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2458.jpg,6,Neutrofil,6,Neutrofil,0.951611,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/246.jpg,6,Neutrofil,2,Erytroblast,0.375217,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2464.jpg,6,Neutrofil,6,Neutrofil,0.962898,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2469.jpg,6,Neutrofil,6,Neutrofil,0.937429,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/247.jpg,6,Neutrofil,6,Neutrofil,0.951245,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2484.jpg,6,Neutrofil,6,Neutrofil,0.959976,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2497.jpg,6,Neutrofil,0,Bazofil,0.817728,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/250.jpg,6,Neutrofil,2,Erytroblast,0.364804,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2504.jpg,6,Neutrofil,6,Neutrofil,0.96404,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2505.jpg,6,Neutrofil,6,Neutrofil,0.95088,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2507.jpg,6,Neutrofil,6,Neutrofil,0.945723,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/251.jpg,6,Neutrofil,6,Neutrofil,0.673789,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2510.jpg,6,Neutrofil,6,Neutrofil,0.815942,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2513.jpg,6,Neutrofil,6,Neutrofil,0.962844,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2515.jpg,6,Neutrofil,6,Neutrofil,0.943393,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2517.jpg,6,Neutrofil,7,Plytka krwi,0.480465,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2518.jpg,6,Neutrofil,6,Neutrofil,0.958613,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/252.jpg,6,Neutrofil,6,Neutrofil,0.817334,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2520.jpg,6,Neutrofil,6,Neutrofil,0.950158,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2521.jpg,6,Neutrofil,6,Neutrofil,0.91484,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2522.jpg,6,Neutrofil,0,Bazofil,0.822195,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2524.jpg,6,Neutrofil,6,Neutrofil,0.931703,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2527.jpg,6,Neutrofil,6,Neutrofil,0.89763,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/253.jpg,6,Neutrofil,6,Neutrofil,0.895806,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2531.jpg,6,Neutrofil,6,Neutrofil,0.9537,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2532.jpg,6,Neutrofil,6,Neutrofil,0.310333,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2533.jpg,6,Neutrofil,6,Neutrofil,0.945212,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2534.jpg,6,Neutrofil,6,Neutrofil,0.951929,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2535.jpg,6,Neutrofil,6,Neutrofil,0.934453,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2536.jpg,6,Neutrofil,6,Neutrofil,0.960552,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2538.jpg,6,Neutrofil,6,Neutrofil,0.956103,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2540.jpg,6,Neutrofil,6,Neutrofil,0.913289,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2545.jpg,6,Neutrofil,6,Neutrofil,0.950466,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2547.jpg,6,Neutrofil,6,Neutrofil,0.438214,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2549.jpg,6,Neutrofil,6,Neutrofil,0.968881,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/255.jpg,6,Neutrofil,7,Plytka krwi,0.475753,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2554.jpg,6,Neutrofil,6,Neutrofil,0.945288,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2556.jpg,6,Neutrofil,6,Neutrofil,0.935615,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2557.jpg,6,Neutrofil,6,Neutrofil,0.952911,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/256.jpg,6,Neutrofil,7,Plytka krwi,0.496086,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2560.jpg,6,Neutrofil,6,Neutrofil,0.947099,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2563.jpg,6,Neutrofil,6,Neutrofil,0.819724,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2564.jpg,6,Neutrofil,6,Neutrofil,0.38866,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2565.jpg,6,Neutrofil,6,Neutrofil,0.935797,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2568.jpg,6,Neutrofil,6,Neutrofil,0.814934,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/257.jpg,6,Neutrofil,2,Erytroblast,0.344069,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2570.jpg,6,Neutrofil,1,Eozynofil,0.374476,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2571.jpg,6,Neutrofil,6,Neutrofil,0.844885,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2572.jpg,6,Neutrofil,0,Bazofil,0.78816,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2577.jpg,6,Neutrofil,0,Bazofil,0.619578,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2579.jpg,6,Neutrofil,0,Bazofil,0.38477,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2587.jpg,6,Neutrofil,6,Neutrofil,0.946925,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2589.jpg,6,Neutrofil,6,Neutrofil,0.749103,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2591.jpg,6,Neutrofil,7,Plytka krwi,0.640338,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2593.jpg,6,Neutrofil,6,Neutrofil,0.935911,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2598.jpg,6,Neutrofil,7,Plytka krwi,0.449518,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/260.jpg,6,Neutrofil,2,Erytroblast,0.718093,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2601.jpg,6,Neutrofil,6,Neutrofil,0.310366,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2602.jpg,6,Neutrofil,6,Neutrofil,0.803923,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2605.jpg,6,Neutrofil,6,Neutrofil,0.356043,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2606.jpg,6,Neutrofil,7,Plytka krwi,0.45221,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2609.jpg,6,Neutrofil,6,Neutrofil,0.907305,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/261.jpg,6,Neutrofil,7,Plytka krwi,0.523008,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2618.jpg,6,Neutrofil,6,Neutrofil,0.765958,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2619.jpg,6,Neutrofil,6,Neutrofil,0.838285,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/262.jpg,6,Neutrofil,6,Neutrofil,0.668873,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2621.jpg,6,Neutrofil,6,Neutrofil,0.297113,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2622.jpg,6,Neutrofil,6,Neutrofil,0.837279,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2625.jpg,6,Neutrofil,6,Neutrofil,0.947696,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2627.jpg,6,Neutrofil,2,Erytroblast,0.549049,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2629.jpg,6,Neutrofil,6,Neutrofil,0.952412,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/263.jpg,6,Neutrofil,2,Erytroblast,0.470551,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2633.jpg,6,Neutrofil,6,Neutrofil,0.958962,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2634.jpg,6,Neutrofil,6,Neutrofil,0.959715,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2637.jpg,6,Neutrofil,6,Neutrofil,0.940247,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2638.jpg,6,Neutrofil,6,Neutrofil,0.956454,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/264.jpg,6,Neutrofil,2,Erytroblast,0.363422,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2640.jpg,6,Neutrofil,6,Neutrofil,0.956697,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2646.jpg,6,Neutrofil,6,Neutrofil,0.942448,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/265.jpg,6,Neutrofil,6,Neutrofil,0.378405,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2653.jpg,6,Neutrofil,6,Neutrofil,0.959052,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2657.jpg,6,Neutrofil,6,Neutrofil,0.960815,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/266.jpg,6,Neutrofil,2,Erytroblast,0.83136,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2660.jpg,6,Neutrofil,6,Neutrofil,0.962535,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2661.jpg,6,Neutrofil,6,Neutrofil,0.960173,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2663.jpg,6,Neutrofil,6,Neutrofil,0.94398,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2664.jpg,6,Neutrofil,6,Neutrofil,0.948683,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2667.jpg,6,Neutrofil,6,Neutrofil,0.962515,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2668.jpg,6,Neutrofil,6,Neutrofil,0.937732,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2669.jpg,6,Neutrofil,6,Neutrofil,0.965207,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2671.jpg,6,Neutrofil,6,Neutrofil,0.782761,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2677.jpg,6,Neutrofil,6,Neutrofil,0.849365,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/268.jpg,6,Neutrofil,2,Erytroblast,0.503147,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2680.jpg,6,Neutrofil,6,Neutrofil,0.945969,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2681.jpg,6,Neutrofil,6,Neutrofil,0.95531,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2685.jpg,6,Neutrofil,6,Neutrofil,0.847934,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2690.jpg,6,Neutrofil,6,Neutrofil,0.964554,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2691.jpg,6,Neutrofil,6,Neutrofil,0.683636,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2692.jpg,6,Neutrofil,6,Neutrofil,0.953242,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2693.jpg,6,Neutrofil,6,Neutrofil,0.96759,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2701.jpg,6,Neutrofil,6,Neutrofil,0.968434,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2702.jpg,6,Neutrofil,6,Neutrofil,0.957932,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2705.jpg,6,Neutrofil,6,Neutrofil,0.960952,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2706.jpg,6,Neutrofil,6,Neutrofil,0.962281,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2707.jpg,6,Neutrofil,6,Neutrofil,0.965629,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2712.jpg,6,Neutrofil,6,Neutrofil,0.964842,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2714.jpg,6,Neutrofil,6,Neutrofil,0.966506,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2717.jpg,6,Neutrofil,6,Neutrofil,0.959109,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/272.jpg,6,Neutrofil,6,Neutrofil,0.950747,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2720.jpg,6,Neutrofil,6,Neutrofil,0.949167,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2722.jpg,6,Neutrofil,6,Neutrofil,0.969869,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2723.jpg,6,Neutrofil,6,Neutrofil,0.952837,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2725.jpg,6,Neutrofil,6,Neutrofil,0.947118,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2728.jpg,6,Neutrofil,6,Neutrofil,0.855224,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2729.jpg,6,Neutrofil,6,Neutrofil,0.965697,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2734.jpg,6,Neutrofil,6,Neutrofil,0.947716,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2735.jpg,6,Neutrofil,6,Neutrofil,0.961676,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2738.jpg,6,Neutrofil,6,Neutrofil,0.951202,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2742.jpg,6,Neutrofil,6,Neutrofil,0.951124,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2744.jpg,6,Neutrofil,6,Neutrofil,0.964567,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2746.jpg,6,Neutrofil,6,Neutrofil,0.96,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2748.jpg,6,Neutrofil,6,Neutrofil,0.848413,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2749.jpg,6,Neutrofil,6,Neutrofil,0.843104,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/275.jpg,6,Neutrofil,6,Neutrofil,0.674474,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2750.jpg,6,Neutrofil,6,Neutrofil,0.942467,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2752.jpg,6,Neutrofil,6,Neutrofil,0.894696,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2754.jpg,6,Neutrofil,6,Neutrofil,0.961301,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2755.jpg,6,Neutrofil,6,Neutrofil,0.862014,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2757.jpg,6,Neutrofil,6,Neutrofil,0.959146,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2758.jpg,6,Neutrofil,6,Neutrofil,0.958846,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2759.jpg,6,Neutrofil,6,Neutrofil,0.955739,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2760.jpg,6,Neutrofil,6,Neutrofil,0.959857,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2761.jpg,6,Neutrofil,6,Neutrofil,0.959301,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2762.jpg,6,Neutrofil,6,Neutrofil,0.964824,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2763.jpg,6,Neutrofil,6,Neutrofil,0.416193,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2764.jpg,6,Neutrofil,6,Neutrofil,0.95769,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2765.jpg,6,Neutrofil,6,Neutrofil,0.962146,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2766.jpg,6,Neutrofil,6,Neutrofil,0.93543,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2768.jpg,6,Neutrofil,6,Neutrofil,0.959611,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/277.jpg,6,Neutrofil,2,Erytroblast,0.396887,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2770.jpg,6,Neutrofil,6,Neutrofil,0.958813,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2772.jpg,6,Neutrofil,6,Neutrofil,0.902993,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2773.jpg,6,Neutrofil,6,Neutrofil,0.959799,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2774.jpg,6,Neutrofil,6,Neutrofil,0.961149,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2775.jpg,6,Neutrofil,2,Erytroblast,0.32344,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2776.jpg,6,Neutrofil,6,Neutrofil,0.960534,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2779.jpg,6,Neutrofil,6,Neutrofil,0.796545,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2780.jpg,6,Neutrofil,6,Neutrofil,0.961101,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2785.jpg,6,Neutrofil,6,Neutrofil,0.94875,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2787.jpg,6,Neutrofil,6,Neutrofil,0.949401,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/279.jpg,6,Neutrofil,6,Neutrofil,0.658234,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2790.jpg,6,Neutrofil,6,Neutrofil,0.935769,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2792.jpg,6,Neutrofil,6,Neutrofil,0.95597,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2793.jpg,6,Neutrofil,6,Neutrofil,0.957738,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2794.jpg,6,Neutrofil,6,Neutrofil,0.936948,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2797.jpg,6,Neutrofil,6,Neutrofil,0.949065,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2799.jpg,6,Neutrofil,6,Neutrofil,0.958095,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/280.jpg,6,Neutrofil,6,Neutrofil,0.671073,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2801.jpg,6,Neutrofil,6,Neutrofil,0.957018,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2805.jpg,6,Neutrofil,6,Neutrofil,0.952974,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2807.jpg,6,Neutrofil,6,Neutrofil,0.963735,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2809.jpg,6,Neutrofil,6,Neutrofil,0.963662,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/281.jpg,6,Neutrofil,6,Neutrofil,0.643977,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2813.jpg,6,Neutrofil,6,Neutrofil,0.94053,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2817.jpg,6,Neutrofil,6,Neutrofil,0.938127,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2818.jpg,6,Neutrofil,6,Neutrofil,0.944089,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2819.jpg,6,Neutrofil,6,Neutrofil,0.748331,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/282.jpg,6,Neutrofil,6,Neutrofil,0.486217,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2820.jpg,6,Neutrofil,6,Neutrofil,0.953001,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2822.jpg,6,Neutrofil,6,Neutrofil,0.962296,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2825.jpg,6,Neutrofil,6,Neutrofil,0.963168,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2829.jpg,6,Neutrofil,6,Neutrofil,0.89773,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2830.jpg,6,Neutrofil,6,Neutrofil,0.961501,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2831.jpg,6,Neutrofil,6,Neutrofil,0.957399,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2832.jpg,6,Neutrofil,6,Neutrofil,0.901839,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2833.jpg,6,Neutrofil,6,Neutrofil,0.960677,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2834.jpg,6,Neutrofil,6,Neutrofil,0.931851,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2836.jpg,6,Neutrofil,6,Neutrofil,0.914909,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2839.jpg,6,Neutrofil,6,Neutrofil,0.965543,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2840.jpg,6,Neutrofil,6,Neutrofil,0.959494,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2841.jpg,6,Neutrofil,6,Neutrofil,0.93541,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2844.jpg,6,Neutrofil,6,Neutrofil,0.921064,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2845.jpg,6,Neutrofil,6,Neutrofil,0.962172,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2846.jpg,6,Neutrofil,6,Neutrofil,0.955254,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2847.jpg,6,Neutrofil,6,Neutrofil,0.953092,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2848.jpg,6,Neutrofil,6,Neutrofil,0.823033,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2849.jpg,6,Neutrofil,6,Neutrofil,0.962715,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/285.jpg,6,Neutrofil,6,Neutrofil,0.88056,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2851.jpg,6,Neutrofil,6,Neutrofil,0.957062,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2854.jpg,6,Neutrofil,6,Neutrofil,0.966339,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2855.jpg,6,Neutrofil,6,Neutrofil,0.889756,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2857.jpg,6,Neutrofil,6,Neutrofil,0.957254,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2858.jpg,6,Neutrofil,6,Neutrofil,0.964017,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/286.jpg,6,Neutrofil,7,Plytka krwi,0.651629,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2862.jpg,6,Neutrofil,6,Neutrofil,0.952242,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2863.jpg,6,Neutrofil,6,Neutrofil,0.956091,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2866.jpg,6,Neutrofil,6,Neutrofil,0.94248,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2869.jpg,6,Neutrofil,6,Neutrofil,0.964121,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2871.jpg,6,Neutrofil,6,Neutrofil,0.94207,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2873.jpg,6,Neutrofil,6,Neutrofil,0.963487,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2875.jpg,6,Neutrofil,6,Neutrofil,0.954173,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2876.jpg,6,Neutrofil,6,Neutrofil,0.966017,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2878.jpg,6,Neutrofil,6,Neutrofil,0.93975,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2879.jpg,6,Neutrofil,6,Neutrofil,0.862208,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/288.jpg,6,Neutrofil,7,Plytka krwi,0.77187,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2880.jpg,6,Neutrofil,6,Neutrofil,0.955072,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2881.jpg,6,Neutrofil,6,Neutrofil,0.96228,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2882.jpg,6,Neutrofil,6,Neutrofil,0.893543,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2883.jpg,6,Neutrofil,6,Neutrofil,0.94937,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2884.jpg,6,Neutrofil,6,Neutrofil,0.949228,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2885.jpg,6,Neutrofil,6,Neutrofil,0.955024,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2886.jpg,6,Neutrofil,6,Neutrofil,0.948806,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2887.jpg,6,Neutrofil,6,Neutrofil,0.943633,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2888.jpg,6,Neutrofil,6,Neutrofil,0.947857,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2889.jpg,6,Neutrofil,6,Neutrofil,0.955023,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2890.jpg,6,Neutrofil,6,Neutrofil,0.953361,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2892.jpg,6,Neutrofil,6,Neutrofil,0.824979,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2893.jpg,6,Neutrofil,6,Neutrofil,0.945359,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2895.jpg,6,Neutrofil,6,Neutrofil,0.91696,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2896.jpg,6,Neutrofil,6,Neutrofil,0.848753,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2897.jpg,6,Neutrofil,6,Neutrofil,0.949514,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2898.jpg,6,Neutrofil,6,Neutrofil,0.954819,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2899.jpg,6,Neutrofil,6,Neutrofil,0.959486,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/290.jpg,6,Neutrofil,2,Erytroblast,0.38014,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2900.jpg,6,Neutrofil,6,Neutrofil,0.954546,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2901.jpg,6,Neutrofil,6,Neutrofil,0.95653,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2903.jpg,6,Neutrofil,6,Neutrofil,0.85148,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2904.jpg,6,Neutrofil,5,Monocyt,0.558263,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2909.jpg,6,Neutrofil,6,Neutrofil,0.941156,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/291.jpg,6,Neutrofil,2,Erytroblast,0.36187,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2910.jpg,6,Neutrofil,7,Plytka krwi,0.819394,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2917.jpg,6,Neutrofil,6,Neutrofil,0.955379,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2921.jpg,6,Neutrofil,6,Neutrofil,0.637184,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2923.jpg,6,Neutrofil,6,Neutrofil,0.579728,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2924.jpg,6,Neutrofil,6,Neutrofil,0.650891,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2926.jpg,6,Neutrofil,6,Neutrofil,0.960515,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2928.jpg,6,Neutrofil,6,Neutrofil,0.62341,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2929.jpg,6,Neutrofil,6,Neutrofil,0.690979,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/293.jpg,6,Neutrofil,6,Neutrofil,0.294184,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2933.jpg,6,Neutrofil,6,Neutrofil,0.934221,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2935.jpg,6,Neutrofil,6,Neutrofil,0.82933,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2937.jpg,6,Neutrofil,2,Erytroblast,0.562848,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/294.jpg,6,Neutrofil,7,Plytka krwi,0.380662,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2946.jpg,6,Neutrofil,6,Neutrofil,0.957611,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2947.jpg,6,Neutrofil,6,Neutrofil,0.921348,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2948.jpg,6,Neutrofil,6,Neutrofil,0.935114,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2950.jpg,6,Neutrofil,6,Neutrofil,0.955902,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2952.jpg,6,Neutrofil,6,Neutrofil,0.945988,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2953.jpg,6,Neutrofil,7,Plytka krwi,0.476585,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2959.jpg,6,Neutrofil,6,Neutrofil,0.926011,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/296.jpg,6,Neutrofil,6,Neutrofil,0.935263,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2961.jpg,6,Neutrofil,6,Neutrofil,0.95149,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2964.jpg,6,Neutrofil,6,Neutrofil,0.885805,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2965.jpg,6,Neutrofil,6,Neutrofil,0.959158,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2966.jpg,6,Neutrofil,6,Neutrofil,0.963858,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2969.jpg,6,Neutrofil,6,Neutrofil,0.799716,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/297.jpg,6,Neutrofil,6,Neutrofil,0.92337,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2974.jpg,6,Neutrofil,6,Neutrofil,0.927409,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2976.jpg,6,Neutrofil,6,Neutrofil,0.94766,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2977.jpg,6,Neutrofil,6,Neutrofil,0.947729,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2984.jpg,6,Neutrofil,6,Neutrofil,0.906992,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2989.jpg,6,Neutrofil,6,Neutrofil,0.95461,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2991.jpg,6,Neutrofil,7,Plytka krwi,0.551196,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/2993.jpg,6,Neutrofil,6,Neutrofil,0.886102,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2994.jpg,6,Neutrofil,6,Neutrofil,0.946163,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2995.jpg,6,Neutrofil,6,Neutrofil,0.920883,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/2997.jpg,6,Neutrofil,6,Neutrofil,0.953738,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3.jpg,6,Neutrofil,6,Neutrofil,0.694089,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3004.jpg,6,Neutrofil,6,Neutrofil,0.917015,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3006.jpg,6,Neutrofil,6,Neutrofil,0.520954,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3007.jpg,6,Neutrofil,6,Neutrofil,0.965602,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3008.jpg,6,Neutrofil,6,Neutrofil,0.958122,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3009.jpg,6,Neutrofil,6,Neutrofil,0.882235,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3010.jpg,6,Neutrofil,6,Neutrofil,0.959824,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3011.jpg,6,Neutrofil,6,Neutrofil,0.961688,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3014.jpg,6,Neutrofil,7,Plytka krwi,0.706799,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3016.jpg,6,Neutrofil,6,Neutrofil,0.961386,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3018.jpg,6,Neutrofil,6,Neutrofil,0.963932,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/302.jpg,6,Neutrofil,6,Neutrofil,0.896348,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3027.jpg,6,Neutrofil,6,Neutrofil,0.956496,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3028.jpg,6,Neutrofil,6,Neutrofil,0.940802,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/303.jpg,6,Neutrofil,6,Neutrofil,0.850065,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3031.jpg,6,Neutrofil,6,Neutrofil,0.965176,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3032.jpg,6,Neutrofil,6,Neutrofil,0.94406,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3034.jpg,6,Neutrofil,6,Neutrofil,0.942645,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3035.jpg,6,Neutrofil,6,Neutrofil,0.80239,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3038.jpg,6,Neutrofil,6,Neutrofil,0.962546,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3039.jpg,6,Neutrofil,6,Neutrofil,0.971076,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3040.jpg,6,Neutrofil,6,Neutrofil,0.47734,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3041.jpg,6,Neutrofil,6,Neutrofil,0.907269,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3045.jpg,6,Neutrofil,6,Neutrofil,0.974735,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/305.jpg,6,Neutrofil,6,Neutrofil,0.779957,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3050.jpg,6,Neutrofil,6,Neutrofil,0.94745,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3052.jpg,6,Neutrofil,6,Neutrofil,0.473642,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3053.jpg,6,Neutrofil,6,Neutrofil,0.823281,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3054.jpg,6,Neutrofil,7,Plytka krwi,0.772379,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3056.jpg,6,Neutrofil,6,Neutrofil,0.95745,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3057.jpg,6,Neutrofil,6,Neutrofil,0.927673,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3061.jpg,6,Neutrofil,6,Neutrofil,0.963247,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3062.jpg,6,Neutrofil,6,Neutrofil,0.94942,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3064.jpg,6,Neutrofil,6,Neutrofil,0.938528,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3068.jpg,6,Neutrofil,6,Neutrofil,0.954859,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3069.jpg,6,Neutrofil,6,Neutrofil,0.968552,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3073.jpg,6,Neutrofil,6,Neutrofil,0.949755,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3074.jpg,6,Neutrofil,6,Neutrofil,0.945746,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3075.jpg,6,Neutrofil,6,Neutrofil,0.922587,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3080.jpg,6,Neutrofil,6,Neutrofil,0.483795,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3087.jpg,6,Neutrofil,6,Neutrofil,0.936866,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3090.jpg,6,Neutrofil,6,Neutrofil,0.963769,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3093.jpg,6,Neutrofil,2,Erytroblast,0.55825,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3096.jpg,6,Neutrofil,6,Neutrofil,0.919983,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/31.jpg,6,Neutrofil,6,Neutrofil,0.588589,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/310.jpg,6,Neutrofil,7,Plytka krwi,0.642162,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3100.jpg,6,Neutrofil,7,Plytka krwi,0.764407,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3104.jpg,6,Neutrofil,6,Neutrofil,0.961742,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3106.jpg,6,Neutrofil,6,Neutrofil,0.960214,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3109.jpg,6,Neutrofil,6,Neutrofil,0.880256,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/311.jpg,6,Neutrofil,6,Neutrofil,0.911811,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3110.jpg,6,Neutrofil,7,Plytka krwi,0.313612,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3112.jpg,6,Neutrofil,6,Neutrofil,0.913715,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3113.jpg,6,Neutrofil,6,Neutrofil,0.937963,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3114.jpg,6,Neutrofil,6,Neutrofil,0.955802,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3115.jpg,6,Neutrofil,6,Neutrofil,0.936528,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3116.jpg,6,Neutrofil,6,Neutrofil,0.694075,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3117.jpg,6,Neutrofil,7,Plytka krwi,0.452877,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3118.jpg,6,Neutrofil,6,Neutrofil,0.9407,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/312.jpg,6,Neutrofil,2,Erytroblast,0.370003,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3123.jpg,6,Neutrofil,6,Neutrofil,0.955048,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3124.jpg,6,Neutrofil,6,Neutrofil,0.917866,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/313.jpg,6,Neutrofil,6,Neutrofil,0.683509,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3130.jpg,6,Neutrofil,6,Neutrofil,0.964765,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3131.jpg,6,Neutrofil,6,Neutrofil,0.956126,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3137.jpg,6,Neutrofil,6,Neutrofil,0.945954,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3141.jpg,6,Neutrofil,6,Neutrofil,0.952005,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3144.jpg,6,Neutrofil,2,Erytroblast,0.38097,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3145.jpg,6,Neutrofil,6,Neutrofil,0.839341,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3147.jpg,6,Neutrofil,2,Erytroblast,0.443209,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/315.jpg,6,Neutrofil,6,Neutrofil,0.94512,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3151.jpg,6,Neutrofil,7,Plytka krwi,0.798701,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3152.jpg,6,Neutrofil,6,Neutrofil,0.544557,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3154.jpg,6,Neutrofil,6,Neutrofil,0.531784,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3155.jpg,6,Neutrofil,2,Erytroblast,0.264316,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3157.jpg,6,Neutrofil,2,Erytroblast,0.702377,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3158.jpg,6,Neutrofil,6,Neutrofil,0.89725,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3162.jpg,6,Neutrofil,2,Erytroblast,0.36809,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3164.jpg,6,Neutrofil,6,Neutrofil,0.58963,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/317.jpg,6,Neutrofil,6,Neutrofil,0.799614,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3170.jpg,6,Neutrofil,2,Erytroblast,0.541171,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3172.jpg,6,Neutrofil,6,Neutrofil,0.810135,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3173.jpg,6,Neutrofil,6,Neutrofil,0.838338,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3175.jpg,6,Neutrofil,6,Neutrofil,0.427435,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3177.jpg,6,Neutrofil,6,Neutrofil,0.917699,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/318.jpg,6,Neutrofil,6,Neutrofil,0.897984,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3180.jpg,6,Neutrofil,6,Neutrofil,0.853515,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3184.jpg,6,Neutrofil,6,Neutrofil,0.856346,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3186.jpg,6,Neutrofil,6,Neutrofil,0.671012,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3188.jpg,6,Neutrofil,6,Neutrofil,0.928782,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3195.jpg,6,Neutrofil,6,Neutrofil,0.890193,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3198.jpg,6,Neutrofil,6,Neutrofil,0.902927,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3199.jpg,6,Neutrofil,6,Neutrofil,0.834414,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/32.jpg,6,Neutrofil,2,Erytroblast,0.760171,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/320.jpg,6,Neutrofil,6,Neutrofil,0.539861,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3200.jpg,6,Neutrofil,2,Erytroblast,0.833255,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3201.jpg,6,Neutrofil,2,Erytroblast,0.754801,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3202.jpg,6,Neutrofil,6,Neutrofil,0.938837,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3203.jpg,6,Neutrofil,2,Erytroblast,0.528728,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3208.jpg,6,Neutrofil,6,Neutrofil,0.889834,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3209.jpg,6,Neutrofil,2,Erytroblast,0.839464,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/321.jpg,6,Neutrofil,6,Neutrofil,0.746892,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3210.jpg,6,Neutrofil,2,Erytroblast,0.569289,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3211.jpg,6,Neutrofil,6,Neutrofil,0.686616,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3212.jpg,6,Neutrofil,6,Neutrofil,0.727066,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3214.jpg,6,Neutrofil,6,Neutrofil,0.829095,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3218.jpg,6,Neutrofil,6,Neutrofil,0.537266,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3219.jpg,6,Neutrofil,6,Neutrofil,0.76051,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/322.jpg,6,Neutrofil,6,Neutrofil,0.95085,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3223.jpg,6,Neutrofil,2,Erytroblast,0.433966,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3224.jpg,6,Neutrofil,6,Neutrofil,0.358656,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3227.jpg,6,Neutrofil,6,Neutrofil,0.900352,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/323.jpg,6,Neutrofil,6,Neutrofil,0.917886,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3230.jpg,6,Neutrofil,2,Erytroblast,0.373928,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3232.jpg,6,Neutrofil,2,Erytroblast,0.621138,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3233.jpg,6,Neutrofil,2,Erytroblast,0.706569,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3234.jpg,6,Neutrofil,2,Erytroblast,0.39577,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3237.jpg,6,Neutrofil,6,Neutrofil,0.947349,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3238.jpg,6,Neutrofil,6,Neutrofil,0.303781,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3239.jpg,6,Neutrofil,6,Neutrofil,0.94688,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/324.jpg,6,Neutrofil,6,Neutrofil,0.943392,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3240.jpg,6,Neutrofil,2,Erytroblast,0.777908,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3241.jpg,6,Neutrofil,6,Neutrofil,0.932016,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3243.jpg,6,Neutrofil,6,Neutrofil,0.923707,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3246.jpg,6,Neutrofil,2,Erytroblast,0.935675,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3247.jpg,6,Neutrofil,2,Erytroblast,0.535679,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3249.jpg,6,Neutrofil,6,Neutrofil,0.884838,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/325.jpg,6,Neutrofil,6,Neutrofil,0.956774,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3251.jpg,6,Neutrofil,7,Plytka krwi,0.315122,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3254.jpg,6,Neutrofil,6,Neutrofil,0.460636,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3255.jpg,6,Neutrofil,2,Erytroblast,0.773371,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3258.jpg,6,Neutrofil,6,Neutrofil,0.697799,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3259.jpg,6,Neutrofil,5,Monocyt,0.430869,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/326.jpg,6,Neutrofil,6,Neutrofil,0.947071,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3260.jpg,6,Neutrofil,2,Erytroblast,0.964667,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3261.jpg,6,Neutrofil,2,Erytroblast,0.656375,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3263.jpg,6,Neutrofil,2,Erytroblast,0.762562,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3265.jpg,6,Neutrofil,2,Erytroblast,0.894242,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3268.jpg,6,Neutrofil,6,Neutrofil,0.81534,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/327.jpg,6,Neutrofil,6,Neutrofil,0.761341,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3271.jpg,6,Neutrofil,2,Erytroblast,0.577879,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3274.jpg,6,Neutrofil,6,Neutrofil,0.436407,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3275.jpg,6,Neutrofil,6,Neutrofil,0.809786,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3276.jpg,6,Neutrofil,6,Neutrofil,0.818451,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3277.jpg,6,Neutrofil,6,Neutrofil,0.547199,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3279.jpg,6,Neutrofil,6,Neutrofil,0.91987,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3280.jpg,6,Neutrofil,6,Neutrofil,0.59538,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3281.jpg,6,Neutrofil,2,Erytroblast,0.673158,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3283.jpg,6,Neutrofil,2,Erytroblast,0.692897,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3285.jpg,6,Neutrofil,2,Erytroblast,0.681664,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3287.jpg,6,Neutrofil,6,Neutrofil,0.564863,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3288.jpg,6,Neutrofil,2,Erytroblast,0.350087,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3289.jpg,6,Neutrofil,2,Erytroblast,0.516656,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3290.jpg,6,Neutrofil,6,Neutrofil,0.435176,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3295.jpg,6,Neutrofil,6,Neutrofil,0.903865,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3296.jpg,6,Neutrofil,6,Neutrofil,0.717514,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3299.jpg,6,Neutrofil,6,Neutrofil,0.921964,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/330.jpg,6,Neutrofil,7,Plytka krwi,0.681625,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3302.jpg,6,Neutrofil,2,Erytroblast,0.479909,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3307.jpg,6,Neutrofil,6,Neutrofil,0.922991,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/331.jpg,6,Neutrofil,7,Plytka krwi,0.532134,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3310.jpg,6,Neutrofil,6,Neutrofil,0.692004,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3311.jpg,6,Neutrofil,2,Erytroblast,0.720352,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3312.jpg,6,Neutrofil,2,Erytroblast,0.527566,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3313.jpg,6,Neutrofil,2,Erytroblast,0.496937,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3315.jpg,6,Neutrofil,6,Neutrofil,0.440258,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3316.jpg,6,Neutrofil,2,Erytroblast,0.408112,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3317.jpg,6,Neutrofil,6,Neutrofil,0.701058,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3318.jpg,6,Neutrofil,2,Erytroblast,0.766361,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3319.jpg,6,Neutrofil,2,Erytroblast,0.948911,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/332.jpg,6,Neutrofil,7,Plytka krwi,0.358798,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3320.jpg,6,Neutrofil,7,Plytka krwi,0.43263,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3323.jpg,6,Neutrofil,6,Neutrofil,0.659841,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3324.jpg,6,Neutrofil,2,Erytroblast,0.74233,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3326.jpg,6,Neutrofil,2,Erytroblast,0.328447,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3327.jpg,6,Neutrofil,2,Erytroblast,0.819097,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/333.jpg,6,Neutrofil,7,Plytka krwi,0.63821,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3330.jpg,6,Neutrofil,6,Neutrofil,0.787695,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3332.jpg,6,Neutrofil,6,Neutrofil,0.905162,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3333.jpg,6,Neutrofil,2,Erytroblast,0.820623,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3334.jpg,6,Neutrofil,6,Neutrofil,0.643483,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3336.jpg,6,Neutrofil,6,Neutrofil,0.707501,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/334.jpg,6,Neutrofil,7,Plytka krwi,0.681289,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3340.jpg,6,Neutrofil,6,Neutrofil,0.924742,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3341.jpg,6,Neutrofil,6,Neutrofil,0.519152,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3343.jpg,6,Neutrofil,6,Neutrofil,0.708583,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3344.jpg,6,Neutrofil,6,Neutrofil,0.754597,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3345.jpg,6,Neutrofil,2,Erytroblast,0.888568,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3348.jpg,6,Neutrofil,6,Neutrofil,0.867321,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/335.jpg,6,Neutrofil,2,Erytroblast,0.871256,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3350.jpg,6,Neutrofil,2,Erytroblast,0.781503,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3351.jpg,6,Neutrofil,6,Neutrofil,0.816409,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3353.jpg,6,Neutrofil,6,Neutrofil,0.713306,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3355.jpg,6,Neutrofil,6,Neutrofil,0.922617,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3357.jpg,6,Neutrofil,2,Erytroblast,0.44397,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3359.jpg,6,Neutrofil,2,Erytroblast,0.647531,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3360.jpg,6,Neutrofil,6,Neutrofil,0.678957,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3362.jpg,6,Neutrofil,6,Neutrofil,0.932647,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3363.jpg,6,Neutrofil,6,Neutrofil,0.574467,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3367.jpg,6,Neutrofil,2,Erytroblast,0.505358,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3368.jpg,6,Neutrofil,6,Neutrofil,0.862583,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/337.jpg,6,Neutrofil,7,Plytka krwi,0.53826,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3370.jpg,6,Neutrofil,6,Neutrofil,0.273211,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3371.jpg,6,Neutrofil,6,Neutrofil,0.34675,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3372.jpg,6,Neutrofil,7,Plytka krwi,0.252754,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3373.jpg,6,Neutrofil,7,Plytka krwi,0.39113,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3374.jpg,6,Neutrofil,6,Neutrofil,0.802995,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3375.jpg,6,Neutrofil,2,Erytroblast,0.657378,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3376.jpg,6,Neutrofil,6,Neutrofil,0.796057,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3380.jpg,6,Neutrofil,7,Plytka krwi,0.344284,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3381.jpg,6,Neutrofil,2,Erytroblast,0.345343,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3382.jpg,6,Neutrofil,2,Erytroblast,0.4015,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3383.jpg,6,Neutrofil,6,Neutrofil,0.870712,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3387.jpg,6,Neutrofil,7,Plytka krwi,0.473526,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3388.jpg,6,Neutrofil,6,Neutrofil,0.580781,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3389.jpg,6,Neutrofil,2,Erytroblast,0.310472,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/339.jpg,6,Neutrofil,7,Plytka krwi,0.3244,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3390.jpg,6,Neutrofil,5,Monocyt,0.369406,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3391.jpg,6,Neutrofil,6,Neutrofil,0.471914,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3392.jpg,6,Neutrofil,6,Neutrofil,0.550242,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3393.jpg,6,Neutrofil,6,Neutrofil,0.924215,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3394.jpg,6,Neutrofil,6,Neutrofil,0.742071,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3395.jpg,6,Neutrofil,2,Erytroblast,0.580773,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3396.jpg,6,Neutrofil,2,Erytroblast,0.49431,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3398.jpg,6,Neutrofil,6,Neutrofil,0.664168,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3399.jpg,6,Neutrofil,6,Neutrofil,0.492707,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/340.jpg,6,Neutrofil,6,Neutrofil,0.788435,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3400.jpg,6,Neutrofil,2,Erytroblast,0.66893,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3401.jpg,6,Neutrofil,2,Erytroblast,0.70186,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3402.jpg,6,Neutrofil,6,Neutrofil,0.274012,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3403.jpg,6,Neutrofil,2,Erytroblast,0.881811,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3404.jpg,6,Neutrofil,6,Neutrofil,0.875849,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3406.jpg,6,Neutrofil,2,Erytroblast,0.508422,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3407.jpg,6,Neutrofil,2,Erytroblast,0.519992,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3408.jpg,6,Neutrofil,2,Erytroblast,0.68338,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3409.jpg,6,Neutrofil,6,Neutrofil,0.664603,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/341.jpg,6,Neutrofil,7,Plytka krwi,0.500416,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3411.jpg,6,Neutrofil,6,Neutrofil,0.598962,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3412.jpg,6,Neutrofil,6,Neutrofil,0.365361,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3413.jpg,6,Neutrofil,7,Plytka krwi,0.584158,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3414.jpg,6,Neutrofil,2,Erytroblast,0.788874,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3417.jpg,6,Neutrofil,6,Neutrofil,0.730079,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3419.jpg,6,Neutrofil,2,Erytroblast,0.768651,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3421.jpg,6,Neutrofil,2,Erytroblast,0.576001,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3422.jpg,6,Neutrofil,2,Erytroblast,0.821314,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3424.jpg,6,Neutrofil,6,Neutrofil,0.510917,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3426.jpg,6,Neutrofil,6,Neutrofil,0.957182,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3427.jpg,6,Neutrofil,6,Neutrofil,0.50278,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3428.jpg,6,Neutrofil,2,Erytroblast,0.464222,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3429.jpg,6,Neutrofil,6,Neutrofil,0.945087,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/343.jpg,6,Neutrofil,6,Neutrofil,0.678558,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3430.jpg,6,Neutrofil,2,Erytroblast,0.773724,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3431.jpg,6,Neutrofil,6,Neutrofil,0.757935,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3434.jpg,6,Neutrofil,6,Neutrofil,0.956565,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3438.jpg,6,Neutrofil,6,Neutrofil,0.895583,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3439.jpg,6,Neutrofil,6,Neutrofil,0.930959,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3440.jpg,6,Neutrofil,2,Erytroblast,0.397138,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3441.jpg,6,Neutrofil,7,Plytka krwi,0.539206,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3442.jpg,6,Neutrofil,6,Neutrofil,0.411143,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3444.jpg,6,Neutrofil,2,Erytroblast,0.383542,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3445.jpg,6,Neutrofil,2,Erytroblast,0.8655,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3446.jpg,6,Neutrofil,2,Erytroblast,0.776101,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3447.jpg,6,Neutrofil,2,Erytroblast,0.284603,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3448.jpg,6,Neutrofil,6,Neutrofil,0.799296,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3449.jpg,6,Neutrofil,7,Plytka krwi,0.485364,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3450.jpg,6,Neutrofil,2,Erytroblast,0.503938,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3452.jpg,6,Neutrofil,2,Erytroblast,0.859764,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3453.jpg,6,Neutrofil,6,Neutrofil,0.831607,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3455.jpg,6,Neutrofil,6,Neutrofil,0.768851,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3457.jpg,6,Neutrofil,2,Erytroblast,0.515954,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3458.jpg,6,Neutrofil,6,Neutrofil,0.674062,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3459.jpg,6,Neutrofil,6,Neutrofil,0.76135,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/346.jpg,6,Neutrofil,6,Neutrofil,0.789838,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3460.jpg,6,Neutrofil,6,Neutrofil,0.871516,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3461.jpg,6,Neutrofil,6,Neutrofil,0.376659,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3463.jpg,6,Neutrofil,2,Erytroblast,0.400822,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3465.jpg,6,Neutrofil,6,Neutrofil,0.792726,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3466.jpg,6,Neutrofil,2,Erytroblast,0.374315,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3467.jpg,6,Neutrofil,6,Neutrofil,0.837058,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3469.jpg,6,Neutrofil,6,Neutrofil,0.818045,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/347.jpg,6,Neutrofil,6,Neutrofil,0.752279,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3470.jpg,6,Neutrofil,2,Erytroblast,0.836269,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3471.jpg,6,Neutrofil,1,Eozynofil,0.400401,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3473.jpg,6,Neutrofil,2,Erytroblast,0.447919,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3474.jpg,6,Neutrofil,6,Neutrofil,0.414552,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3476.jpg,6,Neutrofil,6,Neutrofil,0.932464,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3479.jpg,6,Neutrofil,6,Neutrofil,0.872182,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/348.jpg,6,Neutrofil,0,Bazofil,0.871745,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3482.jpg,6,Neutrofil,5,Monocyt,0.426437,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3483.jpg,6,Neutrofil,2,Erytroblast,0.914661,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3484.jpg,6,Neutrofil,2,Erytroblast,0.942381,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3485.jpg,6,Neutrofil,2,Erytroblast,0.536186,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3486.jpg,6,Neutrofil,2,Erytroblast,0.776724,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3487.jpg,6,Neutrofil,1,Eozynofil,0.723178,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3489.jpg,6,Neutrofil,2,Erytroblast,0.380484,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/349.jpg,6,Neutrofil,2,Erytroblast,0.596823,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3490.jpg,6,Neutrofil,2,Erytroblast,0.387025,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3491.jpg,6,Neutrofil,7,Plytka krwi,0.563106,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3495.jpg,6,Neutrofil,3,Niedojrzaly granulocyt,0.821884,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3497.jpg,6,Neutrofil,6,Neutrofil,0.953645,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3498.jpg,6,Neutrofil,6,Neutrofil,0.937986,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3499.jpg,6,Neutrofil,6,Neutrofil,0.905506,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/350.jpg,6,Neutrofil,2,Erytroblast,0.578181,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3501.jpg,6,Neutrofil,2,Erytroblast,0.742589,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3503.jpg,6,Neutrofil,6,Neutrofil,0.937585,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3505.jpg,6,Neutrofil,6,Neutrofil,0.941553,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3506.jpg,6,Neutrofil,6,Neutrofil,0.795751,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3508.jpg,6,Neutrofil,6,Neutrofil,0.582824,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3509.jpg,6,Neutrofil,2,Erytroblast,0.925876,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/351.jpg,6,Neutrofil,6,Neutrofil,0.398281,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3510.jpg,6,Neutrofil,6,Neutrofil,0.940808,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3512.jpg,6,Neutrofil,2,Erytroblast,0.792815,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3515.jpg,6,Neutrofil,6,Neutrofil,0.891173,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3516.jpg,6,Neutrofil,2,Erytroblast,0.929912,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3517.jpg,6,Neutrofil,6,Neutrofil,0.953419,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/352.jpg,6,Neutrofil,2,Erytroblast,0.282956,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3520.jpg,6,Neutrofil,1,Eozynofil,0.639333,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3521.jpg,6,Neutrofil,6,Neutrofil,0.92338,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3522.jpg,6,Neutrofil,6,Neutrofil,0.944517,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3524.jpg,6,Neutrofil,6,Neutrofil,0.960534,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3526.jpg,6,Neutrofil,6,Neutrofil,0.55374,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3527.jpg,6,Neutrofil,6,Neutrofil,0.874354,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/353.jpg,6,Neutrofil,7,Plytka krwi,0.704243,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3531.jpg,6,Neutrofil,6,Neutrofil,0.954812,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3532.jpg,6,Neutrofil,6,Neutrofil,0.961056,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3533.jpg,6,Neutrofil,2,Erytroblast,0.933448,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3534.jpg,6,Neutrofil,6,Neutrofil,0.954312,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3535.jpg,6,Neutrofil,2,Erytroblast,0.971318,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3538.jpg,6,Neutrofil,7,Plytka krwi,0.837467,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3539.jpg,6,Neutrofil,6,Neutrofil,0.953432,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3540.jpg,6,Neutrofil,6,Neutrofil,0.652622,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3541.jpg,6,Neutrofil,6,Neutrofil,0.930322,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3545.jpg,6,Neutrofil,2,Erytroblast,0.904468,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3546.jpg,6,Neutrofil,6,Neutrofil,0.893244,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3547.jpg,6,Neutrofil,2,Erytroblast,0.369325,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3548.jpg,6,Neutrofil,0,Bazofil,0.379824,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3549.jpg,6,Neutrofil,6,Neutrofil,0.488949,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3550.jpg,6,Neutrofil,6,Neutrofil,0.871604,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3551.jpg,6,Neutrofil,6,Neutrofil,0.68882,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3553.jpg,6,Neutrofil,6,Neutrofil,0.916994,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3556.jpg,6,Neutrofil,6,Neutrofil,0.89054,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/356.jpg,6,Neutrofil,2,Erytroblast,0.790052,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3563.jpg,6,Neutrofil,2,Erytroblast,0.253251,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3565.jpg,6,Neutrofil,2,Erytroblast,0.696933,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3566.jpg,6,Neutrofil,6,Neutrofil,0.943386,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3567.jpg,6,Neutrofil,6,Neutrofil,0.937564,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3568.jpg,6,Neutrofil,6,Neutrofil,0.780378,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3571.jpg,6,Neutrofil,6,Neutrofil,0.266429,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3573.jpg,6,Neutrofil,6,Neutrofil,0.519262,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3574.jpg,6,Neutrofil,2,Erytroblast,0.668423,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3575.jpg,6,Neutrofil,6,Neutrofil,0.965514,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3576.jpg,6,Neutrofil,6,Neutrofil,0.726229,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3578.jpg,6,Neutrofil,6,Neutrofil,0.941377,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3579.jpg,6,Neutrofil,6,Neutrofil,0.406623,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/358.jpg,6,Neutrofil,2,Erytroblast,0.948823,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3582.jpg,6,Neutrofil,0,Bazofil,0.358067,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3584.jpg,6,Neutrofil,2,Erytroblast,0.446056,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3585.jpg,6,Neutrofil,6,Neutrofil,0.808365,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3590.jpg,6,Neutrofil,6,Neutrofil,0.848742,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3591.jpg,6,Neutrofil,6,Neutrofil,0.941296,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3592.jpg,6,Neutrofil,2,Erytroblast,0.711663,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3594.jpg,6,Neutrofil,2,Erytroblast,0.59737,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3596.jpg,6,Neutrofil,6,Neutrofil,0.929214,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3598.jpg,6,Neutrofil,6,Neutrofil,0.940167,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3601.jpg,6,Neutrofil,6,Neutrofil,0.574765,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3602.jpg,6,Neutrofil,6,Neutrofil,0.67506,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3604.jpg,6,Neutrofil,6,Neutrofil,0.48296,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3606.jpg,6,Neutrofil,6,Neutrofil,0.817205,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3607.jpg,6,Neutrofil,6,Neutrofil,0.415056,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3608.jpg,6,Neutrofil,7,Plytka krwi,0.392983,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3609.jpg,6,Neutrofil,2,Erytroblast,0.437982,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3613.jpg,6,Neutrofil,7,Plytka krwi,0.815867,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3614.jpg,6,Neutrofil,6,Neutrofil,0.904943,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3615.jpg,6,Neutrofil,6,Neutrofil,0.880847,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3617.jpg,6,Neutrofil,7,Plytka krwi,0.488538,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3619.jpg,6,Neutrofil,6,Neutrofil,0.958699,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/362.jpg,6,Neutrofil,2,Erytroblast,0.420956,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3621.jpg,6,Neutrofil,6,Neutrofil,0.963386,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3623.jpg,6,Neutrofil,6,Neutrofil,0.959792,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3624.jpg,6,Neutrofil,6,Neutrofil,0.963179,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3625.jpg,6,Neutrofil,6,Neutrofil,0.941571,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3626.jpg,6,Neutrofil,6,Neutrofil,0.963541,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3627.jpg,6,Neutrofil,6,Neutrofil,0.965441,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3628.jpg,6,Neutrofil,6,Neutrofil,0.94522,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3630.jpg,6,Neutrofil,6,Neutrofil,0.95457,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3632.jpg,6,Neutrofil,6,Neutrofil,0.962834,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3634.jpg,6,Neutrofil,6,Neutrofil,0.956308,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3636.jpg,6,Neutrofil,6,Neutrofil,0.959476,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3637.jpg,6,Neutrofil,6,Neutrofil,0.959047,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3639.jpg,6,Neutrofil,6,Neutrofil,0.961311,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/364.jpg,6,Neutrofil,2,Erytroblast,0.872041,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3640.jpg,6,Neutrofil,6,Neutrofil,0.960083,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3641.jpg,6,Neutrofil,6,Neutrofil,0.96399,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3642.jpg,6,Neutrofil,6,Neutrofil,0.96562,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3644.jpg,6,Neutrofil,6,Neutrofil,0.964123,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3646.jpg,6,Neutrofil,6,Neutrofil,0.958249,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3648.jpg,6,Neutrofil,6,Neutrofil,0.960665,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/365.jpg,6,Neutrofil,6,Neutrofil,0.936722,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3650.jpg,6,Neutrofil,6,Neutrofil,0.959108,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3651.jpg,6,Neutrofil,6,Neutrofil,0.963979,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3652.jpg,6,Neutrofil,6,Neutrofil,0.961972,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3653.jpg,6,Neutrofil,6,Neutrofil,0.945503,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3657.jpg,6,Neutrofil,6,Neutrofil,0.965694,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/366.jpg,6,Neutrofil,2,Erytroblast,0.787281,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3664.jpg,6,Neutrofil,6,Neutrofil,0.962584,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3667.jpg,6,Neutrofil,6,Neutrofil,0.96549,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3668.jpg,6,Neutrofil,6,Neutrofil,0.960975,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/367.jpg,6,Neutrofil,6,Neutrofil,0.745555,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3671.jpg,6,Neutrofil,6,Neutrofil,0.958392,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3672.jpg,6,Neutrofil,6,Neutrofil,0.954927,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3673.jpg,6,Neutrofil,7,Plytka krwi,0.861833,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3674.jpg,6,Neutrofil,6,Neutrofil,0.651563,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3675.jpg,6,Neutrofil,7,Plytka krwi,0.853358,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3678.jpg,6,Neutrofil,6,Neutrofil,0.942574,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3680.jpg,6,Neutrofil,6,Neutrofil,0.956156,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3681.jpg,6,Neutrofil,6,Neutrofil,0.942195,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3682.jpg,6,Neutrofil,6,Neutrofil,0.846717,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3683.jpg,6,Neutrofil,6,Neutrofil,0.844092,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3685.jpg,6,Neutrofil,6,Neutrofil,0.95702,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3686.jpg,6,Neutrofil,6,Neutrofil,0.854663,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3687.jpg,6,Neutrofil,7,Plytka krwi,0.777551,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3688.jpg,6,Neutrofil,6,Neutrofil,0.927957,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/369.jpg,6,Neutrofil,7,Plytka krwi,0.689432,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3690.jpg,6,Neutrofil,6,Neutrofil,0.700435,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3692.jpg,6,Neutrofil,6,Neutrofil,0.89097,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3696.jpg,6,Neutrofil,7,Plytka krwi,0.528638,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/370.jpg,6,Neutrofil,2,Erytroblast,0.948569,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3700.jpg,6,Neutrofil,7,Plytka krwi,0.584721,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3701.jpg,6,Neutrofil,6,Neutrofil,0.949393,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3705.jpg,6,Neutrofil,6,Neutrofil,0.935405,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3706.jpg,6,Neutrofil,6,Neutrofil,0.965015,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3708.jpg,6,Neutrofil,6,Neutrofil,0.958667,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3709.jpg,6,Neutrofil,6,Neutrofil,0.912935,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/371.jpg,6,Neutrofil,6,Neutrofil,0.801594,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3710.jpg,6,Neutrofil,6,Neutrofil,0.942724,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3711.jpg,6,Neutrofil,6,Neutrofil,0.958967,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3712.jpg,6,Neutrofil,6,Neutrofil,0.883702,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3713.jpg,6,Neutrofil,7,Plytka krwi,0.63178,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3715.jpg,6,Neutrofil,6,Neutrofil,0.963083,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3716.jpg,6,Neutrofil,6,Neutrofil,0.901636,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3717.jpg,6,Neutrofil,6,Neutrofil,0.959717,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3718.jpg,6,Neutrofil,6,Neutrofil,0.954236,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/372.jpg,6,Neutrofil,6,Neutrofil,0.577781,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3720.jpg,6,Neutrofil,7,Plytka krwi,0.616708,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3721.jpg,6,Neutrofil,6,Neutrofil,0.957177,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3724.jpg,6,Neutrofil,6,Neutrofil,0.963643,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3726.jpg,6,Neutrofil,6,Neutrofil,0.94153,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3736.jpg,6,Neutrofil,6,Neutrofil,0.950458,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3738.jpg,6,Neutrofil,6,Neutrofil,0.886863,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3740.jpg,6,Neutrofil,6,Neutrofil,0.930787,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3743.jpg,6,Neutrofil,6,Neutrofil,0.938908,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3744.jpg,6,Neutrofil,6,Neutrofil,0.588329,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3745.jpg,6,Neutrofil,6,Neutrofil,0.945396,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3748.jpg,6,Neutrofil,6,Neutrofil,0.93086,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3750.jpg,6,Neutrofil,6,Neutrofil,0.958588,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3752.jpg,6,Neutrofil,6,Neutrofil,0.853938,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3753.jpg,6,Neutrofil,6,Neutrofil,0.956981,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3754.jpg,6,Neutrofil,6,Neutrofil,0.923797,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3756.jpg,6,Neutrofil,6,Neutrofil,0.954869,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3757.jpg,6,Neutrofil,7,Plytka krwi,0.657987,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3758.jpg,6,Neutrofil,6,Neutrofil,0.938899,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/376.jpg,6,Neutrofil,6,Neutrofil,0.556977,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3760.jpg,6,Neutrofil,6,Neutrofil,0.950871,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3763.jpg,6,Neutrofil,6,Neutrofil,0.85056,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3764.jpg,6,Neutrofil,6,Neutrofil,0.958949,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3769.jpg,6,Neutrofil,6,Neutrofil,0.962982,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3770.jpg,6,Neutrofil,6,Neutrofil,0.970813,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3775.jpg,6,Neutrofil,6,Neutrofil,0.965962,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/378.jpg,6,Neutrofil,7,Plytka krwi,0.340562,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3786.jpg,6,Neutrofil,7,Plytka krwi,0.854934,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3787.jpg,6,Neutrofil,6,Neutrofil,0.968491,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3788.jpg,6,Neutrofil,6,Neutrofil,0.952506,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/379.jpg,6,Neutrofil,2,Erytroblast,0.883145,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3796.jpg,6,Neutrofil,6,Neutrofil,0.963212,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3797.jpg,6,Neutrofil,6,Neutrofil,0.891336,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/38.jpg,6,Neutrofil,2,Erytroblast,0.690828,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/380.jpg,6,Neutrofil,2,Erytroblast,0.820936,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3801.jpg,6,Neutrofil,6,Neutrofil,0.970109,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3802.jpg,6,Neutrofil,6,Neutrofil,0.950747,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3803.jpg,6,Neutrofil,6,Neutrofil,0.954392,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3806.jpg,6,Neutrofil,7,Plytka krwi,0.578548,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3808.jpg,6,Neutrofil,6,Neutrofil,0.969688,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3809.jpg,6,Neutrofil,6,Neutrofil,0.958754,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3810.jpg,6,Neutrofil,6,Neutrofil,0.956727,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3811.jpg,6,Neutrofil,6,Neutrofil,0.973022,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3813.jpg,6,Neutrofil,6,Neutrofil,0.718644,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3816.jpg,6,Neutrofil,6,Neutrofil,0.964227,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3817.jpg,6,Neutrofil,6,Neutrofil,0.968984,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3818.jpg,6,Neutrofil,6,Neutrofil,0.93855,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/382.jpg,6,Neutrofil,2,Erytroblast,0.862496,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/3820.jpg,6,Neutrofil,6,Neutrofil,0.496455,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3824.jpg,6,Neutrofil,6,Neutrofil,0.92311,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3826.jpg,6,Neutrofil,6,Neutrofil,0.91131,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3829.jpg,6,Neutrofil,7,Plytka krwi,0.913402,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/383.jpg,6,Neutrofil,6,Neutrofil,0.617555,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/3831.jpg,6,Neutrofil,7,Plytka krwi,0.889541,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/385.jpg,6,Neutrofil,2,Erytroblast,0.339396,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/388.jpg,6,Neutrofil,2,Erytroblast,0.440311,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/389.jpg,6,Neutrofil,6,Neutrofil,0.762537,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/391.jpg,6,Neutrofil,6,Neutrofil,0.926191,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/392.jpg,6,Neutrofil,7,Plytka krwi,0.354802,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/394.jpg,6,Neutrofil,6,Neutrofil,0.667976,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/399.jpg,6,Neutrofil,2,Erytroblast,0.953971,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/4.jpg,6,Neutrofil,7,Plytka krwi,0.774343,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/40.jpg,6,Neutrofil,7,Plytka krwi,0.423018,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/400.jpg,6,Neutrofil,2,Erytroblast,0.478974,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/401.jpg,6,Neutrofil,6,Neutrofil,0.884044,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/407.jpg,6,Neutrofil,7,Plytka krwi,0.374476,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/408.jpg,6,Neutrofil,2,Erytroblast,0.441999,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/409.jpg,6,Neutrofil,6,Neutrofil,0.534096,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/411.jpg,6,Neutrofil,2,Erytroblast,0.819936,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/413.jpg,6,Neutrofil,2,Erytroblast,0.444887,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/415.jpg,6,Neutrofil,2,Erytroblast,0.541681,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/416.jpg,6,Neutrofil,2,Erytroblast,0.887682,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/417.jpg,6,Neutrofil,2,Erytroblast,0.913279,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/418.jpg,6,Neutrofil,2,Erytroblast,0.410347,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/419.jpg,6,Neutrofil,2,Erytroblast,0.927556,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/42.jpg,6,Neutrofil,1,Eozynofil,0.322669,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/420.jpg,6,Neutrofil,2,Erytroblast,0.900277,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/422.jpg,6,Neutrofil,2,Erytroblast,0.461285,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/423.jpg,6,Neutrofil,2,Erytroblast,0.769979,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/424.jpg,6,Neutrofil,6,Neutrofil,0.840796,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/427.jpg,6,Neutrofil,6,Neutrofil,0.717904,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/428.jpg,6,Neutrofil,6,Neutrofil,0.337703,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/429.jpg,6,Neutrofil,6,Neutrofil,0.917536,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/431.jpg,6,Neutrofil,6,Neutrofil,0.88712,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/433.jpg,6,Neutrofil,6,Neutrofil,0.850202,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/434.jpg,6,Neutrofil,6,Neutrofil,0.915085,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/435.jpg,6,Neutrofil,6,Neutrofil,0.95043,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/437.jpg,6,Neutrofil,6,Neutrofil,0.939538,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/438.jpg,6,Neutrofil,6,Neutrofil,0.939375,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/441.jpg,6,Neutrofil,6,Neutrofil,0.950745,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/444.jpg,6,Neutrofil,6,Neutrofil,0.679798,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/447.jpg,6,Neutrofil,6,Neutrofil,0.823884,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/448.jpg,6,Neutrofil,6,Neutrofil,0.933059,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/450.jpg,6,Neutrofil,6,Neutrofil,0.921676,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/452.jpg,6,Neutrofil,6,Neutrofil,0.53493,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/453.jpg,6,Neutrofil,2,Erytroblast,0.273554,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/454.jpg,6,Neutrofil,6,Neutrofil,0.941803,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/456.jpg,6,Neutrofil,6,Neutrofil,0.9502,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/458.jpg,6,Neutrofil,6,Neutrofil,0.543493,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/46.jpg,6,Neutrofil,2,Erytroblast,0.325867,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/460.jpg,6,Neutrofil,6,Neutrofil,0.921247,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/461.jpg,6,Neutrofil,6,Neutrofil,0.597937,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/462.jpg,6,Neutrofil,6,Neutrofil,0.895979,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/463.jpg,6,Neutrofil,6,Neutrofil,0.872088,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/466.jpg,6,Neutrofil,7,Plytka krwi,0.469481,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/467.jpg,6,Neutrofil,6,Neutrofil,0.933693,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/468.jpg,6,Neutrofil,5,Monocyt,0.493027,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/469.jpg,6,Neutrofil,6,Neutrofil,0.834879,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/471.jpg,6,Neutrofil,6,Neutrofil,0.683536,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/473.jpg,6,Neutrofil,2,Erytroblast,0.455381,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/475.jpg,6,Neutrofil,6,Neutrofil,0.587153,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/476.jpg,6,Neutrofil,6,Neutrofil,0.797691,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/477.jpg,6,Neutrofil,2,Erytroblast,0.312168,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/478.jpg,6,Neutrofil,6,Neutrofil,0.950054,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/479.jpg,6,Neutrofil,6,Neutrofil,0.892039,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/48.jpg,6,Neutrofil,7,Plytka krwi,0.463188,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/480.jpg,6,Neutrofil,6,Neutrofil,0.8927,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/482.jpg,6,Neutrofil,6,Neutrofil,0.913685,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/483.jpg,6,Neutrofil,6,Neutrofil,0.733285,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/484.jpg,6,Neutrofil,6,Neutrofil,0.937797,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/489.jpg,6,Neutrofil,6,Neutrofil,0.454185,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/49.jpg,6,Neutrofil,2,Erytroblast,0.349776,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/490.jpg,6,Neutrofil,6,Neutrofil,0.752578,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/491.jpg,6,Neutrofil,7,Plytka krwi,0.738487,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/492.jpg,6,Neutrofil,6,Neutrofil,0.921695,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/495.jpg,6,Neutrofil,7,Plytka krwi,0.425753,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/497.jpg,6,Neutrofil,6,Neutrofil,0.850605,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/498.jpg,6,Neutrofil,2,Erytroblast,0.945416,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/499.jpg,6,Neutrofil,2,Erytroblast,0.312352,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/500.jpg,6,Neutrofil,2,Erytroblast,0.968913,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/502.jpg,6,Neutrofil,7,Plytka krwi,0.408565,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/504.jpg,6,Neutrofil,6,Neutrofil,0.622277,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/505.jpg,6,Neutrofil,6,Neutrofil,0.576042,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/507.jpg,6,Neutrofil,6,Neutrofil,0.639503,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/509.jpg,6,Neutrofil,6,Neutrofil,0.478694,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/51.jpg,6,Neutrofil,7,Plytka krwi,0.552473,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/511.jpg,6,Neutrofil,6,Neutrofil,0.897712,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/514.jpg,6,Neutrofil,6,Neutrofil,0.571142,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/516.jpg,6,Neutrofil,7,Plytka krwi,0.761676,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/518.jpg,6,Neutrofil,6,Neutrofil,0.569712,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/519.jpg,6,Neutrofil,7,Plytka krwi,0.561418,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/52.jpg,6,Neutrofil,7,Plytka krwi,0.6839,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/520.jpg,6,Neutrofil,1,Eozynofil,0.266423,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/525.jpg,6,Neutrofil,7,Plytka krwi,0.382454,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/53.jpg,6,Neutrofil,2,Erytroblast,0.41617,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/530.jpg,6,Neutrofil,7,Plytka krwi,0.283933,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/531.jpg,6,Neutrofil,2,Erytroblast,0.60586,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/532.jpg,6,Neutrofil,7,Plytka krwi,0.611957,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/534.jpg,6,Neutrofil,2,Erytroblast,0.937633,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/535.jpg,6,Neutrofil,2,Erytroblast,0.950825,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/538.jpg,6,Neutrofil,6,Neutrofil,0.880755,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/54.jpg,6,Neutrofil,7,Plytka krwi,0.795845,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/542.jpg,6,Neutrofil,6,Neutrofil,0.921377,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/544.jpg,6,Neutrofil,2,Erytroblast,0.667201,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/546.jpg,6,Neutrofil,6,Neutrofil,0.857027,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/549.jpg,6,Neutrofil,2,Erytroblast,0.575996,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/55.jpg,6,Neutrofil,7,Plytka krwi,0.549558,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/550.jpg,6,Neutrofil,2,Erytroblast,0.913853,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/552.jpg,6,Neutrofil,2,Erytroblast,0.746728,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/553.jpg,6,Neutrofil,2,Erytroblast,0.512579,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/554.jpg,6,Neutrofil,2,Erytroblast,0.70769,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/557.jpg,6,Neutrofil,6,Neutrofil,0.950417,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/558.jpg,6,Neutrofil,6,Neutrofil,0.936245,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/559.jpg,6,Neutrofil,6,Neutrofil,0.912402,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/560.jpg,6,Neutrofil,6,Neutrofil,0.560502,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/566.jpg,6,Neutrofil,2,Erytroblast,0.882458,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/569.jpg,6,Neutrofil,6,Neutrofil,0.905257,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/573.jpg,6,Neutrofil,7,Plytka krwi,0.412654,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/576.jpg,6,Neutrofil,7,Plytka krwi,0.881395,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/577.jpg,6,Neutrofil,6,Neutrofil,0.688943,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/578.jpg,6,Neutrofil,7,Plytka krwi,0.888084,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/579.jpg,6,Neutrofil,7,Plytka krwi,0.876015,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/581.jpg,6,Neutrofil,7,Plytka krwi,0.748043,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/582.jpg,6,Neutrofil,7,Plytka krwi,0.909528,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/583.jpg,6,Neutrofil,7,Plytka krwi,0.890846,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/584.jpg,6,Neutrofil,7,Plytka krwi,0.608551,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/589.jpg,6,Neutrofil,7,Plytka krwi,0.848401,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/59.jpg,6,Neutrofil,7,Plytka krwi,0.455366,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/590.jpg,6,Neutrofil,7,Plytka krwi,0.776838,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/591.jpg,6,Neutrofil,6,Neutrofil,0.764871,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/592.jpg,6,Neutrofil,6,Neutrofil,0.918325,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/593.jpg,6,Neutrofil,6,Neutrofil,0.646849,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/594.jpg,6,Neutrofil,6,Neutrofil,0.884034,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/596.jpg,6,Neutrofil,6,Neutrofil,0.923127,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/597.jpg,6,Neutrofil,7,Plytka krwi,0.774653,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/599.jpg,6,Neutrofil,6,Neutrofil,0.716383,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/6.jpg,6,Neutrofil,7,Plytka krwi,0.804566,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/602.jpg,6,Neutrofil,7,Plytka krwi,0.91403,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/603.jpg,6,Neutrofil,6,Neutrofil,0.936498,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/607.jpg,6,Neutrofil,7,Plytka krwi,0.670605,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/610.jpg,6,Neutrofil,6,Neutrofil,0.943824,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/611.jpg,6,Neutrofil,7,Plytka krwi,0.667386,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/612.jpg,6,Neutrofil,6,Neutrofil,0.569533,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/614.jpg,6,Neutrofil,7,Plytka krwi,0.923326,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/615.jpg,6,Neutrofil,6,Neutrofil,0.953359,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/616.jpg,6,Neutrofil,6,Neutrofil,0.915578,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/618.jpg,6,Neutrofil,6,Neutrofil,0.923617,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/619.jpg,6,Neutrofil,6,Neutrofil,0.924156,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/62.jpg,6,Neutrofil,2,Erytroblast,0.860093,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/620.jpg,6,Neutrofil,6,Neutrofil,0.950707,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/623.jpg,6,Neutrofil,6,Neutrofil,0.958487,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/625.jpg,6,Neutrofil,6,Neutrofil,0.829641,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/627.jpg,6,Neutrofil,7,Plytka krwi,0.830963,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/628.jpg,6,Neutrofil,6,Neutrofil,0.815151,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/629.jpg,6,Neutrofil,6,Neutrofil,0.55457,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/63.jpg,6,Neutrofil,2,Erytroblast,0.491564,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/630.jpg,6,Neutrofil,6,Neutrofil,0.546996,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/631.jpg,6,Neutrofil,7,Plytka krwi,0.848992,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/632.jpg,6,Neutrofil,6,Neutrofil,0.77146,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/633.jpg,6,Neutrofil,7,Plytka krwi,0.564217,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/634.jpg,6,Neutrofil,7,Plytka krwi,0.81753,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/636.jpg,6,Neutrofil,6,Neutrofil,0.929288,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/637.jpg,6,Neutrofil,6,Neutrofil,0.960796,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/64.jpg,6,Neutrofil,2,Erytroblast,0.550425,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/641.jpg,6,Neutrofil,7,Plytka krwi,0.692987,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/643.jpg,6,Neutrofil,6,Neutrofil,0.456763,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/645.jpg,6,Neutrofil,6,Neutrofil,0.944931,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/649.jpg,6,Neutrofil,7,Plytka krwi,0.620616,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/65.jpg,6,Neutrofil,2,Erytroblast,0.963758,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/650.jpg,6,Neutrofil,7,Plytka krwi,0.591002,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/654.jpg,6,Neutrofil,6,Neutrofil,0.792063,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/655.jpg,6,Neutrofil,6,Neutrofil,0.83065,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/656.jpg,6,Neutrofil,6,Neutrofil,0.945677,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/657.jpg,6,Neutrofil,6,Neutrofil,0.947269,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/661.jpg,6,Neutrofil,6,Neutrofil,0.718153,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/662.jpg,6,Neutrofil,6,Neutrofil,0.740815,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/664.jpg,6,Neutrofil,7,Plytka krwi,0.56677,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/667.jpg,6,Neutrofil,6,Neutrofil,0.947347,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/668.jpg,6,Neutrofil,7,Plytka krwi,0.711716,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/669.jpg,6,Neutrofil,7,Plytka krwi,0.654202,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/670.jpg,6,Neutrofil,7,Plytka krwi,0.773268,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/672.jpg,6,Neutrofil,6,Neutrofil,0.882634,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/673.jpg,6,Neutrofil,7,Plytka krwi,0.525133,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/677.jpg,6,Neutrofil,7,Plytka krwi,0.926521,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/678.jpg,6,Neutrofil,6,Neutrofil,0.949395,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/679.jpg,6,Neutrofil,6,Neutrofil,0.945835,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/680.jpg,6,Neutrofil,6,Neutrofil,0.918483,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/681.jpg,6,Neutrofil,6,Neutrofil,0.944333,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/686.jpg,6,Neutrofil,6,Neutrofil,0.955763,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/687.jpg,6,Neutrofil,6,Neutrofil,0.782201,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/688.jpg,6,Neutrofil,6,Neutrofil,0.950333,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/690.jpg,6,Neutrofil,7,Plytka krwi,0.471468,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/691.jpg,6,Neutrofil,7,Plytka krwi,0.646237,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/694.jpg,6,Neutrofil,6,Neutrofil,0.928029,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/695.jpg,6,Neutrofil,7,Plytka krwi,0.752978,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/698.jpg,6,Neutrofil,6,Neutrofil,0.936279,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/699.jpg,6,Neutrofil,7,Plytka krwi,0.772067,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/7.jpg,6,Neutrofil,7,Plytka krwi,0.85732,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/70.jpg,6,Neutrofil,2,Erytroblast,0.777762,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/702.jpg,6,Neutrofil,6,Neutrofil,0.953928,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/704.jpg,6,Neutrofil,6,Neutrofil,0.781216,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/705.jpg,6,Neutrofil,7,Plytka krwi,0.905681,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/706.jpg,6,Neutrofil,7,Plytka krwi,0.866715,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/708.jpg,6,Neutrofil,7,Plytka krwi,0.779127,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/709.jpg,6,Neutrofil,6,Neutrofil,0.911656,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/71.jpg,6,Neutrofil,6,Neutrofil,0.453636,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/710.jpg,6,Neutrofil,6,Neutrofil,0.621084,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/712.jpg,6,Neutrofil,6,Neutrofil,0.632213,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/713.jpg,6,Neutrofil,7,Plytka krwi,0.862156,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/716.jpg,6,Neutrofil,7,Plytka krwi,0.925071,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/717.jpg,6,Neutrofil,7,Plytka krwi,0.926572,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/718.jpg,6,Neutrofil,6,Neutrofil,0.743691,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/720.jpg,6,Neutrofil,7,Plytka krwi,0.58757,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/721.jpg,6,Neutrofil,7,Plytka krwi,0.779295,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/722.jpg,6,Neutrofil,6,Neutrofil,0.897221,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/723.jpg,6,Neutrofil,7,Plytka krwi,0.901591,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/724.jpg,6,Neutrofil,6,Neutrofil,0.927184,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/725.jpg,6,Neutrofil,7,Plytka krwi,0.936051,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/726.jpg,6,Neutrofil,6,Neutrofil,0.940015,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/727.jpg,6,Neutrofil,7,Plytka krwi,0.899272,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/729.jpg,6,Neutrofil,7,Plytka krwi,0.690527,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/73.jpg,6,Neutrofil,2,Erytroblast,0.470566,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/731.jpg,6,Neutrofil,6,Neutrofil,0.734726,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/732.jpg,6,Neutrofil,7,Plytka krwi,0.598062,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/733.jpg,6,Neutrofil,7,Plytka krwi,0.842129,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/734.jpg,6,Neutrofil,6,Neutrofil,0.956128,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/735.jpg,6,Neutrofil,7,Plytka krwi,0.674808,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/736.jpg,6,Neutrofil,7,Plytka krwi,0.894688,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/737.jpg,6,Neutrofil,6,Neutrofil,0.95359,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/738.jpg,6,Neutrofil,6,Neutrofil,0.940156,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/739.jpg,6,Neutrofil,6,Neutrofil,0.679475,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/740.jpg,6,Neutrofil,6,Neutrofil,0.890392,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/741.jpg,6,Neutrofil,6,Neutrofil,0.946787,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/742.jpg,6,Neutrofil,7,Plytka krwi,0.65266,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/743.jpg,6,Neutrofil,6,Neutrofil,0.963474,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/744.jpg,6,Neutrofil,6,Neutrofil,0.662497,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/745.jpg,6,Neutrofil,6,Neutrofil,0.824317,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/746.jpg,6,Neutrofil,7,Plytka krwi,0.700318,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/747.jpg,6,Neutrofil,6,Neutrofil,0.530618,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/748.jpg,6,Neutrofil,6,Neutrofil,0.804258,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/751.jpg,6,Neutrofil,7,Plytka krwi,0.815551,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/752.jpg,6,Neutrofil,6,Neutrofil,0.96848,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/753.jpg,6,Neutrofil,6,Neutrofil,0.954925,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/754.jpg,6,Neutrofil,6,Neutrofil,0.95465,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/755.jpg,6,Neutrofil,6,Neutrofil,0.954783,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/756.jpg,6,Neutrofil,7,Plytka krwi,0.860574,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/757.jpg,6,Neutrofil,7,Plytka krwi,0.806792,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/759.jpg,6,Neutrofil,6,Neutrofil,0.919844,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/760.jpg,6,Neutrofil,6,Neutrofil,0.818806,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/761.jpg,6,Neutrofil,7,Plytka krwi,0.786811,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/763.jpg,6,Neutrofil,7,Plytka krwi,0.720856,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/764.jpg,6,Neutrofil,6,Neutrofil,0.762501,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/766.jpg,6,Neutrofil,6,Neutrofil,0.944067,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/767.jpg,6,Neutrofil,7,Plytka krwi,0.432819,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/769.jpg,6,Neutrofil,6,Neutrofil,0.88257,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/77.jpg,6,Neutrofil,2,Erytroblast,0.556819,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/770.jpg,6,Neutrofil,6,Neutrofil,0.955465,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/771.jpg,6,Neutrofil,6,Neutrofil,0.622738,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/772.jpg,6,Neutrofil,7,Plytka krwi,0.585759,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/773.jpg,6,Neutrofil,7,Plytka krwi,0.892672,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/775.jpg,6,Neutrofil,7,Plytka krwi,0.925395,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/777.jpg,6,Neutrofil,6,Neutrofil,0.787888,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/778.jpg,6,Neutrofil,6,Neutrofil,0.956927,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/779.jpg,6,Neutrofil,7,Plytka krwi,0.851833,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/781.jpg,6,Neutrofil,6,Neutrofil,0.952272,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/783.jpg,6,Neutrofil,6,Neutrofil,0.726425,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/785.jpg,6,Neutrofil,7,Plytka krwi,0.856615,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/786.jpg,6,Neutrofil,6,Neutrofil,0.734622,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/787.jpg,6,Neutrofil,6,Neutrofil,0.547238,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/788.jpg,6,Neutrofil,6,Neutrofil,0.883046,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/789.jpg,6,Neutrofil,7,Plytka krwi,0.710999,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/79.jpg,6,Neutrofil,2,Erytroblast,0.797818,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/790.jpg,6,Neutrofil,7,Plytka krwi,0.918471,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/791.jpg,6,Neutrofil,6,Neutrofil,0.920814,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/792.jpg,6,Neutrofil,6,Neutrofil,0.903879,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/793.jpg,6,Neutrofil,6,Neutrofil,0.923012,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/794.jpg,6,Neutrofil,7,Plytka krwi,0.558219,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/796.jpg,6,Neutrofil,7,Plytka krwi,0.517967,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/797.jpg,6,Neutrofil,7,Plytka krwi,0.778402,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/798.jpg,6,Neutrofil,7,Plytka krwi,0.847858,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/799.jpg,6,Neutrofil,7,Plytka krwi,0.547234,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/8.jpg,6,Neutrofil,7,Plytka krwi,0.541666,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/800.jpg,6,Neutrofil,6,Neutrofil,0.57695,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/801.jpg,6,Neutrofil,7,Plytka krwi,0.858441,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/802.jpg,6,Neutrofil,6,Neutrofil,0.914023,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/803.jpg,6,Neutrofil,6,Neutrofil,0.931654,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/805.jpg,6,Neutrofil,6,Neutrofil,0.608893,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/806.jpg,6,Neutrofil,7,Plytka krwi,0.913898,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/807.jpg,6,Neutrofil,7,Plytka krwi,0.837222,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/808.jpg,6,Neutrofil,6,Neutrofil,0.951862,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/809.jpg,6,Neutrofil,6,Neutrofil,0.714652,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/810.jpg,6,Neutrofil,6,Neutrofil,0.776132,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/811.jpg,6,Neutrofil,6,Neutrofil,0.917567,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/812.jpg,6,Neutrofil,6,Neutrofil,0.960162,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/813.jpg,6,Neutrofil,6,Neutrofil,0.88645,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/814.jpg,6,Neutrofil,6,Neutrofil,0.94463,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/815.jpg,6,Neutrofil,6,Neutrofil,0.887601,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/817.jpg,6,Neutrofil,6,Neutrofil,0.946702,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/818.jpg,6,Neutrofil,6,Neutrofil,0.904954,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/819.jpg,6,Neutrofil,7,Plytka krwi,0.845095,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/82.jpg,6,Neutrofil,6,Neutrofil,0.94174,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/820.jpg,6,Neutrofil,7,Plytka krwi,0.509952,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/823.jpg,6,Neutrofil,7,Plytka krwi,0.836235,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/824.jpg,6,Neutrofil,6,Neutrofil,0.773907,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/825.jpg,6,Neutrofil,6,Neutrofil,0.934994,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/827.jpg,6,Neutrofil,6,Neutrofil,0.734462,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/828.jpg,6,Neutrofil,6,Neutrofil,0.590993,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/829.jpg,6,Neutrofil,7,Plytka krwi,0.81638,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/83.jpg,6,Neutrofil,6,Neutrofil,0.833706,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/830.jpg,6,Neutrofil,7,Plytka krwi,0.919463,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/831.jpg,6,Neutrofil,6,Neutrofil,0.760081,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/832.jpg,6,Neutrofil,6,Neutrofil,0.826522,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/833.jpg,6,Neutrofil,7,Plytka krwi,0.923273,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/837.jpg,6,Neutrofil,6,Neutrofil,0.954374,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/839.jpg,6,Neutrofil,6,Neutrofil,0.925306,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/84.jpg,6,Neutrofil,6,Neutrofil,0.9176,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/840.jpg,6,Neutrofil,6,Neutrofil,0.507548,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/842.jpg,6,Neutrofil,7,Plytka krwi,0.706971,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/843.jpg,6,Neutrofil,6,Neutrofil,0.937554,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/845.jpg,6,Neutrofil,7,Plytka krwi,0.886673,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/846.jpg,6,Neutrofil,6,Neutrofil,0.950353,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/847.jpg,6,Neutrofil,7,Plytka krwi,0.918963,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/848.jpg,6,Neutrofil,7,Plytka krwi,0.521158,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/849.jpg,6,Neutrofil,6,Neutrofil,0.53442,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/85.jpg,6,Neutrofil,2,Erytroblast,0.867381,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/851.jpg,6,Neutrofil,6,Neutrofil,0.910743,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/852.jpg,6,Neutrofil,7,Plytka krwi,0.882797,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/863.jpg,6,Neutrofil,6,Neutrofil,0.494213,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/864.jpg,6,Neutrofil,2,Erytroblast,0.328111,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/865.jpg,6,Neutrofil,6,Neutrofil,0.936249,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/867.jpg,6,Neutrofil,7,Plytka krwi,0.831569,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/869.jpg,6,Neutrofil,7,Plytka krwi,0.855337,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/870.jpg,6,Neutrofil,7,Plytka krwi,0.88767,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/871.jpg,6,Neutrofil,7,Plytka krwi,0.876383,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/872.jpg,6,Neutrofil,7,Plytka krwi,0.669869,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/875.jpg,6,Neutrofil,6,Neutrofil,0.900581,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/88.jpg,6,Neutrofil,6,Neutrofil,0.924732,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/882.jpg,6,Neutrofil,6,Neutrofil,0.948886,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/885.jpg,6,Neutrofil,6,Neutrofil,0.954746,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/890.jpg,6,Neutrofil,6,Neutrofil,0.916805,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/891.jpg,6,Neutrofil,6,Neutrofil,0.957507,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/892.jpg,6,Neutrofil,6,Neutrofil,0.941771,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/894.jpg,6,Neutrofil,6,Neutrofil,0.954992,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/895.jpg,6,Neutrofil,6,Neutrofil,0.937588,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/9.jpg,6,Neutrofil,7,Plytka krwi,0.765505,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/90.jpg,6,Neutrofil,6,Neutrofil,0.611312,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/900.jpg,6,Neutrofil,6,Neutrofil,0.927478,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/905.jpg,6,Neutrofil,6,Neutrofil,0.944661,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/910.jpg,6,Neutrofil,6,Neutrofil,0.954709,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/911.jpg,6,Neutrofil,6,Neutrofil,0.946869,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/915.jpg,6,Neutrofil,2,Erytroblast,0.60567,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/917.jpg,6,Neutrofil,6,Neutrofil,0.940235,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/918.jpg,6,Neutrofil,6,Neutrofil,0.94268,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/920.jpg,6,Neutrofil,6,Neutrofil,0.960097,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/923.jpg,6,Neutrofil,6,Neutrofil,0.934877,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/926.jpg,6,Neutrofil,6,Neutrofil,0.445409,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/927.jpg,6,Neutrofil,2,Erytroblast,0.532714,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/928.jpg,6,Neutrofil,6,Neutrofil,0.907265,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/93.jpg,6,Neutrofil,6,Neutrofil,0.955509,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/934.jpg,6,Neutrofil,6,Neutrofil,0.907498,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/935.jpg,6,Neutrofil,6,Neutrofil,0.958841,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/937.jpg,6,Neutrofil,6,Neutrofil,0.946198,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/938.jpg,6,Neutrofil,6,Neutrofil,0.913736,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/939.jpg,6,Neutrofil,6,Neutrofil,0.945186,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/940.jpg,6,Neutrofil,6,Neutrofil,0.962016,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/941.jpg,6,Neutrofil,6,Neutrofil,0.948165,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/943.jpg,6,Neutrofil,6,Neutrofil,0.959479,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/945.jpg,6,Neutrofil,6,Neutrofil,0.838832,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/95.jpg,6,Neutrofil,6,Neutrofil,0.932409,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/955.jpg,6,Neutrofil,6,Neutrofil,0.888468,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/96.jpg,6,Neutrofil,6,Neutrofil,0.845346,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/962.jpg,6,Neutrofil,6,Neutrofil,0.91427,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/963.jpg,6,Neutrofil,6,Neutrofil,0.950329,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/964.jpg,6,Neutrofil,6,Neutrofil,0.880239,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/969.jpg,6,Neutrofil,2,Erytroblast,0.391266,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/972.jpg,6,Neutrofil,6,Neutrofil,0.878238,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/973.jpg,6,Neutrofil,6,Neutrofil,0.575119,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/974.jpg,6,Neutrofil,6,Neutrofil,0.948451,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/975.jpg,6,Neutrofil,6,Neutrofil,0.894635,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/977.jpg,6,Neutrofil,6,Neutrofil,0.755075,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/978.jpg,6,Neutrofil,6,Neutrofil,0.717853,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/98.jpg,6,Neutrofil,6,Neutrofil,0.891557,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/981.jpg,6,Neutrofil,6,Neutrofil,0.955727,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/983.jpg,6,Neutrofil,6,Neutrofil,0.955038,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/986.jpg,6,Neutrofil,6,Neutrofil,0.890759,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/987.jpg,6,Neutrofil,6,Neutrofil,0.955365,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/99.jpg,6,Neutrofil,2,Erytroblast,0.468397,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/990.jpg,6,Neutrofil,6,Neutrofil,0.936724,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/991.jpg,6,Neutrofil,2,Erytroblast,0.822916,0
+data/raabin_wbc/TestB/Test-B/Neutrophil/996.jpg,6,Neutrofil,6,Neutrofil,0.918626,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/997.jpg,6,Neutrofil,6,Neutrofil,0.932108,1
+data/raabin_wbc/TestB/Test-B/Neutrophil/999.jpg,6,Neutrofil,6,Neutrofil,0.897642,1

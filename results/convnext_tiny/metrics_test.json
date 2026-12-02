@@ -1,0 +1,8 @@
+{
+  "split": "test",
+  "accuracy": 0.9923998830751243,
+  "macro_f1": 0.9931761943918598,
+  "balanced_accuracy": 0.9929627251499894,
+  "incorrect": 26,
+  "samples": 3421
+}

@@ -1,0 +1,18 @@
+{
+  "split": "TestA",
+  "n_images": 4339,
+  "correct": 1991,
+  "errors": 2348,
+  "accuracy": 0.45886148882230926,
+  "balanced_accuracy_present_classes": 0.20000336196798285,
+  "macro_f1_present_classes": 0.25292959398644715,
+  "out_of_five_class_predictions": 2110,
+  "classes_in_ground_truth": [
+    "Bazofil",
+    "Eozynofil",
+    "Limfocyt",
+    "Monocyt",
+    "Neutrofil"
+  ],
+  "checkpoint": "/Users/wiatr/Documents/studia_magisterka/uczenie_maszynowe_w_medycynie/projekt_BloodMNST/models/best_convnext_tiny_224.pth"
+}

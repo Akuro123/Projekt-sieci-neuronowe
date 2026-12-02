@@ -1,0 +1,20 @@
+# Środowisko
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Dane (duże, do pobrania osobno)
+data/
+bloodmnist/
+*.npz
+*.parquet
+*.zip
+
+# Duże wagi modeli (>100 MB, limit GitHuba)
+models/*convnext*.pth
+
+# Surowe logity
+outputs/logits/

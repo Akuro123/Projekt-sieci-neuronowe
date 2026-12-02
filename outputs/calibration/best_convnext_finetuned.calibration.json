@@ -1,0 +1,29 @@
+{
+  "checkpoint": "best_convnext_finetuned.pth",
+  "checkpoint_sha256": "70782e80c3c025932e70b2d153c66364b41efc0ed3457245dbf983453b3cfa91",
+  "model_key": "finetuned",
+  "temperature": 0.727939,
+  "threshold": 0.3,
+  "threshold_applies_to": "max softmax(logits / temperature)",
+  "class_names": [
+    "Bazofil",
+    "Eozynofil",
+    "Erytroblast",
+    "Niedojrzaly granulocyt",
+    "Limfocyt",
+    "Monocyt",
+    "Neutrofil",
+    "Plytka krwi"
+  ],
+  "input_size": 224,
+  "fit_sets": [
+    "blood_val_A"
+  ],
+  "threshold_sets": [
+    "blood_val_B"
+  ],
+  "threshold_rule": "min tau: risk <= 0.02, accepted >= 50 (spełnia TARGET_RISK)",
+  "uncertain_message": "Nie jestem pewien — zdjęcie może nie pasować do klas lub danych treningowych",
+  "smoke_test": false,
+  "note": "Temperatura nie zmienia klasy. Próg Softmax nie jest niezawodnym detektorem obrazów spoza domeny. Projekt edukacyjny."
+}

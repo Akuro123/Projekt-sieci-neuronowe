@@ -1,0 +1,98 @@
+{
+  "BASELINE_CKPT": "/kaggle/input/datasets/jakub155/bloodmnist-convnext-base/best_convnext_tiny_224.pth",
+  "FINETUNED_CKPT": "/kaggle/input/datasets/jakub155/best-convnext-finetuned-pth/best_convnext_finetuned.pth",
+  "BLOOD_NPZ": "/kaggle/input/datasets/jakub155/bloodmnist-128/bloodmnist_128.npz",
+  "CODE_DIR": null,
+  "RAABIN_DIRS": {
+    "Train": "/kaggle/input/datasets/raabindata/raabin-wbc/Train/Train",
+    "TestA": "/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA",
+    "TestB": "/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B"
+  },
+  "RUN_TRAINING": true,
+  "SMOKE_TEST": false,
+  "SEED": 42,
+  "BATCH_SIZE_EVAL": 128,
+  "BATCH_SIZE_TRAIN": 16,
+  "AMP": true,
+  "INPUT_SIZE": 224,
+  "RAABIN_GROUP_LEVEL": "capture",
+  "RAABIN_N_FOLDS": 7,
+  "FINETUNED_SAW_ALL_RAABIN_TRAIN": true,
+  "ECE_BINS": 15,
+  "TARGET_RISK": 0.02,
+  "MIN_ACCEPTED": 50,
+  "VARIANTS": {
+    "C_partial_freeze": {
+      "aug": "baseline",
+      "freeze_until": 6,
+      "lr_backbone": 1e-05,
+      "lr_head": 0.0001,
+      "weight_decay": 0.02
+    }
+  },
+  "MAX_EPOCHS": 12,
+  "PATIENCE": 4,
+  "DECISION_RULES": {
+    "MIN_RAABIN_GAIN_PP": 5.0,
+    "MAX_BLOOD_F1_DROP_PP": 0.5,
+    "MAX_BLOOD_ONLY_CLASS_RECALL_DROP_PP": 1.0,
+    "NEAR_TIE_PP": 1.0
+  },
+  "TEMPERATURES": {
+    "baseline": 1.63331230345743,
+    "finetuned": 0.7279386487758999,
+    "new_C_partial_freeze": 0.6952726469023499
+  },
+  "THRESHOLDS": {
+    "baseline": 0.76,
+    "finetuned": 0.3,
+    "new_C_partial_freeze": 0.3
+  },
+  "CALIB_INFO": {
+    "baseline": {
+      "fit_sets": [
+        "blood_val_A",
+        "raabin_val_A"
+      ],
+      "threshold_sets": [
+        "blood_val_B",
+        "raabin_val_B"
+      ],
+      "threshold_rule": "TARGET_RISK nieosiągalne — najmniejsze ryzyko"
+    },
+    "finetuned": {
+      "fit_sets": [
+        "blood_val_A"
+      ],
+      "threshold_sets": [
+        "blood_val_B"
+      ],
+      "threshold_rule": "spełnia TARGET_RISK"
+    },
+    "new_C_partial_freeze": {
+      "fit_sets": [
+        "blood_val_A",
+        "raabin_val_A"
+      ],
+      "threshold_sets": [
+        "blood_val_B",
+        "raabin_val_B"
+      ],
+      "threshold_rule": "spełnia TARGET_RISK"
+    }
+  },
+  "BEST_NEW": "new_C_partial_freeze",
+  "DECISION": null,
+  "DECISION_REASON": "Testy służą tylko do raportowania; nie wybieramy na nich checkpointu.",
+  "NEW_MODELS": {
+    "new_C_partial_freeze": "/kaggle/working/outputs/checkpoints/convnext_ft_v2_C_partial_freeze.pth"
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3"
+  },
+  "gpu": "Tesla T4"
+}

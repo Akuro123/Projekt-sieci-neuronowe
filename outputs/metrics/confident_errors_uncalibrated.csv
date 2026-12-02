@@ -1,0 +1,49 @@
+model,zbiór,ref,prawda,predykcja,softmax
+baseline,blood_test,1750,Monocyt,Limfocyt,0.9629567
+baseline,blood_test,3126,Neutrofil,Eozynofil,0.96149695
+baseline,blood_test,2311,Monocyt,Limfocyt,0.9594485
+baseline,blood_test,839,Neutrofil,Niedojrzaly granulocyt,0.9575294
+baseline,blood_test,1629,Niedojrzaly granulocyt,Neutrofil,0.9543406
+baseline,blood_test,1762,Neutrofil,Niedojrzaly granulocyt,0.9542651
+baseline,blood_test,35,Neutrofil,Niedojrzaly granulocyt,0.9483683
+baseline,blood_test,2565,Neutrofil,Niedojrzaly granulocyt,0.9477734
+baseline,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-8-12-5_185_2.jpg,Limfocyt,Erytroblast,0.97236335
+baseline,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-9-3-3_152_1.jpg,Limfocyt,Erytroblast,0.970706
+baseline,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-8-27-1_369_5.jpg,Limfocyt,Erytroblast,0.969015
+baseline,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-9-3-5_135_1.jpg,Limfocyt,Erytroblast,0.9672122
+baseline,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-9-3-4_96_1.jpg,Limfocyt,Erytroblast,0.9671397
+baseline,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-8-12-5_171_1.jpg,Limfocyt,Erytroblast,0.9669731
+baseline,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Neutrophil/95-8-6-1_503_1.jpg,Neutrofil,Erytroblast,0.9666972
+baseline,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-8-17-1_217_1.jpg,Limfocyt,Erytroblast,0.966684
+baseline,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/3535.jpg,Neutrofil,Erytroblast,0.97136575
+baseline,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/500.jpg,Neutrofil,Erytroblast,0.9689419
+baseline,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Lymphocyte/2559.jpg,Limfocyt,Erytroblast,0.96714
+baseline,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Lymphocyte/3468.jpg,Limfocyt,Erytroblast,0.9658232
+baseline,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/3260.jpg,Neutrofil,Erytroblast,0.964653
+baseline,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Lymphocyte/3349.jpg,Limfocyt,Erytroblast,0.9645319
+baseline,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/65.jpg,Neutrofil,Erytroblast,0.96376604
+baseline,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Lymphocyte/2542.jpg,Limfocyt,Erytroblast,0.96097076
+finetuned,blood_test,1750,Monocyt,Limfocyt,0.9621092
+finetuned,blood_test,2512,Erytroblast,Monocyt,0.9610955
+finetuned,blood_test,839,Neutrofil,Niedojrzaly granulocyt,0.9602616
+finetuned,blood_test,3126,Neutrofil,Eozynofil,0.9596919
+finetuned,blood_test,3237,Bazofil,Neutrofil,0.9590838
+finetuned,blood_test,916,Neutrofil,Niedojrzaly granulocyt,0.95792174
+finetuned,blood_test,1918,Niedojrzaly granulocyt,Neutrofil,0.95707256
+finetuned,blood_test,2282,Niedojrzaly granulocyt,Monocyt,0.9564619
+finetuned,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Neutrophil/95-8-22-2_146_2.jpg,Neutrofil,Limfocyt,0.96325284
+finetuned,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Monocyte/95-9-3-2_52_2.jpg,Monocyt,Limfocyt,0.96222025
+finetuned,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Neutrophil/95-8-17-4_30_1.jpg,Neutrofil,Monocyt,0.96047103
+finetuned,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-9-3-2_26_1.jpg,Limfocyt,Monocyt,0.9604243
+finetuned,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-8-27-1_446_1.jpg,Limfocyt,Monocyt,0.96020705
+finetuned,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Lymphocyte/95-8-17-4_115_1.jpg,Limfocyt,Monocyt,0.959689
+finetuned,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Neutrophil/95-8-27-1_74_1.jpg,Neutrofil,Eozynofil,0.9591658
+finetuned,raabin_testA_clean,/kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA/Monocyte/95-9-3-2_110_1.jpg,Monocyt,Limfocyt,0.95861775
+finetuned,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/746.jpg,Neutrofil,Bazofil,0.9633344
+finetuned,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/3648.jpg,Neutrofil,Bazofil,0.95730454
+finetuned,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/3720.jpg,Neutrofil,Monocyt,0.95682216
+finetuned,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/1019.jpg,Neutrofil,Eozynofil,0.956458
+finetuned,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Lymphocyte/3702.jpg,Limfocyt,Bazofil,0.95505226
+finetuned,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/347.jpg,Neutrofil,Eozynofil,0.95458364
+finetuned,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/3594.jpg,Neutrofil,Eozynofil,0.953452
+finetuned,raabin_testB,/kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B/Neutrophil/49.jpg,Neutrofil,Bazofil,0.9534211

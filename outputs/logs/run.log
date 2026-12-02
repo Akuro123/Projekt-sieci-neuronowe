@@ -1,0 +1,247 @@
+15:50:10 | Python 3.13.16 | torch 2.11.0+cu130 | torchvision 0.26.0+cu130
+15:50:11 | GPU: Tesla T4 | pamięć 14.6 GB | AMP=True
+15:50:11 | Wyniki: /kaggle/working/outputs
+15:50:11 | BRAK  Kod projektu (src/strong_model.py): nie znaleziono w /kaggle/input — powiązane sekcje zostaną pominięte.
+15:50:11 | Raabin Train: BRAK
+15:50:11 | Raabin TestA: BRAK
+15:50:11 | Raabin TestB: BRAK
+15:50:14 | Brak Raabin — trening zostanie pominięty (wymaga Raabin Train).
+15:50:15 | POMINIĘTO test zgodności ze Streamlit: brak app.py lub src/ w danych wejściowych.
+15:50:24 | BloodMNIST: train=11959, val=1712, test=3421
+15:50:47 |           baseline | blood_train_sub      | n= 2000 |  22.5s
+15:50:52 |           baseline | blood_val_A          | n=  856 |   4.6s
+15:50:54 |           baseline | blood_val_B          | n=  856 |   2.0s
+15:51:02 |           baseline | blood_test           | n= 3421 |   8.7s
+15:51:07 |          finetuned | blood_train_sub      | n= 2000 |   3.9s
+15:51:09 |          finetuned | blood_val_A          | n=  856 |   2.1s
+15:51:11 |          finetuned | blood_val_B          | n=  856 |   2.0s
+15:51:17 |          finetuned | blood_test           | n= 3421 |   6.1s
+15:51:20 | [baseline] brak oznak klasycznego przeuczenia w domenie BloodMNIST
+15:51:20 | [finetuned] brak oznak klasycznego przeuczenia w domenie BloodMNIST
+15:51:22 | POMINIĘTO test skali: brak Raabin.
+15:51:22 | Trening pominięty (RUN_TRAINING=False lub brak Raabin). Dalsze sekcje oceniają istniejące checkpointy.
+15:51:22 |           baseline: T = 0.697  (dopasowane na ['blood_val_A'])
+15:51:22 |          finetuned: T = 0.728  (dopasowane na ['blood_val_A'])
+15:51:23 |           baseline: próg τ = 0.30 (spełnia TARGET_RISK; wybrany na ['blood_val_B'])
+15:51:23 |          finetuned: próg τ = 0.30 (spełnia TARGET_RISK; wybrany na ['blood_val_B'])
+15:56:36 | Python 3.13.16 | torch 2.11.0+cu130 | torchvision 0.26.0+cu130
+15:56:36 | GPU: Tesla T4 | pamięć 14.6 GB | AMP=True
+15:56:36 | Wyniki: /kaggle/working/outputs
+15:56:36 | BRAK  Kod projektu (src/strong_model.py): nie znaleziono w /kaggle/input — powiązane sekcje zostaną pominięte.
+15:56:36 | Szukam folderów Raabin w /kaggle/input
+15:56:36 | Raabin Train: /kaggle/input/datasets/raabindata/raabin-wbc/Train/Train
+15:56:36 | Raabin TestA: /kaggle/input/datasets/raabindata/raabin-wbc/TestA/TestA
+15:56:36 | Raabin TestB: /kaggle/input/datasets/raabindata/raabin-wbc/TestB/Test-B
+15:56:38 | POMINIĘTO test zgodności ze Streamlit: brak app.py lub src/ w danych wejściowych.
+15:56:43 | BloodMNIST: train=11959, val=1712, test=3421
+15:56:52 | Nakładanie się Raabin Train z testami (wg nazw plików):
+         para  wspólne capture ID  obrazy testu z tych capture  wspólne sesje  sesje w teście
+Train ∩ TestA                 278                          439             26              28
+Train ∩ TestB                   0                            0              0            2119
+15:56:57 |           baseline | blood_train_sub      | n= 2000 |   4.1s
+15:56:59 |           baseline | blood_val_A          | n=  856 |   2.1s
+15:57:01 |           baseline | blood_val_B          | n=  856 |   2.2s
+15:57:07 |           baseline | blood_test           | n= 3421 |   6.3s
+15:57:42 |           baseline | raabin_val_A         | n= 1451 |  34.7s
+15:58:15 |           baseline | raabin_val_B         | n= 1428 |  33.2s
+15:59:38 |           baseline | raabin_testA_clean   | n= 3900 |  82.3s
+16:00:26 |           baseline | raabin_testB         | n= 2119 |  48.7s
+16:00:53 |           baseline | raabin_testA_full    | n= 4339 |  26.7s
+16:00:58 |          finetuned | blood_train_sub      | n= 2000 |   4.5s
+16:01:01 |          finetuned | blood_val_A          | n=  856 |   2.4s
+16:01:03 |          finetuned | blood_val_B          | n=  856 |   2.3s
+16:01:10 |          finetuned | blood_test           | n= 3421 |   7.4s
+16:01:17 |          finetuned | raabin_val_A         | n= 1451 |   6.6s
+16:01:23 |          finetuned | raabin_val_B         | n= 1428 |   6.3s
+16:01:39 |          finetuned | raabin_testA_clean   | n= 3900 |  15.6s
+16:01:46 |          finetuned | raabin_testB         | n= 2119 |   7.6s
+16:02:03 |          finetuned | raabin_testA_full    | n= 4339 |  16.8s
+16:02:11 | [baseline] brak oznak klasycznego przeuczenia w domenie BloodMNIST; duży spadek na innym źródle (61.0 pp) → główny problem to zmiana domeny
+16:02:11 | [finetuned] brak oznak klasycznego przeuczenia w domenie BloodMNIST; duży spadek na innym źródle (23.4 pp) → główny problem to zmiana domeny
+16:02:31 | [C_partial_freeze] trening: 19255 obrazów (Blood 11959, Raabin 7296), trenowalnych parametrów: 15.5 M
+16:02:33 | [C_partial_freeze] epoka 1/12 | batch 1/1203
+16:02:54 | [C_partial_freeze] epoka 1/12 | batch 101/1203
+16:03:12 | [C_partial_freeze] epoka 1/12 | batch 201/1203
+16:03:29 | [C_partial_freeze] epoka 1/12 | batch 301/1203
+16:03:46 | [C_partial_freeze] epoka 1/12 | batch 401/1203
+16:04:04 | [C_partial_freeze] epoka 1/12 | batch 501/1203
+16:04:20 | [C_partial_freeze] epoka 1/12 | batch 601/1203
+16:04:37 | [C_partial_freeze] epoka 1/12 | batch 701/1203
+16:04:54 | [C_partial_freeze] epoka 1/12 | batch 801/1203
+16:05:10 | [C_partial_freeze] epoka 1/12 | batch 901/1203
+16:05:27 | [C_partial_freeze] epoka 1/12 | batch 1001/1203
+16:05:44 | [C_partial_freeze] epoka 1/12 | batch 1101/1203
+16:06:00 | [C_partial_freeze] epoka 1/12 | batch 1201/1203
+16:06:10 | [C_partial_freeze] ep 01 | loss 0.3749 | train(aug) 0.959 | val B/R 0.9942/0.9493 | score 0.9717 * | 218s
+16:06:10 | [C_partial_freeze] epoka 2/12 | batch 1/1203
+16:06:18 | [C_partial_freeze] epoka 2/12 | batch 101/1203
+16:06:25 | [C_partial_freeze] epoka 2/12 | batch 201/1203
+16:06:33 | [C_partial_freeze] epoka 2/12 | batch 301/1203
+16:06:40 | [C_partial_freeze] epoka 2/12 | batch 401/1203
+16:06:47 | [C_partial_freeze] epoka 2/12 | batch 501/1203
+16:06:55 | [C_partial_freeze] epoka 2/12 | batch 601/1203
+16:07:02 | [C_partial_freeze] epoka 2/12 | batch 701/1203
+16:07:09 | [C_partial_freeze] epoka 2/12 | batch 801/1203
+16:07:17 | [C_partial_freeze] epoka 2/12 | batch 901/1203
+16:07:24 | [C_partial_freeze] epoka 2/12 | batch 1001/1203
+16:07:32 | [C_partial_freeze] epoka 2/12 | batch 1101/1203
+16:07:39 | [C_partial_freeze] epoka 2/12 | batch 1201/1203
+16:07:48 | [C_partial_freeze] ep 02 | loss 0.3046 | train(aug) 0.986 | val B/R 0.9934/0.9436 | score 0.9685 | 98s
+16:07:48 | [C_partial_freeze] epoka 3/12 | batch 1/1203
+16:07:56 | [C_partial_freeze] epoka 3/12 | batch 101/1203
+16:08:03 | [C_partial_freeze] epoka 3/12 | batch 201/1203
+16:08:10 | [C_partial_freeze] epoka 3/12 | batch 301/1203
+16:08:18 | [C_partial_freeze] epoka 3/12 | batch 401/1203
+16:08:25 | [C_partial_freeze] epoka 3/12 | batch 501/1203
+16:08:33 | [C_partial_freeze] epoka 3/12 | batch 601/1203
+16:08:40 | [C_partial_freeze] epoka 3/12 | batch 701/1203
+16:08:47 | [C_partial_freeze] epoka 3/12 | batch 801/1203
+16:08:55 | [C_partial_freeze] epoka 3/12 | batch 901/1203
+16:09:02 | [C_partial_freeze] epoka 3/12 | batch 1001/1203
+16:09:10 | [C_partial_freeze] epoka 3/12 | batch 1101/1203
+16:09:17 | [C_partial_freeze] epoka 3/12 | batch 1201/1203
+16:09:26 | [C_partial_freeze] ep 03 | loss 0.2945 | train(aug) 0.990 | val B/R 0.9943/0.9493 | score 0.9718 * | 98s
+16:09:26 | [C_partial_freeze] epoka 4/12 | batch 1/1203
+16:09:33 | [C_partial_freeze] epoka 4/12 | batch 101/1203
+16:09:41 | [C_partial_freeze] epoka 4/12 | batch 201/1203
+16:09:48 | [C_partial_freeze] epoka 4/12 | batch 301/1203
+16:09:56 | [C_partial_freeze] epoka 4/12 | batch 401/1203
+16:10:03 | [C_partial_freeze] epoka 4/12 | batch 501/1203
+16:10:11 | [C_partial_freeze] epoka 4/12 | batch 601/1203
+16:10:18 | [C_partial_freeze] epoka 4/12 | batch 701/1203
+16:10:25 | [C_partial_freeze] epoka 4/12 | batch 801/1203
+16:10:33 | [C_partial_freeze] epoka 4/12 | batch 901/1203
+16:10:40 | [C_partial_freeze] epoka 4/12 | batch 1001/1203
+16:10:47 | [C_partial_freeze] epoka 4/12 | batch 1101/1203
+16:10:55 | [C_partial_freeze] epoka 4/12 | batch 1201/1203
+16:11:03 | [C_partial_freeze] ep 04 | loss 0.2903 | train(aug) 0.991 | val B/R 0.9934/0.9632 | score 0.9783 * | 97s
+16:11:04 | [C_partial_freeze] epoka 5/12 | batch 1/1203
+16:11:11 | [C_partial_freeze] epoka 5/12 | batch 101/1203
+16:11:19 | [C_partial_freeze] epoka 5/12 | batch 201/1203
+16:11:26 | [C_partial_freeze] epoka 5/12 | batch 301/1203
+16:11:33 | [C_partial_freeze] epoka 5/12 | batch 401/1203
+16:11:41 | [C_partial_freeze] epoka 5/12 | batch 501/1203
+16:11:48 | [C_partial_freeze] epoka 5/12 | batch 601/1203
+16:11:56 | [C_partial_freeze] epoka 5/12 | batch 701/1203
+16:12:03 | [C_partial_freeze] epoka 5/12 | batch 801/1203
+16:12:11 | [C_partial_freeze] epoka 5/12 | batch 901/1203
+16:12:18 | [C_partial_freeze] epoka 5/12 | batch 1001/1203
+16:12:25 | [C_partial_freeze] epoka 5/12 | batch 1101/1203
+16:12:33 | [C_partial_freeze] epoka 5/12 | batch 1201/1203
+16:12:41 | [C_partial_freeze] ep 05 | loss 0.2871 | train(aug) 0.993 | val B/R 0.9943/0.9588 | score 0.9766 | 98s
+16:12:42 | [C_partial_freeze] epoka 6/12 | batch 1/1203
+16:12:49 | [C_partial_freeze] epoka 6/12 | batch 101/1203
+16:12:57 | [C_partial_freeze] epoka 6/12 | batch 201/1203
+16:13:04 | [C_partial_freeze] epoka 6/12 | batch 301/1203
+16:13:12 | [C_partial_freeze] epoka 6/12 | batch 401/1203
+16:13:19 | [C_partial_freeze] epoka 6/12 | batch 501/1203
+16:13:26 | [C_partial_freeze] epoka 6/12 | batch 601/1203
+16:13:34 | [C_partial_freeze] epoka 6/12 | batch 701/1203
+16:13:41 | [C_partial_freeze] epoka 6/12 | batch 801/1203
+16:13:49 | [C_partial_freeze] epoka 6/12 | batch 901/1203
+16:13:56 | [C_partial_freeze] epoka 6/12 | batch 1001/1203
+16:14:03 | [C_partial_freeze] epoka 6/12 | batch 1101/1203
+16:14:11 | [C_partial_freeze] epoka 6/12 | batch 1201/1203
+16:14:19 | [C_partial_freeze] ep 06 | loss 0.2864 | train(aug) 0.992 | val B/R 0.9928/0.9654 | score 0.9791 * | 98s
+16:14:20 | [C_partial_freeze] epoka 7/12 | batch 1/1203
+16:14:27 | [C_partial_freeze] epoka 7/12 | batch 101/1203
+16:14:34 | [C_partial_freeze] epoka 7/12 | batch 201/1203
+16:14:42 | [C_partial_freeze] epoka 7/12 | batch 301/1203
+16:14:49 | [C_partial_freeze] epoka 7/12 | batch 401/1203
+16:14:57 | [C_partial_freeze] epoka 7/12 | batch 501/1203
+16:15:04 | [C_partial_freeze] epoka 7/12 | batch 601/1203
+16:15:11 | [C_partial_freeze] epoka 7/12 | batch 701/1203
+16:15:19 | [C_partial_freeze] epoka 7/12 | batch 801/1203
+16:15:26 | [C_partial_freeze] epoka 7/12 | batch 901/1203
+16:15:34 | [C_partial_freeze] epoka 7/12 | batch 1001/1203
+16:15:41 | [C_partial_freeze] epoka 7/12 | batch 1101/1203
+16:15:48 | [C_partial_freeze] epoka 7/12 | batch 1201/1203
+16:15:57 | [C_partial_freeze] ep 07 | loss 0.2840 | train(aug) 0.993 | val B/R 0.9943/0.9689 | score 0.9816 * | 97s
+16:15:57 | [C_partial_freeze] epoka 8/12 | batch 1/1203
+16:16:05 | [C_partial_freeze] epoka 8/12 | batch 101/1203
+16:16:12 | [C_partial_freeze] epoka 8/12 | batch 201/1203
+16:16:20 | [C_partial_freeze] epoka 8/12 | batch 301/1203
+16:16:27 | [C_partial_freeze] epoka 8/12 | batch 401/1203
+16:16:34 | [C_partial_freeze] epoka 8/12 | batch 501/1203
+16:16:42 | [C_partial_freeze] epoka 8/12 | batch 601/1203
+16:16:49 | [C_partial_freeze] epoka 8/12 | batch 701/1203
+16:16:56 | [C_partial_freeze] epoka 8/12 | batch 801/1203
+16:17:04 | [C_partial_freeze] epoka 8/12 | batch 901/1203
+16:17:11 | [C_partial_freeze] epoka 8/12 | batch 1001/1203
+16:17:18 | [C_partial_freeze] epoka 8/12 | batch 1101/1203
+16:17:26 | [C_partial_freeze] epoka 8/12 | batch 1201/1203
+16:17:35 | [C_partial_freeze] ep 08 | loss 0.2822 | train(aug) 0.994 | val B/R 0.9951/0.9700 | score 0.9825 * | 98s
+16:17:35 | [C_partial_freeze] epoka 9/12 | batch 1/1203
+16:17:42 | [C_partial_freeze] epoka 9/12 | batch 101/1203
+16:17:50 | [C_partial_freeze] epoka 9/12 | batch 201/1203
+16:17:57 | [C_partial_freeze] epoka 9/12 | batch 301/1203
+16:18:05 | [C_partial_freeze] epoka 9/12 | batch 401/1203
+16:18:12 | [C_partial_freeze] epoka 9/12 | batch 501/1203
+16:18:19 | [C_partial_freeze] epoka 9/12 | batch 601/1203
+16:18:27 | [C_partial_freeze] epoka 9/12 | batch 701/1203
+16:18:34 | [C_partial_freeze] epoka 9/12 | batch 801/1203
+16:18:41 | [C_partial_freeze] epoka 9/12 | batch 901/1203
+16:18:49 | [C_partial_freeze] epoka 9/12 | batch 1001/1203
+16:18:56 | [C_partial_freeze] epoka 9/12 | batch 1101/1203
+16:19:03 | [C_partial_freeze] epoka 9/12 | batch 1201/1203
+16:19:12 | [C_partial_freeze] ep 09 | loss 0.2826 | train(aug) 0.993 | val B/R 0.9943/0.9705 | score 0.9824 | 97s
+16:19:12 | [C_partial_freeze] epoka 10/12 | batch 1/1203
+16:19:20 | [C_partial_freeze] epoka 10/12 | batch 101/1203
+16:19:27 | [C_partial_freeze] epoka 10/12 | batch 201/1203
+16:19:35 | [C_partial_freeze] epoka 10/12 | batch 301/1203
+16:19:42 | [C_partial_freeze] epoka 10/12 | batch 401/1203
+16:19:49 | [C_partial_freeze] epoka 10/12 | batch 501/1203
+16:19:57 | [C_partial_freeze] epoka 10/12 | batch 601/1203
+16:20:04 | [C_partial_freeze] epoka 10/12 | batch 701/1203
+16:20:11 | [C_partial_freeze] epoka 10/12 | batch 801/1203
+16:20:19 | [C_partial_freeze] epoka 10/12 | batch 901/1203
+16:20:26 | [C_partial_freeze] epoka 10/12 | batch 1001/1203
+16:20:33 | [C_partial_freeze] epoka 10/12 | batch 1101/1203
+16:20:41 | [C_partial_freeze] epoka 10/12 | batch 1201/1203
+16:20:49 | [C_partial_freeze] ep 10 | loss 0.2825 | train(aug) 0.994 | val B/R 0.9943/0.9635 | score 0.9789 | 97s
+16:20:50 | [C_partial_freeze] epoka 11/12 | batch 1/1203
+16:20:57 | [C_partial_freeze] epoka 11/12 | batch 101/1203
+16:21:04 | [C_partial_freeze] epoka 11/12 | batch 201/1203
+16:21:12 | [C_partial_freeze] epoka 11/12 | batch 301/1203
+16:21:19 | [C_partial_freeze] epoka 11/12 | batch 401/1203
+16:21:27 | [C_partial_freeze] epoka 11/12 | batch 501/1203
+16:21:34 | [C_partial_freeze] epoka 11/12 | batch 601/1203
+16:21:41 | [C_partial_freeze] epoka 11/12 | batch 701/1203
+16:21:49 | [C_partial_freeze] epoka 11/12 | batch 801/1203
+16:21:56 | [C_partial_freeze] epoka 11/12 | batch 901/1203
+16:22:03 | [C_partial_freeze] epoka 11/12 | batch 1001/1203
+16:22:11 | [C_partial_freeze] epoka 11/12 | batch 1101/1203
+16:22:18 | [C_partial_freeze] epoka 11/12 | batch 1201/1203
+16:22:27 | [C_partial_freeze] ep 11 | loss 0.2812 | train(aug) 0.994 | val B/R 0.9943/0.9682 | score 0.9812 | 97s
+16:22:27 | [C_partial_freeze] epoka 12/12 | batch 1/1203
+16:22:34 | [C_partial_freeze] epoka 12/12 | batch 101/1203
+16:22:42 | [C_partial_freeze] epoka 12/12 | batch 201/1203
+16:22:49 | [C_partial_freeze] epoka 12/12 | batch 301/1203
+16:22:57 | [C_partial_freeze] epoka 12/12 | batch 401/1203
+16:23:04 | [C_partial_freeze] epoka 12/12 | batch 501/1203
+16:23:11 | [C_partial_freeze] epoka 12/12 | batch 601/1203
+16:23:19 | [C_partial_freeze] epoka 12/12 | batch 701/1203
+16:23:26 | [C_partial_freeze] epoka 12/12 | batch 801/1203
+16:23:33 | [C_partial_freeze] epoka 12/12 | batch 901/1203
+16:23:41 | [C_partial_freeze] epoka 12/12 | batch 1001/1203
+16:23:48 | [C_partial_freeze] epoka 12/12 | batch 1101/1203
+16:23:55 | [C_partial_freeze] epoka 12/12 | batch 1201/1203
+16:24:04 | [C_partial_freeze] ep 12 | loss 0.2809 | train(aug) 0.994 | val B/R 0.9943/0.9682 | score 0.9812 | 97s
+16:24:04 | [C_partial_freeze] early stopping po 12 epokach.
+16:24:10 | new_C_partial_freeze | blood_train_sub      | n= 2000 |   4.5s
+16:24:12 | new_C_partial_freeze | blood_val_A          | n=  856 |   2.4s
+16:24:14 | new_C_partial_freeze | blood_val_B          | n=  856 |   2.4s
+16:24:22 | new_C_partial_freeze | blood_test           | n= 3421 |   7.3s
+16:24:28 | new_C_partial_freeze | raabin_val_A         | n= 1451 |   6.4s
+16:24:34 | new_C_partial_freeze | raabin_val_B         | n= 1428 |   6.1s
+16:24:50 | new_C_partial_freeze | raabin_testA_clean   | n= 3900 |  15.3s
+16:24:57 | new_C_partial_freeze | raabin_testB         | n= 2119 |   7.8s
+16:25:14 | new_C_partial_freeze | raabin_testA_full    | n= 4339 |  16.7s
+16:25:14 | Najlepszy nowy wariant (wg val_B, nie testu): new_C_partial_freeze
+16:25:16 |           baseline: T = 1.633  (dopasowane na ['blood_val_A', 'raabin_val_A'])
+16:25:17 |          finetuned: T = 0.728  (dopasowane na ['blood_val_A'])
+16:25:17 | new_C_partial_freeze: T = 0.695  (dopasowane na ['blood_val_A', 'raabin_val_A'])
+16:25:21 |           baseline: próg τ = 0.76 (TARGET_RISK nieosiągalne — najmniejsze ryzyko; wybrany na ['blood_val_B', 'raabin_val_B'])
+16:25:21 |          finetuned: próg τ = 0.30 (spełnia TARGET_RISK; wybrany na ['blood_val_B'])
+16:25:21 | new_C_partial_freeze: próg τ = 0.30 (spełnia TARGET_RISK; wybrany na ['blood_val_B', 'raabin_val_B'])
+16:28:11 | Brak tabeli CHECKS — w decision.json zapisuję checks: null.

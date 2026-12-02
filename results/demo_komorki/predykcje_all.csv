@@ -1,0 +1,21 @@
+﻿test_index,true_class,predicted_class,softmax_percent,correct
+2633,Eozynofil,Eozynofil,95.78,True
+2450,Neutrofil,Neutrofil,96.22,True
+687,Erytroblast,Erytroblast,96.02,True
+3329,Niedojrzaly granulocyt,Niedojrzaly granulocyt,95.98,True
+2871,Eozynofil,Eozynofil,96.0,True
+2599,Erytroblast,Erytroblast,95.97,True
+438,Limfocyt,Limfocyt,95.67,True
+303,Eozynofil,Eozynofil,95.78,True
+2228,Plytka krwi,Plytka krwi,96.2,True
+1754,Plytka krwi,Plytka krwi,96.16,True
+1474,Plytka krwi,Plytka krwi,96.04,True
+292,Limfocyt,Limfocyt,95.85,True
+1540,Niedojrzaly granulocyt,Niedojrzaly granulocyt,95.92,True
+2925,Monocyt,Monocyt,96.08,True
+321,Neutrofil,Neutrofil,96.3,True
+2511,Monocyt,Monocyt,96.14,True
+2685,Niedojrzaly granulocyt,Niedojrzaly granulocyt,95.74,True
+1494,Niedojrzaly granulocyt,Niedojrzaly granulocyt,96.15,True
+2377,Eozynofil,Eozynofil,96.05,True
+1796,Niedojrzaly granulocyt,Niedojrzaly granulocyt,96.11,True

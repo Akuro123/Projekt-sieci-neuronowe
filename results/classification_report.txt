@@ -1,0 +1,21 @@
+BloodMNIST - Ewaluacja CNN
+
+Test Loss: 0.1537
+Accuracy: 96.05%
+Balanced Accuracy: 95.53%
+Macro F1: 95.68%
+
+                        precision    recall  f1-score   support
+
+               Bazofil       0.97      0.95      0.96       244
+             Eozynofil       0.99      0.99      0.99       624
+           Erytroblast       0.93      0.96      0.94       311
+Niedojrzaly granulocyt       0.92      0.94      0.93       579
+              Limfocyt       0.96      0.94      0.95       243
+               Monocyt       0.94      0.90      0.92       284
+             Neutrofil       0.97      0.96      0.96       666
+           Plytka krwi       1.00      0.99      1.00       470
+
+              accuracy                           0.96      3421
+             macro avg       0.96      0.96      0.96      3421
+          weighted avg       0.96      0.96      0.96      3421
